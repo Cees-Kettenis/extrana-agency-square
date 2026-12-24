@@ -38,7 +38,11 @@ defmodule SquareWeb.OwnerLive do
           <h1>{t("Owner pipeline")}</h1>
           <div class="actions">
             <.link class="button" navigate="/messages">{t("Draft outreach")}</.link>
-            <.link class="button primary" navigate="/contacts?new=1&role=owner">{t("Add owner")}</.link>
+            <.link
+              id="add-owner"
+              class="button primary"
+              navigate={~p"/contacts?new=1&role=owner&from=owners&stage=#{@stage}"}
+            >{t("Add owner")}</.link>
           </div>
         </div>
         <div class="crm-tabs" aria-label={t("Filter owner stage")}>

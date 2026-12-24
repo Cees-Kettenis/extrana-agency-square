@@ -42,6 +42,7 @@ defmodule SquareWeb.Layouts do
 
   attr :flash, :map, required: true
   attr :current_scope, :map, default: nil
+  attr :search_query, :string, default: ""
   attr :active, :string, default: ""
   slot :inner_block, required: true
 
@@ -117,6 +118,7 @@ defmodule SquareWeb.Layouts do
               type="search"
               placeholder={t("Search…")}
               name="q"
+              value={@search_query}
               aria-label={t("Search workspace")}
               maxlength="100"
             />

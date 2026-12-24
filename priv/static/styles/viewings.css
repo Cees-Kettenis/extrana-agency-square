@@ -12,7 +12,7 @@
 .vw-today {background:var(--accent-soft)}
 .vw-today h3 b {background:var(--accent);color:var(--paper);border-radius:50%}
 .viewings .vw-entry {display:grid;padding:10px 8px;font-size:.9rem;color:var(--ink);line-height:1.38;background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:6px;margin-top:12px;gap:5px;text-decoration:none}
-.viewings .vw-entry:hover,.viewings .vw-choice:hover {box-shadow:0 0 0 2px var(--accent)}
+.viewings .vw-entry:hover {box-shadow:0 0 0 2px var(--accent)}
 .viewings .vw-proposed,.viewings .vw-rescheduled {background:#fff2d9;color:#693e0c;border-color:#c47716}
 .viewings .vw-cancelled,.viewings .vw-no_show {background:#faeeeb;color:#7b382d;border-color:#c47561}
 .viewings .vw-completed {background:#eef2f7;color:#3e4b60;border-color:#63728b}
@@ -24,6 +24,18 @@
 .vw-facts,.vw-note {border-top:1px solid var(--line);padding-top:12px}
 .vw-note {display:grid;gap:3px}
 .vw-fields > .fieldset {min-width:0;margin-top:0}
+#booking-form{container-type:inline-size}
+.vw-availability{border:0;margin:0;padding:0}
+.vw-availability legend{font-weight:600;font-size:14px;padding:0;margin-bottom:8px}
+.vw-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vw-schedule{grid-template-columns:repeat(3,minmax(0,1fr))}
+@container (max-width: 495px) {
+  .vw-schedule{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vw-schedule > :first-child{grid-column:1/-1}
+}
+@container (max-width: 285px) {
+  .vw-fields{grid-template-columns:minmax(0,1fr)}
+}
 .viewings .vw-heading {margin:10px 0 4px}
 @media(max-width:1160px) {
   .vw-week {grid-template-columns:1fr}

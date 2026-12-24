@@ -7,7 +7,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: lib/square_web/live/rentals/rental_live.ex:506
+#: lib/square_web/live/rentals/rental_live.ex:519
 #, elixir-autogen, elixir-format
 msgid "%{action}? This entry is final."
 msgstr "确认%{action}？记录后无法修改。"
@@ -23,7 +23,7 @@ msgstr "佣金 %{amount}"
 msgid "%{amount} commission at %{rate}%"
 msgstr "佣金 %{amount}，费率 %{rate}%"
 
-#: lib/square_web/live/rentals/rental_live.ex:436
+#: lib/square_web/live/rentals/rental_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "%{amount} deposit"
 msgstr "押金%{amount}"
@@ -33,7 +33,7 @@ msgstr "押金%{amount}"
 msgid "%{amount} due"
 msgstr "应付 %{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:449
+#: lib/square_web/live/rentals/rental_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "%{amount} kept for %{reason}"
 msgstr "因%{reason}扣除%{amount}"
@@ -41,7 +41,7 @@ msgstr "因%{reason}扣除%{amount}"
 #: lib/square_web/live/brand/agency_live.ex:444
 #: lib/square_web/live/commissions/commission_live.ex:242
 #: lib/square_web/live/commissions/commission_live.ex:504
-#: lib/square_web/live/rentals/rental_live.ex:949
+#: lib/square_web/live/rentals/rental_live.ex:973
 #, elixir-autogen, elixir-format
 msgid "%{amount} outstanding"
 msgstr "未付 %{amount}"
@@ -63,7 +63,7 @@ msgstr "已付 %{amount}"
 msgid "%{amount} per month"
 msgstr "每月 %{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:445
+#: lib/square_web/live/rentals/rental_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "%{amount} returned on %{date}"
 msgstr "%{date}已退还%{amount}"
@@ -107,7 +107,7 @@ msgstr[0] "已转交 %{count} 条咨询。"
 msgid "%{count} excluded"
 msgstr "已排除 %{count} 人"
 
-#: lib/square_web/live/inventory/public_live.ex:275
+#: lib/square_web/live/inventory/public_live.ex:277
 #, elixir-autogen, elixir-format
 msgid "%{count} new"
 msgstr "%{count} 条新消息"
@@ -125,7 +125,7 @@ msgstr[0] "已转交 %{count} 项新工作。"
 msgid "%{cover} covers %{agent}"
 msgstr "%{cover} 为 %{agent} 代班"
 
-#: lib/square_web/live/rentals/rental_live.ex:546
+#: lib/square_web/live/rentals/rental_live.ex:559
 #, elixir-autogen, elixir-format
 msgid "%{days}-day review"
 msgstr "到期前%{days}天审核"
@@ -141,7 +141,7 @@ msgstr "%{first}至%{last}"
 msgid "%{method} (reversed)"
 msgstr "%{method}（已冲销）"
 
-#: lib/square/discovery/filter.ex:23
+#: lib/square/discovery/filter.ex:37
 #, elixir-autogen, elixir-format
 msgid "%{minutes} min"
 msgstr "%{minutes} 分钟"
@@ -151,7 +151,7 @@ msgstr "%{minutes} 分钟"
 msgid "%{minutes} min between visits"
 msgstr "两次看房间隔 %{minutes} 分钟"
 
-#: lib/square_web/live/appointments/visit_live.ex:200
+#: lib/square_web/live/appointments/visit_live.ex:201
 #, elixir-autogen, elixir-format
 msgid "%{minutes} minutes"
 msgstr "%{minutes} 分钟"
@@ -176,7 +176,7 @@ msgstr "%{name} 的租约将于 %{date} 到期。"
 msgid "%{paid} paid of %{total}"
 msgstr "共 %{total}，已付 %{paid}"
 
-#: lib/square_web/live/rentals/rental_live.ex:899
+#: lib/square_web/live/rentals/rental_live.ex:923
 #, elixir-autogen, elixir-format
 msgid "%{period} rent %{amount}"
 msgstr "%{period}租金%{amount}"
@@ -272,7 +272,7 @@ msgid "%{size} sq ft"
 msgstr "%{size} 平方英尺"
 
 #: lib/square_web/live/brand/agency_live.ex:476
-#: lib/square_web/live/rentals/rental_live.ex:1130
+#: lib/square_web/live/rentals/rental_live.ex:1154
 #, elixir-autogen, elixir-format
 msgid "%{start} to %{end}"
 msgstr "%{start}至%{end}"
@@ -286,12 +286,12 @@ msgstr "%{start}至%{end}"
 msgid "%{start} to %{finish}"
 msgstr "%{start} 至 %{finish}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:574
+#: lib/square_web/live/crm/enquiry_live.ex:619
 #, elixir-autogen, elixir-format
 msgid "%{status} at %{price}"
 msgstr "%{status}，价格 %{price}"
 
-#: lib/square_web/live/today_live.ex:335
+#: lib/square_web/live/today_live.ex:343
 #, elixir-autogen, elixir-format
 msgid "%{status} by %{agent}"
 msgstr "%{agent} · %{status}"
@@ -344,13 +344,13 @@ msgid "1 bedroom"
 msgid_plural "%{count} bedrooms"
 msgstr[0] "%{count} 间卧室"
 
-#: lib/square_web/live/today_live.ex:260
+#: lib/square_web/live/today_live.ex:268
 #, elixir-autogen, elixir-format
 msgid "1 day late"
 msgid_plural "%{count} days late"
 msgstr[0] "逾期%{count}天"
 
-#: lib/square_web/live/inventory/public_live.ex:432
+#: lib/square_web/live/inventory/public_live.ex:434
 #, elixir-autogen, elixir-format
 msgid "1 listing"
 msgid_plural "%{count} listings"
@@ -437,7 +437,7 @@ msgid "Access updated."
 msgstr "访问权限已更新。"
 
 #: lib/square_web/live/inventory/listing_live.ex:486
-#: lib/square_web/live/search_live.ex:57
+#: lib/square_web/live/search_live.ex:58
 #, elixir-autogen, elixir-format
 msgid "Action"
 msgstr "操作"
@@ -447,7 +447,7 @@ msgstr "操作"
 msgid "Actions"
 msgstr "操作"
 
-#: lib/square_web/live/rentals/rental_live.ex:581
+#: lib/square_web/live/rentals/rental_live.ex:594
 #, elixir-autogen, elixir-format
 msgid "Activate signed renewal"
 msgstr "确认已签续租生效"
@@ -468,12 +468,12 @@ msgstr "请先启用租约，再设置佣金。"
 msgid "Activate the tenancy to calculate commission on the agreed rent."
 msgstr "启用租约后，即可按约定租金计算佣金。"
 
-#: lib/square_web/live/rentals/rental_live.ex:579
+#: lib/square_web/live/rentals/rental_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Activate this signed renewal and start billing?"
 msgstr "确认已签署的续租生效并开始计费？"
 
-#: lib/square_web/live/rentals/rental_live.ex:580
+#: lib/square_web/live/rentals/rental_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Activating…"
 msgstr "正在生效…"
@@ -500,7 +500,7 @@ msgstr "当前及即将开始的代班"
 msgid "Activity"
 msgstr "动态"
 
-#: lib/square_web/live/today_live.ex:345
+#: lib/square_web/live/today_live.ex:353
 #, elixir-autogen, elixir-format
 msgid "Activity summary →"
 msgstr "活动摘要 →"
@@ -520,11 +520,6 @@ msgstr[0] "添加 %{count} 位联系人"
 #, elixir-autogen, elixir-format
 msgid "Add REN"
 msgstr "添加 REN 编号"
-
-#: lib/square_web/live/crm/enquiry_live.ex:308
-#, elixir-autogen, elixir-format
-msgid "Add a contact"
-msgstr "添加联系人"
 
 #: lib/square_web/live/inventory/listing_live.ex:733
 #, elixir-autogen, elixir-format
@@ -557,7 +552,6 @@ msgid "Add a public title."
 msgstr "请输入公开标题。"
 
 #: lib/square_web/live/search_live.ex:6
-#: lib/square_web/live/viewings/calendar_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "Add an enquiry"
 msgstr "添加咨询"
@@ -603,7 +597,7 @@ msgstr "添加退租照片"
 msgid "Add note"
 msgstr "添加备注"
 
-#: lib/square_web/live/crm/owner_live.ex:41
+#: lib/square_web/live/crm/owner_live.ex:45
 #: lib/square_web/live/tools/transfer_live.ex:286
 #, elixir-autogen, elixir-format
 msgid "Add owner"
@@ -631,7 +625,7 @@ msgstr "添加照片后即可发布"
 msgid "Add property"
 msgstr "添加房产"
 
-#: lib/square_web/live/crm/contact_live.ex:331
+#: lib/square_web/live/crm/contact_live.ex:32
 #: lib/square_web/live/today_live.ex:71
 #, elixir-autogen, elixir-format
 msgid "Add property owner"
@@ -687,13 +681,13 @@ msgstr "维修后"
 msgid "After 3 days · %{message}"
 msgstr "3 天后 · %{message}"
 
-#: lib/square_web/live/viewings/calendar_live.ex:626
+#: lib/square_web/live/viewings/calendar_live.ex:637
 #, elixir-autogen, elixir-format
 msgid "After the viewing"
 msgstr "看房后"
 
 #: lib/square/activity.ex:164
-#: lib/square_web/components/layouts.ex:85
+#: lib/square_web/components/layouts.ex:86
 #: lib/square_web/live/brand/agency_live.ex:8
 #: lib/square_web/live/brand/agency_live.ex:215
 #: lib/square_web/live/brand/agency_live.ex:219
@@ -747,12 +741,12 @@ msgstr "设置中介"
 msgid "Agency templates"
 msgstr "机构模板"
 
-#: lib/square_web/live/rentals/rental_live.ex:687
+#: lib/square_web/live/rentals/rental_live.ex:700
 #, elixir-autogen, elixir-format
 msgid "Agency-wide · Simulated WhatsApp only. You can pause a tenancy from its ledger."
 msgstr "适用于整个机构 · 仅模拟WhatsApp消息。可在租约账本中暂停该租约的提醒。"
 
-#: lib/square_web/components/layouts.ex:134
+#: lib/square_web/components/layouts.ex:136
 #: lib/square_web/live/account_live.ex:34
 #: lib/square_web/live/commissions/commission_live.ex:212
 #: lib/square_web/live/inventory/listing_live.ex:645
@@ -761,18 +755,18 @@ msgstr "适用于整个机构 · 仅模拟WhatsApp消息。可在租约账本中
 #: lib/square_web/live/team_live.ex:227
 #: lib/square_web/live/team_live.ex:305
 #: lib/square_web/live/team_live.ex:329
-#: lib/square_web/live/viewings/calendar_live.ex:589
+#: lib/square_web/live/viewings/calendar_live.ex:600
 #, elixir-autogen, elixir-format
 msgid "Agent"
 msgstr "经纪人"
 
 #: lib/square/communications.ex:42
-#: lib/square/viewings.ex:424
+#: lib/square/viewings.ex:433
 #, elixir-autogen, elixir-format
 msgid "Agent changed"
 msgstr "经纪人已更换"
 
-#: lib/square_web/live/search_live.ex:16
+#: lib/square_web/live/search_live.ex:17
 #, elixir-autogen, elixir-format
 msgid "Agent fees and splits"
 msgstr "经纪人费用与分成"
@@ -802,12 +796,12 @@ msgstr "约定月费 (%{currency})"
 msgid "Agreed price"
 msgstr "成交价"
 
-#: lib/square_web/live/crm/enquiry_live.ex:545
+#: lib/square_web/live/crm/enquiry_live.ex:590
 #, elixir-autogen, elixir-format
 msgid "Agreed sale value (RM, required)"
 msgstr "议定售价（RM，必填）"
 
-#: lib/square_web/live/inventory/public_live.ex:462
+#: lib/square_web/live/inventory/public_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Alerts on"
 msgstr "提醒已开启"
@@ -817,12 +811,12 @@ msgstr "提醒已开启"
 msgid "All"
 msgstr "全部"
 
-#: lib/square_web/live/today_live.ex:170
+#: lib/square_web/live/today_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "All agents"
 msgstr "全部经纪人"
 
-#: lib/square_web/live/inventory/public_live.ex:396
+#: lib/square_web/live/inventory/public_live.ex:398
 #, elixir-autogen, elixir-format
 msgid "All areas"
 msgstr "所有地区"
@@ -837,8 +831,8 @@ msgstr "所有买家"
 msgid "All deals"
 msgstr "全部交易"
 
-#: lib/square/discovery/filter.ex:32
-#: lib/square_web/live/inventory/public_live.ex:508
+#: lib/square/discovery/filter.ex:46
+#: lib/square_web/live/inventory/public_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "All homes"
 msgstr "全部房源"
@@ -848,7 +842,7 @@ msgstr "全部房源"
 msgid "All invoices"
 msgstr "全部发票"
 
-#: lib/square_web/live/rentals/rental_live.ex:946
+#: lib/square_web/live/rentals/rental_live.ex:970
 #, elixir-autogen, elixir-format
 msgid "All issued rent settled. Future months remain on schedule."
 msgstr "已开账的租金均已结清。后续月份按原计划计费。"
@@ -864,7 +858,7 @@ msgid "All owners"
 msgstr "所有业主"
 
 #: lib/square_web/live/maintenance/maintenance_live.ex:143
-#: lib/square_web/live/today_live.ex:176
+#: lib/square_web/live/today_live.ex:183
 #, elixir-autogen, elixir-format
 msgid "All properties"
 msgstr "全部房产"
@@ -879,18 +873,18 @@ msgstr "所有意向租客"
 msgid "All tenants"
 msgstr "所有租客"
 
-#: lib/square_web/live/inventory/public_live.ex:409
+#: lib/square_web/live/inventory/public_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "All types"
 msgstr "所有类型"
 
-#: lib/square_web/live/rentals/rental_live.ex:779
 #: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:805
 #, elixir-autogen, elixir-format
 msgid "Allocated"
 msgstr "已分摊"
 
-#: lib/square/rentals/ledger.ex:155
+#: lib/square/rentals/ledger.ex:157
 #, elixir-autogen, elixir-format
 msgid "Allocations must add up to the payment and stay within each outstanding balance."
 msgstr "分摊总额须与付款金额相同，且每笔不能超过相应欠款。"
@@ -901,12 +895,12 @@ msgid "Already in Contacts"
 msgstr "联系人已存在"
 
 #: lib/square_web/live/commissions/commission_live.ex:573
-#: lib/square_web/live/rentals/rental_live.ex:840
+#: lib/square_web/live/rentals/rental_live.ex:864
 #, elixir-autogen, elixir-format
 msgid "Amount (RM)"
 msgstr "金额（RM）"
 
-#: lib/square_web/live/rentals/rental_live.ex:484
+#: lib/square_web/live/rentals/rental_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Amount kept (RM)"
 msgstr "扣留金额（RM）"
@@ -926,8 +920,8 @@ msgstr "拟定日期与生效中的租约重叠。"
 msgid "Another team member already uses this REN."
 msgstr "其他团队成员已使用此 REN 编号。"
 
-#: lib/square_web/live/inventory/public_live.ex:419
-#: lib/square_web/live/inventory/public_live.ex:428
+#: lib/square_web/live/inventory/public_live.ex:421
+#: lib/square_web/live/inventory/public_live.ex:430
 #, elixir-autogen, elixir-format
 msgid "Any"
 msgstr "不限"
@@ -944,7 +938,7 @@ msgid "Any duration"
 msgstr "不限时长"
 
 #: lib/square/activity.ex:403
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Any space"
 msgstr "不限空间"
@@ -954,7 +948,7 @@ msgstr "不限空间"
 msgid "Anyone with this link can change the shared favourites."
 msgstr "任何持有此链接的人都能更改共享收藏。"
 
-#: lib/square_web/live/appointments/visit_live.ex:278
+#: lib/square_web/live/appointments/visit_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Anything the agent should know? (optional)"
 msgstr "有什么想告诉经纪人的吗？（选填）"
@@ -964,7 +958,7 @@ msgstr "有什么想告诉经纪人的吗？（选填）"
 msgid "Apartment"
 msgstr "公寓"
 
-#: lib/square_web/live/rentals/rental_live.ex:880
+#: lib/square_web/live/rentals/rental_live.ex:904
 #, elixir-autogen, elixir-format
 msgid "Applied to oldest outstanding rent first. No excess payments."
 msgstr "优先抵扣最早的欠租，不接受超额付款。"
@@ -985,13 +979,13 @@ msgid "Apply to %{count} selected"
 msgstr "应用到已选的 %{count} 个房源"
 
 #: lib/square/communications.ex:47
-#: lib/square/viewings.ex:488
+#: lib/square/viewings.ex:497
 #, elixir-autogen, elixir-format
 msgid "Appointment has changed"
 msgstr "预约已更改"
 
 #: lib/square/communications.ex:43
-#: lib/square/viewings.ex:476
+#: lib/square/viewings.ex:485
 #, elixir-autogen, elixir-format
 msgid "Appointment is no longer confirmed for this recipient"
 msgstr "此收件人的预约已不再处于确认状态"
@@ -1054,7 +1048,7 @@ msgstr "已归档的房源只能查看。"
 #: lib/square/crm/matching.ex:111
 #: lib/square/crm/matching.ex:115
 #: lib/square_web/live/discovery/components.ex:13
-#: lib/square_web/live/inventory/public_live.ex:395
+#: lib/square_web/live/inventory/public_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Area"
 msgstr "地区"
@@ -1064,7 +1058,7 @@ msgstr "地区"
 msgid "Areas, comma separated"
 msgstr "地区，用逗号分隔"
 
-#: lib/square_web/live/search_live.ex:22
+#: lib/square_web/live/search_live.ex:23
 #, elixir-autogen, elixir-format
 msgid "Arrange cover"
 msgstr "安排代班"
@@ -1080,7 +1074,7 @@ msgstr "安排休假代班"
 msgid "As of %{date}"
 msgstr "截至%{date}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:483
+#: lib/square_web/live/crm/enquiry_live.ex:528
 #, elixir-autogen, elixir-format
 msgid "Ask a manager to check possible matches assigned to another agent."
 msgstr "请经理核对其他经纪人名下可能匹配的记录。"
@@ -1105,7 +1099,8 @@ msgstr "提问"
 msgid "Ask a question about %{title}"
 msgstr "咨询%{title}"
 
-#: lib/square_web/live/appointments/visit_live.ex:237
+#: lib/square_web/live/appointments/visit_live.ex:238
+#: lib/square_web/live/inventory/public_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Ask the agent"
 msgstr "咨询经纪人"
@@ -1151,13 +1146,13 @@ msgid "Assign new contacts to"
 msgstr "新联系人负责人"
 
 #: lib/square_web/live/inventory/listing_live.ex:499
-#: lib/square_web/live/today_live.ex:294
+#: lib/square_web/live/today_live.ex:302
 #: lib/square_web/live/tools/transfer_live.ex:502
 #, elixir-autogen, elixir-format
 msgid "Assign to"
 msgstr "分配给"
 
-#: lib/square_web/live/viewings/calendar_live.ex:483
+#: lib/square_web/live/viewings/calendar_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "Assigned agent"
 msgstr "负责经纪人"
@@ -1167,17 +1162,19 @@ msgstr "负责经纪人"
 msgid "Assigned agent is no longer active"
 msgstr "负责的经纪人已停用"
 
-#: lib/square_web/live/crm/contact_live.ex:342
-#: lib/square_web/live/crm/enquiry_live.ex:328
-#: lib/square_web/live/crm/enquiry_live.ex:527
+#: lib/square_web/live/crm/contact_live.ex:365
+#: lib/square_web/live/crm/enquiry_live.ex:371
+#: lib/square_web/live/crm/enquiry_live.ex:572
 #: lib/square_web/live/inventory/listing_live.ex:811
 #: lib/square_web/live/maintenance/maintenance_live.ex:226
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Assigned to"
 msgstr "负责人"
 
 #: lib/square_web/live/conversion_live.ex:142
+#: lib/square_web/live/crm/contact_live.ex:200
+#: lib/square_web/live/crm/contact_live.ex:229
 #: lib/square_web/live/maintenance/maintenance_live.ex:205
 #, elixir-autogen, elixir-format
 msgid "Assigned to %{agent}"
@@ -1188,13 +1185,13 @@ msgstr "由%{agent}负责"
 msgid "Assigned to %{agent}."
 msgstr "已分配给 %{agent}。"
 
-#: lib/square_web/live/search_live.ex:11
+#: lib/square_web/live/search_live.ex:12
 #, elixir-autogen, elixir-format
 msgid "Assistant, translation and documents"
 msgstr "助手、翻译和文件"
 
-#: lib/square_web/components/layouts.ex:182
-#: lib/square_web/components/layouts.ex:197
+#: lib/square_web/components/layouts.ex:184
+#: lib/square_web/components/layouts.ex:199
 #, elixir-autogen, elixir-format
 msgid "Attempting to reconnect"
 msgstr "正在尝试重新连接"
@@ -1229,12 +1226,12 @@ msgstr "8月"
 msgid "Automatic checks paused."
 msgstr "已暂停自动检查。"
 
-#: lib/square_web/live/rentals/rental_live.ex:952
+#: lib/square_web/live/rentals/rental_live.ex:976
 #, elixir-autogen, elixir-format
 msgid "Automatic reminders and escalation are paused for this tenancy."
 msgstr "此租约的自动提醒和转人工审核已暂停。"
 
-#: lib/square_web/live/inventory/public_live.ex:473
+#: lib/square_web/live/inventory/public_live.ex:475
 #, elixir-autogen, elixir-format
 msgid "Available first"
 msgstr "最早可入住"
@@ -1251,7 +1248,7 @@ msgstr "可入住日期"
 msgid "Available from %{date}"
 msgstr "%{date} 起可入住"
 
-#: lib/square_web/live/rentals/rental_live.ex:461
+#: lib/square_web/live/rentals/rental_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Available from %{date}."
 msgstr "%{date}起可用。"
@@ -1268,7 +1265,6 @@ msgid "Available now"
 msgstr "现可入住"
 
 #: lib/square_web/live/viewings/calendar_live.ex:279
-#: lib/square_web/live/viewings/calendar_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "Available until"
 msgstr "结束时间"
@@ -1278,7 +1274,7 @@ msgstr "结束时间"
 msgid "Awaiting approval"
 msgstr "待批准"
 
-#: lib/square_web/live/rentals/rental_live.ex:813
+#: lib/square_web/live/rentals/rental_live.ex:826
 #, elixir-autogen, elixir-format
 msgid "Awaiting review"
 msgstr "待审核"
@@ -1299,7 +1295,7 @@ msgid "Back to calendar"
 msgstr "返回日历"
 
 #: lib/square_web/live/assistant/assistant_live.ex:608
-#: lib/square_web/live/viewings/calendar_live.ex:474
+#: lib/square_web/live/viewings/calendar_live.ex:487
 #, elixir-autogen, elixir-format
 msgid "Back to enquiry"
 msgstr "返回咨询"
@@ -1309,7 +1305,7 @@ msgstr "返回咨询"
 msgid "Back to listing"
 msgstr "返回房源"
 
-#: lib/square_web/live/inventory/public_live.ex:508
+#: lib/square_web/live/inventory/public_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "Back to results"
 msgstr "返回搜索结果"
@@ -1324,7 +1320,7 @@ msgstr "返回登录"
 msgid "Back to tenancy"
 msgstr "返回租约"
 
-#: lib/square_web/live/viewings/calendar_live.ex:473
+#: lib/square_web/live/viewings/calendar_live.ex:486
 #, elixir-autogen, elixir-format
 msgid "Back to viewing"
 msgstr "返回看房安排"
@@ -1344,8 +1340,8 @@ msgstr "马来语"
 msgid "Bahasa Malaysia and Chinese descriptions"
 msgstr "马来语和中文介绍"
 
-#: lib/square_web/live/rentals/rental_live.ex:780
-#: lib/square_web/live/rentals/rental_live.ex:796
+#: lib/square_web/live/rentals/rental_live.ex:793
+#: lib/square_web/live/rentals/rental_live.ex:809
 #, elixir-autogen, elixir-format
 msgid "Balance"
 msgstr "余额"
@@ -1355,7 +1351,7 @@ msgstr "余额"
 msgid "Balcony, gym, pool"
 msgstr "阳台, 健身房, 游泳池"
 
-#: lib/square_web/live/rentals/rental_live.ex:307
+#: lib/square_web/live/rentals/rental_live.ex:319
 #, elixir-autogen, elixir-format
 msgid "Bank transfer"
 msgstr "银行转账"
@@ -1388,8 +1384,8 @@ msgid "Bill %{amount} for %{period}"
 msgstr "开出%{period}的账单，金额%{amount}"
 
 #: lib/square_web/live/portals/portal_live.ex:257
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:791
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:804
 #: lib/square_web/live/statement_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Billed"
@@ -1406,63 +1402,64 @@ msgstr "付款方"
 msgid "Billing day"
 msgstr "账单日"
 
-#: lib/square_web/live/rentals/rental_live.ex:1138
+#: lib/square_web/live/rentals/rental_live.ex:1162
 #, elixir-autogen, elixir-format
 msgid "Billing day %{day}"
 msgstr "每月%{day}日开账"
 
 #: lib/square_web/live/appointments/planner_live.ex:69
-#: lib/square_web/live/inventory/public_live.ex:558
 #: lib/square_web/live/search_live.ex:7
+#: lib/square_web/live/search_live.ex:93
 #, elixir-autogen, elixir-format
 msgid "Book a viewing"
 msgstr "预约看房"
 
-#: lib/square_web/live/crm/enquiry_live.ex:429
+#: lib/square_web/live/crm/enquiry_live.ex:476
+#: lib/square_web/live/viewings/calendar_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Book another"
 msgstr "再预约一次"
 
-#: lib/square_web/live/viewings/calendar_live.ex:614
+#: lib/square_web/live/viewings/calendar_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "Book another viewing"
 msgstr "再预约一次看房"
 
 #: lib/square/assistant.ex:157
-#: lib/square_web/live/crm/enquiry_live.ex:431
-#: lib/square_web/live/today_live.ex:233
+#: lib/square_web/live/crm/enquiry_live.ex:478
+#: lib/square_web/live/today_live.ex:241
 #: lib/square_web/live/viewings/calendar_live.ex:333
 #: lib/square_web/live/viewings/calendar_live.ex:447
-#: lib/square_web/live/viewings/calendar_live.ex:471
+#: lib/square_web/live/viewings/calendar_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Book viewing"
 msgstr "预约看房"
 
-#: lib/square_web/live/search_live.ex:24
+#: lib/square_web/live/search_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Brand, logo and subscription"
 msgstr "品牌、标志和订阅"
 
-#: lib/square_web/live/inventory/public_live.ex:512
+#: lib/square_web/live/inventory/public_live.ex:514
 #: lib/square_web/live/stock/brochure_live.ex:67
 #, elixir-autogen, elixir-format
 msgid "Brochure"
 msgstr "房源简介"
 
-#: lib/square_web/live/appointments/visit_live.ex:192
+#: lib/square_web/live/appointments/visit_live.ex:193
 #: lib/square_web/live/collections/collection_live.ex:190
 #: lib/square_web/live/collections/collection_live.ex:298
 #, elixir-autogen, elixir-format
 msgid "Browse available homes"
 msgstr "浏览可选房源"
 
-#: lib/square_web/live/appointments/visit_live.ex:328
-#: lib/square_web/live/inventory/public_live.ex:286
+#: lib/square_web/live/appointments/visit_live.ex:331
+#: lib/square_web/live/inventory/public_live.ex:288
 #, elixir-autogen, elixir-format
 msgid "Browse homes"
 msgstr "浏览房源"
 
-#: lib/square_web/live/inventory/public_live.ex:546
+#: lib/square_web/live/inventory/public_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Browse other homes"
 msgstr "浏览其他房源"
@@ -1475,13 +1472,13 @@ msgstr "浏览其他房产"
 #: lib/square/crm/matching.ex:84
 #: lib/square/crm/matching.ex:87
 #: lib/square/crm/matching.ex:108
-#: lib/square_web/live/crm/components.ex:131
+#: lib/square_web/live/crm/components.ex:149
 #, elixir-autogen, elixir-format
 msgid "Budget"
 msgstr "预算"
 
-#: lib/square_web/live/crm/components.ex:79
-#: lib/square_web/live/inventory/public_live.ex:609
+#: lib/square_web/live/crm/components.ex:97
+#: lib/square_web/live/inventory/public_live.ex:626
 #, elixir-autogen, elixir-format
 msgid "Budget (RM)"
 msgstr "预算（RM）"
@@ -1496,7 +1493,7 @@ msgstr "独立式洋房"
 msgid "Buy"
 msgstr "买房"
 
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #, elixir-autogen, elixir-format
 msgid "Buy or rent"
 msgstr "买房或租房"
@@ -1525,7 +1522,7 @@ msgstr "日历预约"
 msgid "Call"
 msgstr "电话"
 
-#: lib/square_web/live/rentals/rental_live.ex:1033
+#: lib/square_web/live/rentals/rental_live.ex:1057
 #, elixir-autogen, elixir-format
 msgid "Call %{name} to agree a payment date"
 msgstr "致电%{name}商定付款日期"
@@ -1545,8 +1542,9 @@ msgstr "致电商定付款日期"
 #: lib/square_web/live/commissions/commission_live.ex:590
 #: lib/square_web/live/commissions/commission_live.ex:611
 #: lib/square_web/live/conversion_live.ex:218
-#: lib/square_web/live/crm/contact_live.ex:333
-#: lib/square_web/live/crm/enquiry_live.ex:285
+#: lib/square_web/live/crm/contact_live.ex:155
+#: lib/square_web/live/crm/contact_live.ex:213
+#: lib/square_web/live/crm/enquiry_live.ex:304
 #: lib/square_web/live/inventory/listing_live.ex:512
 #: lib/square_web/live/inventory/listing_live.ex:674
 #: lib/square_web/live/team_live.ex:133
@@ -1589,29 +1587,29 @@ msgstr "取消此邀请？"
 msgid "Cancel this repair?"
 msgstr "取消此次维修？"
 
-#: lib/square_web/live/viewings/calendar_live.ex:581
+#: lib/square_web/live/viewings/calendar_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Cancel this viewing and all pending reminders?"
 msgstr "要取消这次看房和所有待发送的提醒吗？"
 
-#: lib/square_web/live/appointments/visit_live.ex:309
+#: lib/square_web/live/appointments/visit_live.ex:312
 #, elixir-autogen, elixir-format
 msgid "Cancel this viewing?"
 msgstr "要取消这次看房吗？"
 
-#: lib/square_web/live/appointments/visit_live.ex:310
-#: lib/square_web/live/viewings/calendar_live.ex:582
+#: lib/square_web/live/appointments/visit_live.ex:313
+#: lib/square_web/live/viewings/calendar_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Cancel viewing"
 msgstr "取消看房"
 
 #: lib/square/activity.ex:58
-#: lib/square/viewings.ex:509
+#: lib/square/viewings.ex:518
 #: lib/square_web/live/communications/message_live.ex:303
 #: lib/square_web/live/crm/components.ex:25
 #: lib/square_web/live/maintenance/components.ex:28
-#: lib/square_web/live/rentals/rental_live.ex:319
-#: lib/square_web/live/viewings/calendar_live.ex:551
+#: lib/square_web/live/rentals/rental_live.ex:331
+#: lib/square_web/live/viewings/calendar_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Cancelled"
 msgstr "已取消"
@@ -1632,7 +1630,7 @@ msgstr "此系列的后续消息已取消。"
 msgid "Cancelled repair"
 msgstr "维修已取消"
 
-#: lib/square_web/live/rentals/rental_live.ex:308
+#: lib/square_web/live/rentals/rental_live.ex:320
 #, elixir-autogen, elixir-format
 msgid "Cash"
 msgstr "现金"
@@ -1644,7 +1642,7 @@ msgstr "更改权限"
 
 #: lib/square_web/live/account_live.ex:50
 #: lib/square_web/live/account_live.ex:80
-#: lib/square_web/live/search_live.ex:18
+#: lib/square_web/live/search_live.ex:19
 #, elixir-autogen, elixir-format
 msgid "Change password"
 msgstr "修改密码"
@@ -1664,7 +1662,7 @@ msgstr "更改维修日期"
 msgid "Change split"
 msgstr "修改分成"
 
-#: lib/square_web/live/appointments/visit_live.ex:303
+#: lib/square_web/live/appointments/visit_live.ex:306
 #, elixir-autogen, elixir-format
 msgid "Change time"
 msgstr "更改时间"
@@ -1694,7 +1692,7 @@ msgstr "更改登录邮箱会撤销现有访问权限并生成新的设置码。
 msgid "Charged %{amount}"
 msgstr "应付 %{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:1023
+#: lib/square_web/live/rentals/rental_live.ex:1047
 #, elixir-autogen, elixir-format
 msgid "Chasing paused"
 msgstr "催收已暂停"
@@ -1829,7 +1827,7 @@ msgstr "请检查退款日期和扣款金额。扣款须说明原因，且不能
 msgid "Check the room counts, floor area and description lengths."
 msgstr "请检查房间数量、面积和介绍长度。"
 
-#: lib/square/crm.ex:994
+#: lib/square/crm.ex:1000
 #, elixir-autogen, elixir-format
 msgid "Check the submitted details."
 msgstr "请核对提交的资料。"
@@ -1879,7 +1877,7 @@ msgstr "请核对路程所需时间"
 msgid "Check with owner"
 msgstr "与业主确认"
 
-#: lib/square_web/live/viewings/calendar_live.ex:536
+#: lib/square_web/live/viewings/calendar_live.ex:547
 #, elixir-autogen, elixir-format
 msgid "Check with the customer before selecting another day."
 msgstr "改选其他日期前，请先与客户确认。"
@@ -1894,7 +1892,7 @@ msgstr "请检查更改后重试。"
 msgid "Check your current password."
 msgstr "请检查当前密码。"
 
-#: lib/square_web/live/inventory/public_live.ex:250
+#: lib/square_web/live/inventory/public_live.ex:252
 #, elixir-autogen, elixir-format
 msgid "Check your details, then try again."
 msgstr "请核对资料后重试。"
@@ -1910,7 +1908,7 @@ msgid "Check your name and work email."
 msgstr "请检查姓名和工作邮箱。"
 
 #: lib/square_web/live/conversion_live.ex:213
-#: lib/square_web/live/viewings/calendar_live.ex:539
+#: lib/square_web/live/viewings/calendar_live.ex:550
 #, elixir-autogen, elixir-format
 msgid "Checking availability…"
 msgstr "正在检查空档…"
@@ -1921,7 +1919,7 @@ msgstr "正在检查空档…"
 msgid "Checking calendars…"
 msgstr "正在核对日程…"
 
-#: lib/square_web/live/appointments/visit_live.ex:288
+#: lib/square_web/live/appointments/visit_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Checking time…"
 msgstr "正在核对时间…"
@@ -1937,7 +1935,7 @@ msgstr "正在检查…"
 msgid "Checks every five minutes."
 msgstr "每五分钟检查一次。"
 
-#: lib/square_web/live/rentals/rental_live.ex:309
+#: lib/square_web/live/rentals/rental_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "Cheque"
 msgstr "支票"
@@ -1994,7 +1992,8 @@ msgstr "请选择不超过 2 MB 的 PNG 或 JPEG 标志图片，宽高均不能�
 msgid "Choose a colleague"
 msgstr "选择同事"
 
-#: lib/square_web/live/crm/enquiry_live.ex:305
+#: lib/square_web/live/crm/enquiry_live.ex:330
+#: lib/square_web/live/crm/enquiry_live.ex:348
 #, elixir-autogen, elixir-format
 msgid "Choose a contact"
 msgstr "选择联系人"
@@ -2009,12 +2008,12 @@ msgstr "请选择生效中的租约。"
 msgid "Choose a date on or after the advertised availability."
 msgstr "请选择房源可入住当日或以后的日期。"
 
-#: lib/square/viewings.ex:313
+#: lib/square/viewings.ex:322
 #, elixir-autogen, elixir-format
 msgid "Choose a date to contact the customer about another slot."
 msgstr "请选择与客户联系以另约时间的日期。"
 
-#: lib/square_web/live/appointments/visit_live.ex:103
+#: lib/square_web/live/appointments/visit_live.ex:104
 #, elixir-autogen, elixir-format
 msgid "Choose a date within the next 30 days."
 msgstr "请选择未来 30 天内的日期。"
@@ -2044,7 +2043,7 @@ msgstr "请选择要保存的文件。"
 msgid "Choose a fixed amount or a percentage."
 msgstr "请选择固定金额或百分比。"
 
-#: lib/square/viewings.ex:317
+#: lib/square/viewings.ex:326
 #, elixir-autogen, elixir-format
 msgid "Choose a follow-up for today or later."
 msgstr "请选择今天或之后的跟进日期。"
@@ -2054,7 +2053,7 @@ msgstr "请选择今天或之后的跟进日期。"
 msgid "Choose a listing action."
 msgstr "请选择房源操作。"
 
-#: lib/square_web/live/viewings/calendar_live.ex:461
+#: lib/square_web/live/viewings/calendar_live.ex:453
 #, elixir-autogen, elixir-format
 msgid "Choose a listing and customer before booking."
 msgstr "请先选择房源和客户，再预约。"
@@ -2074,22 +2073,22 @@ msgstr "请选择本公司的成员。"
 msgid "Choose a move-in date from today onwards, or leave the date flexible."
 msgstr "请选择今天或之后的入住日期，日期灵活可留空。"
 
-#: lib/square/crm.ex:565
+#: lib/square/crm.ex:571
 #, elixir-autogen, elixir-format
 msgid "Choose a move-in date from today onwards."
 msgstr "请选择今天或之后的入住日期。"
 
-#: lib/square_web/live/appointments/visit_live.ex:208
+#: lib/square_web/live/appointments/visit_live.ex:209
 #, elixir-autogen, elixir-format
 msgid "Choose a new time"
 msgstr "选择新时间"
 
-#: lib/square/rentals/ledger.ex:110
+#: lib/square/rentals/ledger.ex:112
 #, elixir-autogen, elixir-format
 msgid "Choose a payment method."
 msgstr "请选择付款方式。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:315
+#: lib/square_web/live/crm/enquiry_live.ex:358
 #, elixir-autogen, elixir-format
 msgid "Choose a property"
 msgstr "选择房产"
@@ -2139,7 +2138,7 @@ msgstr "请选择较小的照片。"
 msgid "Choose a tenancy for this inspection."
 msgstr "请选择本次验房对应的租约。"
 
-#: lib/square_web/live/appointments/visit_live.ex:245
+#: lib/square_web/live/appointments/visit_live.ex:248
 #: lib/square_web/live/discovery/components.ex:64
 #, elixir-autogen, elixir-format
 msgid "Choose a time"
@@ -2185,12 +2184,12 @@ msgstr "请选择有效的月份范围，起始月份应在前。"
 msgid "Choose a valid response."
 msgstr "请选择有效回复。"
 
-#: lib/square/crm.ex:609
+#: lib/square/crm.ex:615
 #, elixir-autogen, elixir-format
 msgid "Choose a valid stage."
 msgstr "请选择有效阶段。"
 
-#: lib/square_web/live/inventory/public_live.ex:543
+#: lib/square_web/live/inventory/public_live.ex:546
 #, elixir-autogen, elixir-format
 msgid "Choose a viewing time"
 msgstr "选择看房时间"
@@ -2222,7 +2221,7 @@ msgstr "请选择本中介中账号已启用的成员。"
 msgid "Choose an active team member."
 msgstr "请选择在职团队成员。"
 
-#: lib/square/discovery/filter.ex:57
+#: lib/square/discovery/filter.ex:71
 #, elixir-autogen, elixir-format
 msgid "Choose an area with a map location."
 msgstr "请选择有地图标记的地区。"
@@ -2257,17 +2256,17 @@ msgstr "请选择由您负责且可用的房产。"
 msgid "Choose an available space."
 msgstr "请选择可用单位。"
 
-#: lib/square_web/live/appointments/visit_live.ex:167
+#: lib/square_web/live/appointments/visit_live.ex:168
 #, elixir-autogen, elixir-format
 msgid "Choose an available time."
 msgstr "请选择可用时段。"
 
-#: lib/square/crm.ex:533
+#: lib/square/crm.ex:539
 #, elixir-autogen, elixir-format
 msgid "Choose an enquiry source."
 msgstr "请选择咨询来源。"
 
-#: lib/square_web/live/viewings/calendar_live.ex:451
+#: lib/square_web/live/viewings/calendar_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Choose an open enquiry"
 msgstr "选择尚未结案的咨询"
@@ -2298,11 +2297,12 @@ msgid "Choose another file"
 msgstr "选择其他文件"
 
 #: lib/square/crm.ex:417
+#: lib/square_web/live/crm/contact_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Choose at least one role."
 msgstr "请至少选择一个角色。"
 
-#: lib/square_web/live/inventory/public_live.ex:359
+#: lib/square_web/live/inventory/public_live.ex:361
 #, elixir-autogen, elixir-format
 msgid "Choose at least two saved homes to compare."
 msgstr "请从收藏中选择至少两套房源进行对比。"
@@ -2322,7 +2322,7 @@ msgstr "请从联系人中选择其他租客，不可重复。"
 msgid "Choose distinct tenants from this agency."
 msgstr "请选择本机构的租客，不可重复。"
 
-#: lib/square_web/live/rentals/rental_live.ex:863
+#: lib/square_web/live/rentals/rental_live.ex:887
 #, elixir-autogen, elixir-format
 msgid "Choose how to split this payment"
 msgstr "选择如何分摊这笔付款"
@@ -2392,7 +2392,7 @@ msgstr "请选择有权查看此记录的同事。"
 msgid "Choose the invoice date or a later date up to today."
 msgstr "请选择发票开具日至今天之间的日期。"
 
-#: lib/square_web/live/viewings/calendar_live.ex:458
+#: lib/square_web/live/viewings/calendar_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Choose time →"
 msgstr "选择时间 →"
@@ -2439,23 +2439,22 @@ msgstr "使用“对比”按钮选择两到四套房产。"
 msgid "Choose up to 10 photos."
 msgstr "最多可选择 10 张照片。"
 
-#: lib/square_web/live/inventory/public_live.ex:346
+#: lib/square_web/live/inventory/public_live.ex:348
 #, elixir-autogen, elixir-format
 msgid "Choose up to four homes. Highlighted rows show differences."
 msgstr "最多可选择四套房源。高亮行显示各房源的差异。"
 
-#: lib/square_web/live/today_live.ex:185
-#: lib/square_web/live/today_live.ex:314
+#: lib/square_web/live/today_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "Clear"
 msgstr "清除"
 
-#: lib/square_web/live/inventory/public_live.ex:433
+#: lib/square_web/live/inventory/public_live.ex:435
 #, elixir-autogen, elixir-format
 msgid "Clear all"
 msgstr "清空筛选"
 
-#: lib/square_web/live/search_live.ex:85
+#: lib/square_web/live/search_live.ex:87
 #, elixir-autogen, elixir-format
 msgid "Clear history"
 msgstr "清除历史记录"
@@ -2477,8 +2476,8 @@ msgstr "关闭"
 msgid "Close comparison"
 msgstr "关闭对比"
 
-#: lib/square_web/live/inventory/public_live.ex:442
-#: lib/square_web/live/inventory/public_live.ex:445
+#: lib/square_web/live/inventory/public_live.ex:444
+#: lib/square_web/live/inventory/public_live.ex:447
 #, elixir-autogen, elixir-format
 msgid "Close map"
 msgstr "关闭地图"
@@ -2488,7 +2487,7 @@ msgstr "关闭地图"
 msgid "Close preview"
 msgstr "关闭预览"
 
-#: lib/square_web/live/crm/enquiry_live.ex:539
+#: lib/square_web/live/crm/enquiry_live.ex:584
 #, elixir-autogen, elixir-format
 msgid "Closing reason (required)"
 msgstr "结案原因（必填）"
@@ -2561,7 +2560,7 @@ msgstr "佣金"
 
 #: lib/square_web/live/collections/collection_live.ex:213
 #: lib/square_web/live/discovery/components.ex:46
-#: lib/square_web/live/inventory/public_live.ex:464
+#: lib/square_web/live/inventory/public_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Compare"
 msgstr "对比"
@@ -2572,18 +2571,18 @@ msgid "Compare contacts"
 msgstr "比对联系人"
 
 #: lib/square_web/live/collections/collection_live.ex:159
-#: lib/square_web/live/inventory/public_live.ex:136
-#: lib/square_web/live/inventory/public_live.ex:292
+#: lib/square_web/live/inventory/public_live.ex:137
+#: lib/square_web/live/inventory/public_live.ex:294
 #, elixir-autogen, elixir-format
 msgid "Compare homes"
 msgstr "对比房源"
 
-#: lib/square_web/live/crm/enquiry_live.ex:478
+#: lib/square_web/live/crm/enquiry_live.ex:523
 #, elixir-autogen, elixir-format
 msgid "Compare the phone number and email before linking this request to an existing contact. Their saved details take priority."
 msgstr "关联到现有联系人前，请核对电话和电子邮箱。系统将优先使用已保存的资料。"
 
-#: lib/square_web/live/today_live.ex:283
+#: lib/square_web/live/today_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Complete"
 msgstr "完成"
@@ -2593,12 +2592,12 @@ msgstr "完成"
 msgid "Complete and record expense"
 msgstr "确认完工并登记费用"
 
-#: lib/square_web/live/rentals/rental_live.ex:1110
+#: lib/square_web/live/rentals/rental_live.ex:1134
 #, elixir-autogen, elixir-format
 msgid "Complete review"
 msgstr "完成审核"
 
-#: lib/square_web/live/rentals/rental_live.ex:1077
+#: lib/square_web/live/rentals/rental_live.ex:1101
 #, elixir-autogen, elixir-format
 msgid "Complete review and resume reminders"
 msgstr "完成审核并恢复提醒"
@@ -2615,10 +2614,10 @@ msgstr "请填写房产名称、地址和区域。"
 
 #: lib/square/activity.ex:60
 #: lib/square/activity.ex:254
-#: lib/square/viewings.ex:511
+#: lib/square/viewings.ex:520
 #: lib/square_web/live/crm/components.ex:26
 #: lib/square_web/live/maintenance/components.ex:27
-#: lib/square_web/live/viewings/calendar_live.ex:631
+#: lib/square_web/live/viewings/calendar_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Completed"
 msgstr "已完成"
@@ -2659,7 +2658,7 @@ msgstr "确认并安排向 %{count} 人发送"
 msgid "Confirm new password"
 msgstr "确认新密码"
 
-#: lib/square_web/live/rentals/rental_live.ex:400
+#: lib/square_web/live/rentals/rental_live.ex:413
 #, elixir-autogen, elixir-format
 msgid "Confirm occupancy"
 msgstr "确认入住"
@@ -2671,40 +2670,40 @@ msgid "Confirm password"
 msgstr "确认密码"
 
 #: lib/square_web/live/commissions/commission_live.ex:609
-#: lib/square_web/live/rentals/rental_live.ex:927
+#: lib/square_web/live/rentals/rental_live.ex:951
 #, elixir-autogen, elixir-format
 msgid "Confirm reversal"
 msgstr "确认冲销"
 
-#: lib/square_web/live/viewings/calendar_live.ex:542
+#: lib/square_web/live/viewings/calendar_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Confirm separately once the customer agrees."
 msgstr "客户同意后，请另行确认看房安排。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:498
+#: lib/square_web/live/crm/enquiry_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Confirm these are different people?"
 msgstr "确定这是不同的人吗？"
 
-#: lib/square_web/live/viewings/calendar_live.ex:660
+#: lib/square_web/live/viewings/calendar_live.ex:671
 #, elixir-autogen, elixir-format
 msgid "Confirm to schedule the notice and a reminder two hours before the viewing, if time permits."
 msgstr "确认后会安排发送通知。若时间允许，还会在看房前两小时提醒。"
 
 #: lib/square/crm.ex:98
-#: lib/square/viewings.ex:178
-#: lib/square_web/live/viewings/calendar_live.ex:575
+#: lib/square/viewings.ex:187
+#: lib/square_web/live/viewings/calendar_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Confirm viewing"
 msgstr "确认看房"
 
-#: lib/square_web/live/viewings/calendar_live.ex:665
+#: lib/square_web/live/viewings/calendar_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Confirmation"
 msgstr "确认"
 
 #: lib/square/activity.ex:57
-#: lib/square/viewings.ex:508
+#: lib/square/viewings.ex:517
 #: lib/square_web/live/crm/components.ex:23
 #, elixir-autogen, elixir-format
 msgid "Confirmed"
@@ -2737,12 +2736,7 @@ msgstr "联系人已回复"
 msgid "Contact customer"
 msgstr "联系客户"
 
-#: lib/square_web/live/crm/contact_live.ex:331
-#, elixir-autogen, elixir-format
-msgid "Contact details"
-msgstr "联系人资料"
-
-#: lib/square_web/live/crm/enquiry_live.ex:397
+#: lib/square_web/live/crm/enquiry_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "Contact history"
 msgstr "联系记录"
@@ -2763,7 +2757,7 @@ msgid "Contact request"
 msgstr "联系人提出的请求"
 
 #: lib/square/activity.ex:26
-#: lib/square_web/live/crm/enquiry_live.ex:221
+#: lib/square_web/live/crm/enquiry_live.ex:225
 #, elixir-autogen, elixir-format
 msgid "Contact reviewed"
 msgstr "已核对联系人"
@@ -2782,8 +2776,9 @@ msgstr "已联系"
 #: lib/square/activity.ex:377
 #: lib/square_web/components/layouts.ex:21
 #: lib/square_web/live/crm/contact_live.ex:11
-#: lib/square_web/live/crm/contact_live.ex:134
-#: lib/square_web/live/crm/contact_live.ex:194
+#: lib/square_web/live/crm/contact_live.ex:31
+#: lib/square_web/live/crm/contact_live.ex:225
+#: lib/square_web/live/search_live.ex:8
 #: lib/square_web/live/tools/transfer_live.ex:427
 #, elixir-autogen, elixir-format
 msgid "Contacts"
@@ -2799,17 +2794,17 @@ msgstr "联系人表格"
 msgid "Continue draft · %{name}"
 msgstr "继续编辑草稿 · %{name}"
 
-#: lib/square_web/live/viewings/calendar_live.ex:610
+#: lib/square_web/live/viewings/calendar_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "Continue enquiry"
 msgstr "继续跟进咨询"
 
-#: lib/square_web/live/crm/contact_live.ex:368
+#: lib/square_web/live/crm/contact_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Continue to enquiry"
 msgstr "继续填写咨询"
 
-#: lib/square_web/live/crm/contact_live.ex:368
+#: lib/square_web/live/crm/contact_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Continue to listing"
 msgstr "继续填写房源"
@@ -2834,7 +2829,7 @@ msgstr "承包商"
 msgid "Contractor quote"
 msgstr "承包商报价"
 
-#: lib/square_web/live/crm/contact_live.ex:258
+#: lib/square_web/live/crm/contact_live.ex:287
 #, elixir-autogen, elixir-format
 msgid "Conversation notes"
 msgstr "沟通备注"
@@ -2851,7 +2846,7 @@ msgstr "复制为草稿"
 
 #: lib/square_web/live/collections/collection_live.ex:176
 #: lib/square_web/live/crm/matching_components.ex:85
-#: lib/square_web/live/inventory/public_live.ex:518
+#: lib/square_web/live/inventory/public_live.ex:520
 #: lib/square_web/live/portals/portal_access_live.ex:100
 #: lib/square_web/live/viewings/calendar_live.ex:433
 #, elixir-autogen, elixir-format
@@ -2864,7 +2859,7 @@ msgstr "复制链接"
 msgid "Copy message"
 msgstr "复制消息"
 
-#: lib/square_web/live/appointments/visit_live.ex:325
+#: lib/square_web/live/appointments/visit_live.ex:328
 #, elixir-autogen, elixir-format
 msgid "Copy private link"
 msgstr "复制专属链接"
@@ -2919,7 +2914,7 @@ msgstr "无法处理此照片。请尝试较小的 JPEG、PNG 或 WebP 照片。
 msgid "Could not read that file. Try a text PDF, clear photo or pasted text."
 msgstr "无法读取该文件。请使用文字版 PDF、清晰照片或粘贴文本。"
 
-#: lib/square_web/live/inventory/public_live.ex:260
+#: lib/square_web/live/inventory/public_live.ex:262
 #, elixir-autogen, elixir-format
 msgid "Could not save the change. Try again."
 msgstr "无法保存更改，请重试。"
@@ -2929,7 +2924,7 @@ msgstr "无法保存更改，请重试。"
 msgid "Could not save these details. Reopen the record and check your access."
 msgstr "无法保存这些信息。请重新打开记录并检查访问权限。"
 
-#: lib/square_web/live/rentals/rental_live.ex:297
+#: lib/square_web/live/rentals/rental_live.ex:309
 #, elixir-autogen, elixir-format
 msgid "Could not save. Check the details and your access."
 msgstr "无法保存，请检查详情和访问权限。"
@@ -2991,7 +2986,8 @@ msgstr[0] "创建 %{count} 份草稿"
 msgid "Create 7-day link"
 msgstr "创建 7 天有效的链接"
 
-#: lib/square_web/live/search_live.ex:9
+#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:95
 #, elixir-autogen, elixir-format
 msgid "Create a listing"
 msgstr "新建房源"
@@ -3006,13 +3002,13 @@ msgstr "如需更改出租或出售类型，请新建房源。"
 msgid "Create draft"
 msgstr "创建草稿"
 
-#: lib/square_web/live/crm/contact_live.ex:242
-#: lib/square_web/live/crm/owner_live.ex:63
+#: lib/square_web/live/crm/contact_live.ex:271
+#: lib/square_web/live/crm/owner_live.ex:67
 #, elixir-autogen, elixir-format
 msgid "Create draft listing"
 msgstr "创建房源草稿"
 
-#: lib/square_web/live/crm/enquiry_live.ex:340
+#: lib/square_web/live/crm/enquiry_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Create enquiry"
 msgstr "创建咨询"
@@ -3047,7 +3043,7 @@ msgstr "创建订阅链接"
 msgid "Create workspace"
 msgstr "创建工作区"
 
-#: lib/square_web/live/today_live.ex:189
+#: lib/square_web/live/today_live.ex:196
 #, elixir-autogen, elixir-format
 msgid "Create your first listing"
 msgstr "创建第一个房源"
@@ -3068,7 +3064,7 @@ msgstr "当前描述"
 msgid "Current password"
 msgstr "当前密码"
 
-#: lib/square_web/live/rentals/rental_live.ex:540
+#: lib/square_web/live/rentals/rental_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Current term ends %{date} · %{rent} per month"
 msgstr "本租期于%{date}结束 · 月租%{rent}"
@@ -3083,30 +3079,26 @@ msgstr "当前负责人"
 msgid "Custom domain (optional)"
 msgstr "自定义域名（可选）"
 
-#: lib/square_web/live/crm/enquiry_live.ex:303
-#: lib/square_web/live/viewings/calendar_live.ex:482
-#: lib/square_web/live/viewings/calendar_live.ex:587
+#: lib/square_web/live/crm/enquiry_live.ex:323
+#: lib/square_web/live/crm/enquiry_live.ex:346
+#: lib/square_web/live/viewings/calendar_live.ex:495
+#: lib/square_web/live/viewings/calendar_live.ex:598
 #, elixir-autogen, elixir-format
 msgid "Customer"
 msgstr "客户"
 
-#: lib/square_web/live/viewings/calendar_live.ex:592
+#: lib/square_web/live/viewings/calendar_live.ex:603
 #, elixir-autogen, elixir-format
 msgid "Customer available"
 msgstr "客户方便的时间"
-
-#: lib/square_web/live/viewings/calendar_live.ex:506
-#, elixir-autogen, elixir-format
-msgid "Customer available from"
-msgstr "客户方便的开始时间"
 
 #: lib/square_web/live/crm/matching_components.ex:129
 #, elixir-autogen, elixir-format
 msgid "Customer preferences"
 msgstr "客户偏好"
 
-#: lib/square_web/live/crm/components.ex:58
-#: lib/square_web/live/crm/enquiry_live.ex:336
+#: lib/square_web/live/crm/components.ex:76
+#: lib/square_web/live/crm/enquiry_live.ex:379
 #, elixir-autogen, elixir-format
 msgid "Customer request"
 msgstr "客户需求"
@@ -3141,8 +3133,8 @@ msgstr "每日备份"
 msgid "Dark"
 msgstr "深色"
 
-#: lib/square_web/live/appointments/visit_live.ex:223
-#: lib/square_web/live/rentals/rental_live.ex:477
+#: lib/square_web/live/appointments/visit_live.ex:224
+#: lib/square_web/live/rentals/rental_live.ex:490
 #, elixir-autogen, elixir-format
 msgid "Date"
 msgstr "日期"
@@ -3163,7 +3155,7 @@ msgstr "每日行程"
 msgid "Day to plan"
 msgstr "行程日期"
 
-#: lib/square_web/live/rentals/rental_live.ex:700
+#: lib/square_web/live/rentals/rental_live.ex:713
 #, elixir-autogen, elixir-format
 msgid "Days before due date"
 msgstr "到期前天数"
@@ -3190,8 +3182,8 @@ msgstr "授权决定来源"
 
 #: lib/square/activity.ex:39
 #: lib/square_web/live/crm/components.ex:21
-#: lib/square_web/live/rentals/rental_live.ex:315
-#: lib/square_web/live/rentals/rental_live.ex:598
+#: lib/square_web/live/rentals/rental_live.ex:327
+#: lib/square_web/live/rentals/rental_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Declined"
 msgstr "已拒绝"
@@ -3222,7 +3214,7 @@ msgstr "押金"
 msgid "Deposit (RM)"
 msgstr "押金（RM）"
 
-#: lib/square_web/live/rentals/rental_live.ex:396
+#: lib/square_web/live/rentals/rental_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Deposit carried forward"
 msgstr "押金已结转"
@@ -3232,13 +3224,13 @@ msgstr "押金已结转"
 msgid "Deposit returned on %{date}"
 msgstr "押金已于%{date}退还"
 
-#: lib/square_web/live/rentals/rental_live.ex:325
-#: lib/square_web/live/rentals/rental_live.ex:397
+#: lib/square_web/live/rentals/rental_live.ex:337
+#: lib/square_web/live/rentals/rental_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Deposit settled"
 msgstr "押金已结清"
 
-#: lib/square_web/live/rentals/rental_live.ex:326
+#: lib/square_web/live/rentals/rental_live.ex:338
 #, elixir-autogen, elixir-format
 msgid "Deposit to settle"
 msgstr "押金待结算"
@@ -3273,7 +3265,7 @@ msgstr "介绍语言"
 msgid "Description updated."
 msgstr "房源描述已更新。"
 
-#: lib/square_web/live/crm/components.ex:80
+#: lib/square_web/live/crm/components.ex:98
 #, elixir-autogen, elixir-format
 msgid "Desired move-in"
 msgstr "期望入住日期"
@@ -3319,7 +3311,7 @@ msgid "Document name"
 msgstr "文件名称"
 
 #: lib/square_web/live/passport/passport_live.ex:289
-#: lib/square_web/live/rentals/rental_live.ex:426
+#: lib/square_web/live/rentals/rental_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Documents"
 msgstr "文件"
@@ -3365,7 +3357,7 @@ msgstr "下载模板"
 msgid "Draft"
 msgstr "草稿"
 
-#: lib/square_web/live/rentals/rental_live.ex:429
+#: lib/square_web/live/rentals/rental_live.ex:442
 #, elixir-autogen, elixir-format
 msgid "Draft agreement"
 msgstr "起草合同"
@@ -3396,7 +3388,7 @@ msgid "Draft outreach"
 msgstr "起草联络消息"
 
 #: lib/square_web/live/assistant/assistant_live.ex:9
-#: lib/square_web/live/crm/enquiry_live.ex:471
+#: lib/square_web/live/crm/enquiry_live.ex:516
 #, elixir-autogen, elixir-format
 msgid "Draft reply"
 msgstr "起草回复"
@@ -3411,7 +3403,7 @@ msgstr "已保存为私人草稿。"
 msgid "Draft tenancy terms"
 msgstr "起草租约条款"
 
-#: lib/square_web/live/search_live.ex:11
+#: lib/square_web/live/search_live.ex:12
 #, elixir-autogen, elixir-format
 msgid "Draft with help"
 msgstr "辅助起草"
@@ -3431,9 +3423,9 @@ msgstr "拖动或使用方向键环顾四周。"
 msgid "Drive time"
 msgstr "驾车时间"
 
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:788
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:801
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Due"
 msgstr "到期日"
@@ -3443,7 +3435,7 @@ msgstr "到期日"
 msgid "Due %{date}"
 msgstr "%{date}到期"
 
-#: lib/square_web/live/rentals/rental_live.ex:1026
+#: lib/square_web/live/rentals/rental_live.ex:1050
 #, elixir-autogen, elixir-format
 msgid "Due %{date} · Assigned to %{agent}"
 msgstr "%{date}到期 · 由%{agent}负责"
@@ -3458,11 +3450,6 @@ msgstr "预定时间为 %{time}（马来西亚时间）"
 msgid "Due by %{time} MYT"
 msgstr "截至 %{time} MYT 到期"
 
-#: lib/square_web/live/today_live.ex:132
-#, elixir-autogen, elixir-format
-msgid "Due on date"
-msgstr "当日到期"
-
 #: lib/square_web/live/portals/portal_live.ex:304
 #, elixir-autogen, elixir-format
 msgid "Due on day %{day}"
@@ -3475,11 +3462,10 @@ msgstr "每月%{day}日到期，若当月没有这一天，则在月底到期"
 
 #: lib/square_web/live/portals/portal_live.ex:113
 #: lib/square_web/live/portals/portal_live.ex:315
-#: lib/square_web/live/rentals/rental_live.ex:649
-#: lib/square_web/live/rentals/rental_live.ex:679
-#: lib/square_web/live/rentals/rental_live.ex:757
-#: lib/square_web/live/rentals/rental_live.ex:804
-#: lib/square_web/live/today_live.ex:7
+#: lib/square_web/live/rentals/rental_live.ex:662
+#: lib/square_web/live/rentals/rental_live.ex:692
+#: lib/square_web/live/rentals/rental_live.ex:770
+#: lib/square_web/live/rentals/rental_live.ex:817
 #, elixir-autogen, elixir-format
 msgid "Due today"
 msgstr "今天到期"
@@ -3499,12 +3485,13 @@ msgstr "时长"
 msgid "Edit"
 msgstr "编辑"
 
-#: lib/square_web/live/search_live.ex:24
+#: lib/square_web/live/search_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Edit agency"
 msgstr "编辑机构资料"
 
-#: lib/square_web/live/crm/contact_live.ex:204
+#: lib/square_web/live/crm/contact_live.ex:212
+#: lib/square_web/live/crm/contact_live.ex:233
 #, elixir-autogen, elixir-format
 msgid "Edit contact"
 msgstr "编辑联系人"
@@ -3529,9 +3516,10 @@ msgstr "编辑资料"
 msgid "Either"
 msgstr "均可"
 
-#: lib/square_web/live/appointments/visit_live.ex:269
-#: lib/square_web/live/crm/contact_live.ex:346
-#: lib/square_web/live/inventory/public_live.ex:594
+#: lib/square_web/live/appointments/visit_live.ex:272
+#: lib/square_web/live/crm/contact_live.ex:377
+#: lib/square_web/live/crm/enquiry_live.ex:338
+#: lib/square_web/live/inventory/public_live.ex:604
 #, elixir-autogen, elixir-format
 msgid "Email"
 msgstr "电子邮箱"
@@ -3551,7 +3539,7 @@ msgstr "结束代班"
 msgid "End cover? Work already transferred will stay with the covering colleague."
 msgstr "结束代班？已转交的工作仍由代班同事负责。"
 
-#: lib/square_web/live/rentals/rental_live.ex:612
+#: lib/square_web/live/rentals/rental_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "End date"
 msgstr "结束日期"
@@ -3561,22 +3549,22 @@ msgstr "结束日期"
 msgid "English voice note · MP3, M4A, WAV, WebM or OGG · 2 minutes, 8 MB"
 msgstr "英语语音备注 · MP3、M4A、WAV、WebM 或 OGG · 限 2 分钟、8 MB"
 
-#: lib/square_web/live/inventory/public_live.ex:561
+#: lib/square_web/live/inventory/public_live.ex:570
 #, elixir-autogen, elixir-format
 msgid "Enquire"
 msgstr "咨询"
 
 #: lib/square/activity.ex:379
 #: lib/square_web/components/layouts.ex:17
-#: lib/square_web/live/crm/enquiry_live.ex:24
-#: lib/square_web/live/crm/enquiry_live.ex:278
-#: lib/square_web/live/crm/enquiry_live.ex:389
+#: lib/square_web/live/crm/enquiry_live.ex:26
+#: lib/square_web/live/crm/enquiry_live.ex:299
+#: lib/square_web/live/crm/enquiry_live.ex:436
 #: lib/square_web/live/tools/transfer_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "Enquiries"
 msgstr "咨询"
 
-#: lib/square_web/live/crm/contact_live.ex:281
+#: lib/square_web/live/crm/contact_live.ex:310
 #, elixir-autogen, elixir-format
 msgid "Enquiries and preferences"
 msgstr "咨询与偏好"
@@ -3593,13 +3581,13 @@ msgstr "咨询 #%{id} · %{reason}"
 
 #: lib/square/activity.ex:248
 #: lib/square/communications.ex:41
-#: lib/square/viewings.ex:396
-#: lib/square/viewings.ex:397
+#: lib/square/viewings.ex:405
+#: lib/square/viewings.ex:406
 #, elixir-autogen, elixir-format
 msgid "Enquiry closed or listing withdrawn"
 msgstr "咨询已关闭或房源已下架"
 
-#: lib/square_web/live/inventory/public_live.ex:541
+#: lib/square_web/live/inventory/public_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Enquiry received"
 msgstr "已收到咨询"
@@ -3644,12 +3632,14 @@ msgstr "请输入备注。"
 msgid "Enter a payment reference up to 140 characters."
 msgstr "请输入付款参考号，最多 140 个字符。"
 
-#: lib/square/rentals/ledger.ex:114
+#: lib/square/rentals/ledger.ex:116
 #, elixir-autogen, elixir-format
 msgid "Enter a payment reference."
 msgstr "请输入付款参考号。"
 
 #: lib/square/crm.ex:209
+#: lib/square_web/live/crm/contact_live.ex:383
+#: lib/square_web/live/crm/enquiry_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Enter a phone number or email address."
 msgstr "请输入电话号码或电子邮箱地址。"
@@ -3664,7 +3654,7 @@ msgstr "请输入 7 至 15 位电话号码。"
 msgid "Enter a positive RM amount with at most two decimal places."
 msgstr "请输入大于零的令吉金额，最多两位小数。"
 
-#: lib/square/crm.ex:952
+#: lib/square/crm.ex:958
 #, elixir-autogen, elixir-format
 msgid "Enter a positive RM amount with up to two decimal places."
 msgstr "请输入大于零的 RM 金额，最多两位小数。"
@@ -3719,7 +3709,7 @@ msgstr "请简述更正原因。"
 msgid "Enter a template name and a message of up to 1,800 characters."
 msgstr "请输入模板名称和不超过 1,800 个字符的消息。"
 
-#: lib/square/crm.ex:956
+#: lib/square/crm.ex:962
 #, elixir-autogen, elixir-format
 msgid "Enter a valid RM amount."
 msgstr "请输入有效的 RM 金额。"
@@ -3734,8 +3724,8 @@ msgstr "请输入有效佣金，最多保留两位小数。"
 msgid "Enter a valid date and start time."
 msgstr "请输入有效的日期和开始时间。"
 
-#: lib/square/crm.ex:963
-#: lib/square/crm.ex:967
+#: lib/square/crm.ex:969
+#: lib/square/crm.ex:973
 #, elixir-autogen, elixir-format
 msgid "Enter a valid date."
 msgstr "请输入有效日期。"
@@ -3770,7 +3760,7 @@ msgstr "可进入的结束时间须晚于开始时间。"
 msgid "Enter an agency name."
 msgstr "请输入中介名称。"
 
-#: lib/square/rentals/ledger.ex:104
+#: lib/square/rentals/ledger.ex:106
 #, elixir-autogen, elixir-format
 msgid "Enter an amount above zero."
 msgstr "请输入大于零的金额。"
@@ -3795,7 +3785,7 @@ msgstr "请同时填写经纬度，或将两项都留空。"
 msgid "Enter both dates."
 msgstr "请填写起止日期。"
 
-#: lib/square/viewings.ex:310
+#: lib/square/viewings.ex:319
 #, elixir-autogen, elixir-format
 msgid "Enter feedback of up to 1,500 characters."
 msgstr "请输入反馈，最多 1,500 个字符。"
@@ -3820,7 +3810,7 @@ msgstr "经纪人分成比例须在 0 到 100 之间，最多保留两位小数�
 msgid "Enter the agreed rate to see the split."
 msgstr "输入约定费率即可查看分成。"
 
-#: lib/square/crm.ex:634
+#: lib/square/crm.ex:640
 #, elixir-autogen, elixir-format
 msgid "Enter the agreed sale value."
 msgstr "请输入议定售价。"
@@ -3870,7 +3860,7 @@ msgstr "请输入下一步行动和日期。"
 msgid "Enter the one-time code from your manager. It expires after 24 hours."
 msgstr "输入经理提供的一次性代码。代码在 24 小时内有效。"
 
-#: lib/square_web/live/rentals/rental_live.ex:262
+#: lib/square_web/live/rentals/rental_live.ex:274
 #, elixir-autogen, elixir-format
 msgid "Enter the promised payment date."
 msgstr "请输入承诺付款日期。"
@@ -3890,12 +3880,12 @@ msgstr "请填写介绍费，或清空介绍人姓名。"
 msgid "Enter your question."
 msgstr "请输入问题。"
 
-#: lib/square_web/live/rentals/rental_live.ex:501
+#: lib/square_web/live/rentals/rental_live.ex:514
 #, elixir-autogen, elixir-format
 msgid "Enter zero up to %{amount}."
 msgstr "请输入0至%{amount}之间的金额。"
 
-#: lib/square_web/live/rentals/rental_live.ex:724
+#: lib/square_web/live/rentals/rental_live.ex:737
 #, elixir-autogen, elixir-format
 msgid "Escalate after (days late)"
 msgstr "转人工审核（逾期天数）"
@@ -3925,7 +3915,7 @@ msgstr "现有联系人保持不变。"
 msgid "Expected four columns"
 msgstr "应有四列"
 
-#: lib/square_web/live/rentals/rental_live.ex:327
+#: lib/square_web/live/rentals/rental_live.ex:339
 #, elixir-autogen, elixir-format
 msgid "Expired"
 msgstr "已到期"
@@ -3952,8 +3942,8 @@ msgstr "导出 CSV"
 
 #: lib/square_web/live/communications/message_live.ex:302
 #: lib/square_web/live/crm/components.ex:33
-#: lib/square_web/live/rentals/rental_live.ex:320
-#: lib/square_web/live/viewings/calendar_live.ex:553
+#: lib/square_web/live/rentals/rental_live.ex:332
+#: lib/square_web/live/viewings/calendar_live.ex:564
 #, elixir-autogen, elixir-format
 msgid "Failed"
 msgstr "失败"
@@ -3988,12 +3978,12 @@ msgstr "2月"
 msgid "February"
 msgstr "2月"
 
-#: lib/square_web/live/viewings/calendar_live.ex:601
+#: lib/square_web/live/viewings/calendar_live.ex:612
 #, elixir-autogen, elixir-format
 msgid "Feedback"
 msgstr "反馈"
 
-#: lib/square_web/live/viewings/calendar_live.ex:635
+#: lib/square_web/live/viewings/calendar_live.ex:646
 #, elixir-autogen, elixir-format
 msgid "Feedback and next action"
 msgstr "反馈和下一步行动"
@@ -4013,22 +4003,22 @@ msgstr "归档至"
 msgid "Fill from document"
 msgstr "从文件填入"
 
-#: lib/square_web/live/today_live.ex:167
+#: lib/square_web/live/today_live.ex:174
 #, elixir-autogen, elixir-format
 msgid "Filter by agent"
 msgstr "按经纪人筛选"
 
-#: lib/square_web/live/today_live.ex:175
+#: lib/square_web/live/today_live.ex:182
 #, elixir-autogen, elixir-format
 msgid "Filter by property"
 msgstr "按房产筛选"
 
-#: lib/square_web/live/crm/contact_live.ex:153
+#: lib/square_web/live/crm/contact_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "Filter by role"
 msgstr "按角色筛选"
 
-#: lib/square_web/live/crm/enquiry_live.ex:343
+#: lib/square_web/live/crm/enquiry_live.ex:390
 #, elixir-autogen, elixir-format
 msgid "Filter by stage"
 msgstr "按阶段筛选"
@@ -4043,17 +4033,17 @@ msgstr "筛选佣金"
 msgid "Filter outbox"
 msgstr "筛选发件箱"
 
-#: lib/square_web/live/crm/owner_live.ex:44
+#: lib/square_web/live/crm/owner_live.ex:48
 #, elixir-autogen, elixir-format
 msgid "Filter owner stage"
 msgstr "筛选业主跟进阶段"
 
-#: lib/square_web/live/crm/enquiry_live.ex:413
+#: lib/square_web/live/crm/enquiry_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Find matches"
 msgstr "查找匹配房源"
 
-#: lib/square_web/live/search_live.ex:12
+#: lib/square_web/live/search_live.ex:13
 #, elixir-autogen, elixir-format
 msgid "Find opportunities"
 msgstr "查找商机"
@@ -4079,7 +4069,7 @@ msgstr "休假首日"
 msgid "First invoice on %{date}. Stop renewal at any time."
 msgstr "首张发票将于 %{date} 开具。您可随时停止续订。"
 
-#: lib/square_web/live/rentals/rental_live.ex:708
+#: lib/square_web/live/rentals/rental_live.ex:721
 #, elixir-autogen, elixir-format
 msgid "First late notice (days)"
 msgstr "首次逾期提醒（天）"
@@ -4095,8 +4085,8 @@ msgid "Fixed amount"
 msgstr "固定金额"
 
 #: lib/square_web/live/crm/components.ex:41
-#: lib/square_web/live/crm/components.ex:132
-#: lib/square_web/live/crm/components.ex:136
+#: lib/square_web/live/crm/components.ex:150
+#: lib/square_web/live/crm/components.ex:154
 #: lib/square_web/live/crm/matching_components.ex:150
 #: lib/square_web/live/crm/matching_components.ex:237
 #, elixir-autogen, elixir-format
@@ -4113,7 +4103,7 @@ msgstr "跟进"
 msgid "Follow up after viewing"
 msgstr "看房后跟进"
 
-#: lib/square_web/live/viewings/calendar_live.ex:602
+#: lib/square_web/live/viewings/calendar_live.ex:613
 #, elixir-autogen, elixir-format
 msgid "Follow up on %{date}"
 msgstr "于%{date}跟进"
@@ -4125,9 +4115,9 @@ msgid "Follow-up"
 msgstr "跟进"
 
 #: lib/square_web/live/assistant/assistant_live.ex:514
-#: lib/square_web/live/crm/contact_live.ex:252
-#: lib/square_web/live/crm/enquiry_live.ex:534
-#: lib/square_web/live/viewings/calendar_live.ex:643
+#: lib/square_web/live/crm/contact_live.ex:281
+#: lib/square_web/live/crm/enquiry_live.ex:579
+#: lib/square_web/live/viewings/calendar_live.ex:654
 #, elixir-autogen, elixir-format
 msgid "Follow-up date"
 msgstr "跟进日期"
@@ -4149,10 +4139,10 @@ msgstr "14 天内，任何持有链接的人都可以对比房源、收藏和提
 
 #: lib/square/activity.ex:397
 #: lib/square/crm/matching.ex:81
-#: lib/square/discovery/filter.ex:25
+#: lib/square/discovery/filter.ex:39
 #: lib/square_web/live/discovery/components.ex:134
 #: lib/square_web/live/inventory/listing_live.ex:820
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #: lib/square_web/live/stock/brochure_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "For rent"
@@ -4160,10 +4150,10 @@ msgstr "出租"
 
 #: lib/square/activity.ex:397
 #: lib/square/crm/matching.ex:81
-#: lib/square/discovery/filter.ex:25
+#: lib/square/discovery/filter.ex:39
 #: lib/square_web/live/discovery/components.ex:132
 #: lib/square_web/live/inventory/listing_live.ex:820
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #: lib/square_web/live/stock/brochure_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "For sale"
@@ -4200,6 +4190,7 @@ msgid "Friday"
 msgstr "星期五"
 
 #: lib/square_web/live/portals/portal_live.ex:223
+#: lib/square_web/live/viewings/calendar_live.ex:519
 #, elixir-autogen, elixir-format
 msgid "From"
 msgstr "从"
@@ -4212,7 +4203,7 @@ msgstr "从"
 msgid "From %{date}"
 msgstr "自%{date}起"
 
-#: lib/square/discovery/filter.ex:20
+#: lib/square/discovery/filter.ex:34
 #, elixir-autogen, elixir-format
 msgid "From RM%{amount}"
 msgstr "RM%{amount} 起"
@@ -4222,14 +4213,14 @@ msgstr "RM%{amount} 起"
 msgid "From month"
 msgstr "起始月份"
 
-#: lib/square_web/live/crm/contact_live.ex:337
+#: lib/square_web/live/crm/contact_live.ex:360
 #: lib/square_web/live/team_live.ex:140
 #: lib/square_web/live/team_live.ex:197
 #, elixir-autogen, elixir-format
 msgid "Full name"
 msgstr "姓名"
 
-#: lib/square_web/live/rentals/rental_live.ex:1145
+#: lib/square_web/live/rentals/rental_live.ex:1169
 #, elixir-autogen, elixir-format
 msgid "Full rent applies to each calendar month, including partial months. Billing dates move to the last day of shorter months."
 msgstr "每个自然月按整月收费，不足一个月也收全额。如当月没有该账单日，改为月末最后一天。"
@@ -4250,7 +4241,7 @@ msgstr "全套家具"
 msgid "Furnishing"
 msgstr "家具配置"
 
-#: lib/square_web/live/rentals/rental_live.ex:807
+#: lib/square_web/live/rentals/rental_live.ex:820
 #, elixir-autogen, elixir-format
 msgid "Future"
 msgstr "未到期"
@@ -4260,7 +4251,7 @@ msgstr "未到期"
 msgid "Future invoices stopped."
 msgstr "已停止开具后续发票。"
 
-#: lib/square_web/live/rentals/rental_live.ex:758
+#: lib/square_web/live/rentals/rental_live.ex:771
 #, elixir-autogen, elixir-format
 msgid "Future rent"
 msgstr "未来租金"
@@ -4285,12 +4276,12 @@ msgstr "获取报价"
 msgid "Get owner link"
 msgstr "获取业主链接"
 
-#: lib/square/crm.ex:612
+#: lib/square/crm.ex:618
 #, elixir-autogen, elixir-format
 msgid "Give a reason for closing this enquiry."
 msgstr "请填写关闭此咨询的原因。"
 
-#: lib/square/rentals/ledger.ex:174
+#: lib/square/rentals/ledger.ex:176
 #, elixir-autogen, elixir-format
 msgid "Give a reason for the reversal."
 msgstr "请填写冲销原因。"
@@ -4321,7 +4312,7 @@ msgstr "已授权"
 msgid "Guest favourite"
 msgstr "访客已收藏"
 
-#: lib/square_web/live/viewings/calendar_live.ex:480
+#: lib/square_web/live/viewings/calendar_live.ex:493
 #, elixir-autogen, elixir-format
 msgid "Guest requested %{date} MYT."
 msgstr "访客申请在 %{date} MYT 看房。"
@@ -4332,7 +4323,7 @@ msgid "Handle assigned enquiries, listings, contacts, viewings and rent. Team ac
 msgstr "处理分配给自己的咨询、房源、联系人、看房和租金。只有经理能管理团队权限和查看中介历史记录。"
 
 #: lib/square_web/live/assistant/assistant_live.ex:11
-#: lib/square_web/live/crm/enquiry_live.ex:419
+#: lib/square_web/live/crm/enquiry_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Handover"
 msgstr "工作交接"
@@ -4347,19 +4338,19 @@ msgstr "交接记录已更新。"
 msgid "Have you sent this message yourself?"
 msgstr "您已自行发送这条消息吗？"
 
-#: lib/square_web/live/inventory/public_live.ex:472
+#: lib/square_web/live/inventory/public_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Highest price"
 msgstr "价格从高到低"
 
-#: lib/square_web/live/crm/components.ex:97
+#: lib/square_web/live/crm/components.ex:115
 #: lib/square_web/live/maintenance/maintenance_live.ex:330
 #: lib/square_web/live/passport/passport_live.ex:290
 #, elixir-autogen, elixir-format
 msgid "History"
 msgstr "历史记录"
 
-#: lib/square_web/live/search_live.ex:14
+#: lib/square_web/live/search_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "History, documents and inspections"
 msgstr "历史记录、文件和验房"
@@ -4369,17 +4360,17 @@ msgstr "历史记录、文件和验房"
 msgid "Home"
 msgstr "住所"
 
-#: lib/square_web/live/inventory/public_live.ex:118
+#: lib/square_web/live/inventory/public_live.ex:119
 #, elixir-autogen, elixir-format
 msgid "Homes in %{market}"
 msgstr "%{market}的房源"
 
-#: lib/square_web/live/appointments/visit_live.ex:258
+#: lib/square_web/live/appointments/visit_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "How can the agent reach you? Enter a phone number or email."
 msgstr "经纪人如何联系你？请填写电话号码或电子邮箱。"
 
-#: lib/square_web/live/crm/contact_live.ex:364
+#: lib/square_web/live/crm/contact_live.ex:403
 #, elixir-autogen, elixir-format
 msgid "I checked the matching details and this is a different person."
 msgstr "我核对了匹配资料，确认是不同的人。"
@@ -4389,7 +4380,7 @@ msgstr "我核对了匹配资料，确认是不同的人。"
 msgid "I sent it"
 msgstr "我已发送"
 
-#: lib/square_web/live/rentals/rental_live.ex:738
+#: lib/square_web/live/rentals/rental_live.ex:751
 #, elixir-autogen, elixir-format
 msgid "If unpaid on %{date}, pause and assign a review."
 msgstr "若到%{date}仍未付款，暂停提醒并分配审核。"
@@ -4419,7 +4410,7 @@ msgstr "导入房源"
 msgid "Import my viewings once, or subscribe to a private link that shows busy times only. Calendar apps must be able to reach this server."
 msgstr "你可以一次性导入看房安排，也可以通过专属链接订阅忙碌时段。日历应用需要能访问此服务器。"
 
-#: lib/square_web/live/search_live.ex:23
+#: lib/square_web/live/search_live.ex:24
 #, elixir-autogen, elixir-format
 msgid "Import or export"
 msgstr "导入或导出"
@@ -4441,7 +4432,7 @@ msgstr "收件箱"
 msgid "Inbox views"
 msgstr "收件箱视图"
 
-#: lib/square_web/live/search_live.ex:12
+#: lib/square_web/live/search_live.ex:13
 #, elixir-autogen, elixir-format
 msgid "Inbox, mentions and suggested follow-ups"
 msgstr "收件箱、提及和跟进建议"
@@ -4487,7 +4478,7 @@ msgid "Inspection"
 msgstr "验房"
 
 #: lib/square_web/live/passport/passport_live.ex:288
-#: lib/square_web/live/rentals/rental_live.ex:423
+#: lib/square_web/live/rentals/rental_live.ex:436
 #, elixir-autogen, elixir-format
 msgid "Inspections"
 msgstr "验房"
@@ -4504,8 +4495,8 @@ msgstr "安装 Agency Square"
 
 #: lib/square/activity.ex:38
 #: lib/square_web/live/crm/components.ex:20
-#: lib/square_web/live/rentals/rental_live.ex:314
-#: lib/square_web/live/rentals/rental_live.ex:598
+#: lib/square_web/live/rentals/rental_live.ex:326
+#: lib/square_web/live/rentals/rental_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Interested"
 msgstr "有意向"
@@ -4525,7 +4516,7 @@ msgstr "内部交接 · 可能包含私人备注"
 msgid "Invalid or expired code. Ask your manager for a new setup code."
 msgstr "代码无效或已过期。请向经理索取新的设置码。"
 
-#: lib/square_web/live/today_live.ex:197
+#: lib/square_web/live/today_live.ex:204
 #: lib/square_web/live/tools/coverage_live.ex:115
 #, elixir-autogen, elixir-format
 msgid "Invite a colleague"
@@ -4536,7 +4527,7 @@ msgstr "邀请同事"
 msgid "Invite a team member"
 msgstr "邀请团队成员"
 
-#: lib/square_web/live/search_live.ex:21
+#: lib/square_web/live/search_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Invite a teammate"
 msgstr "邀请团队成员"
@@ -4586,7 +4577,7 @@ msgstr "发票已重新打开。现在可以录入正确的付款记录。"
 msgid "Invoices"
 msgstr "发票"
 
-#: lib/square_web/live/crm/components.ex:68
+#: lib/square_web/live/crm/components.ex:86
 #, elixir-autogen, elixir-format
 msgid "It may have been reassigned or removed."
 msgstr "记录可能已转交或删除。"
@@ -4626,12 +4617,12 @@ msgstr "6月"
 msgid "Keep a local record of your agency's service fees. No money is collected here."
 msgstr "在此记录公司的服务费。此处不收款。"
 
-#: lib/square_web/live/appointments/visit_live.ex:291
+#: lib/square_web/live/appointments/visit_live.ex:294
 #, elixir-autogen, elixir-format
 msgid "Keep current time"
 msgstr "保留原时间"
 
-#: lib/square/crm.ex:987
+#: lib/square/crm.ex:993
 #, elixir-autogen, elixir-format
 msgid "Keep each entry within %{limit} characters."
 msgstr "每项最多 %{limit} 个字符。"
@@ -4651,12 +4642,12 @@ msgstr "保留照片"
 msgid "Keep photo %{number}"
 msgstr "保留照片 %{number}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:499
+#: lib/square_web/live/crm/enquiry_live.ex:544
 #, elixir-autogen, elixir-format
 msgid "Keep separate"
 msgstr "分开保留"
 
-#: lib/square_web/live/appointments/visit_live.ex:313
+#: lib/square_web/live/appointments/visit_live.ex:316
 #, elixir-autogen, elixir-format
 msgid "Keep this link private. Anyone with it can change your viewing."
 msgstr "请妥善保管此链接。任何持有链接的人都能更改你的看房安排。"
@@ -4666,7 +4657,7 @@ msgstr "请妥善保管此链接。任何持有链接的人都能更改你的看
 msgid "Keep this link private. It expires %{date} at %{time} MYT."
 msgstr "请勿转发此链接。链接将于%{date} %{time}（马来西亚时间）失效。"
 
-#: lib/square_web/live/rentals/rental_live.ex:439
+#: lib/square_web/live/rentals/rental_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Keys returned %{date}"
 msgstr "%{date}归还钥匙"
@@ -4702,7 +4693,7 @@ msgstr "结束日（含当天）"
 msgid "Last day away"
 msgstr "休假最后一天"
 
-#: lib/square_web/live/rentals/rental_live.ex:584
+#: lib/square_web/live/rentals/rental_live.ex:597
 #, elixir-autogen, elixir-format
 msgid "Last response · %{status}"
 msgstr "上次答复 · %{status}"
@@ -4742,7 +4733,7 @@ msgstr "租赁产权"
 msgid "Leave"
 msgstr "休假"
 
-#: lib/square_web/live/search_live.ex:22
+#: lib/square_web/live/search_live.ex:23
 #, elixir-autogen, elixir-format
 msgid "Leave and handover"
 msgstr "休假与交接"
@@ -4752,7 +4743,7 @@ msgstr "休假与交接"
 msgid "Leave blank to keep your current website address."
 msgstr "留空即可保留当前网址。"
 
-#: lib/square_web/live/viewings/calendar_live.ex:647
+#: lib/square_web/live/viewings/calendar_live.ex:658
 #, elixir-autogen, elixir-format
 msgid "Leave blank to move a completed viewing to negotiation. A no-show needs a follow-up date."
 msgstr "看房完成后，留空即可进入洽谈阶段。若客户未到场，请填写跟进日期。"
@@ -4766,7 +4757,7 @@ msgstr "看房完成后，留空即可进入洽谈阶段。若客户未到场，
 msgid "Leave cover"
 msgstr "休假代班"
 
-#: lib/square_web/live/inventory/public_live.ex:582
+#: lib/square_web/live/inventory/public_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Leave your name and either an email or phone number."
 msgstr "请留下姓名及邮箱或电话号码。"
@@ -4781,25 +4772,25 @@ msgstr "浅色"
 msgid "Limit (RM)"
 msgstr "上限（RM）"
 
-#: lib/square_web/live/today_live.ex:191
+#: lib/square_web/live/today_live.ex:198
 #, elixir-autogen, elixir-format
 msgid "Link an owner, add the property details and photos, then preview the listing before it goes public."
 msgstr "选择业主，添加房产资料和照片，发布前先预览房源。"
 
-#: lib/square_web/live/inventory/public_live.ex:516
+#: lib/square_web/live/inventory/public_live.ex:518
 #, elixir-autogen, elixir-format
 msgid "Link copied"
 msgstr "链接已复制"
 
-#: lib/square_web/live/crm/enquiry_live.ex:492
+#: lib/square_web/live/crm/enquiry_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Link this enquiry to the selected contact?"
 msgstr "将此咨询关联到所选联系人吗？"
 
 #: lib/square/activity.ex:172
 #: lib/square/insights/rules.ex:256
-#: lib/square_web/live/crm/contact_live.ex:274
-#: lib/square_web/live/crm/enquiry_live.ex:313
+#: lib/square_web/live/crm/contact_live.ex:303
+#: lib/square_web/live/crm/enquiry_live.ex:356
 #, elixir-autogen, elixir-format
 msgid "Listing"
 msgstr "房源"
@@ -4826,7 +4817,7 @@ msgid "Listing history"
 msgstr "房源历史"
 
 #: lib/square/communications.ex:44
-#: lib/square/viewings.ex:479
+#: lib/square/viewings.ex:488
 #, elixir-autogen, elixir-format
 msgid "Listing or enquiry is no longer available"
 msgstr "房源或咨询已不可用"
@@ -4903,7 +4894,7 @@ msgid "Longitude"
 msgstr "经度"
 
 #: lib/square_web/live/crm/matching_components.ex:134
-#: lib/square_web/live/inventory/public_live.ex:389
+#: lib/square_web/live/inventory/public_live.ex:391
 #, elixir-autogen, elixir-format
 msgid "Looking to"
 msgstr "需求"
@@ -4919,7 +4910,7 @@ msgstr "未成交"
 msgid "Lost the link? Replacing it disables the previous one."
 msgstr "找不到链接？更换后旧链接将失效。"
 
-#: lib/square_web/live/inventory/public_live.ex:471
+#: lib/square_web/live/inventory/public_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Lowest price"
 msgstr "价格从低到高"
@@ -4934,7 +4925,7 @@ msgstr "价格从低到高"
 msgid "Maintenance"
 msgstr "维修"
 
-#: lib/square_web/live/search_live.ex:13
+#: lib/square_web/live/search_live.ex:14
 #, elixir-autogen, elixir-format
 msgid "Maintenance and expenses"
 msgstr "维修与支出"
@@ -4970,12 +4961,12 @@ msgstr "管理中介"
 msgid "Manage permissions"
 msgstr "管理授权"
 
-#: lib/square_web/live/today_live.ex:273
+#: lib/square_web/live/today_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Manage task"
 msgstr "管理任务"
 
-#: lib/square_web/live/today_live.ex:272
+#: lib/square_web/live/today_live.ex:280
 #, elixir-autogen, elixir-format
 msgid "Manage task %{title}"
 msgstr "管理任务「%{title}」"
@@ -4990,12 +4981,12 @@ msgstr "管理团队"
 msgid "Manage users and access, see agency records and history, reassign work and configure rent reminders."
 msgstr "管理用户和权限、查看中介资料和历史记录、重新分配工作并设置租金提醒。"
 
-#: lib/square_web/live/rentals/rental_live.ex:350
+#: lib/square_web/live/rentals/rental_live.ex:362
 #, elixir-autogen, elixir-format
 msgid "Managed by %{agent}"
 msgstr "经办人%{agent}"
 
-#: lib/square_web/components/layouts.ex:133
+#: lib/square_web/components/layouts.ex:135
 #: lib/square_web/live/account_live.ex:33
 #: lib/square_web/live/login_live.ex:103
 #: lib/square_web/live/team_live.ex:158
@@ -5016,13 +5007,13 @@ msgstr "请以经理身份登录。"
 msgid "Manual send recorded."
 msgstr "手动发送已记录。"
 
-#: lib/square_web/live/inventory/public_live.ex:448
+#: lib/square_web/live/inventory/public_live.ex:450
 #, elixir-autogen, elixir-format
 msgid "Map"
 msgstr "地图"
 
-#: lib/square_web/live/inventory/public_live.ex:442
-#: lib/square_web/live/inventory/public_live.ex:447
+#: lib/square_web/live/inventory/public_live.ex:444
+#: lib/square_web/live/inventory/public_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "Map & travel"
 msgstr "地图与出行"
@@ -5037,7 +5028,7 @@ msgstr "3月"
 msgid "March"
 msgstr "3月"
 
-#: lib/square_web/live/rentals/rental_live.ex:643
+#: lib/square_web/live/rentals/rental_live.ex:656
 #, elixir-autogen, elixir-format
 msgid "Mark a rental enquiry as won to start a tenancy."
 msgstr "将租赁咨询标为已成交即可创建租约。"
@@ -5053,7 +5044,7 @@ msgstr "标记为不适合"
 msgid "Mark read"
 msgstr "标为已读"
 
-#: lib/square_web/live/inventory/public_live.ex:325
+#: lib/square_web/live/inventory/public_live.ex:327
 #, elixir-autogen, elixir-format
 msgid "Mark seen"
 msgstr "标为已读"
@@ -5111,7 +5102,7 @@ msgstr "符合全部 %{total} 项偏好。"
 msgid "Matches for %{name}"
 msgstr "为%{name}匹配的房源"
 
-#: lib/square_web/live/inventory/public_live.ex:427
+#: lib/square_web/live/inventory/public_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "Max price (RM)"
 msgstr "最高价（RM）"
@@ -5127,12 +5118,12 @@ msgstr "5月"
 msgid "Meeting location"
 msgstr "见面地点"
 
-#: lib/square_web/live/viewings/calendar_live.ex:590
+#: lib/square_web/live/viewings/calendar_live.ex:601
 #, elixir-autogen, elixir-format
 msgid "Meeting point"
 msgstr "见面地点"
 
-#: lib/square_web/live/viewings/calendar_live.ex:514
+#: lib/square_web/live/viewings/calendar_live.ex:525
 #, elixir-autogen, elixir-format
 msgid "Meeting point shared with customer"
 msgstr "告知客户的见面地点"
@@ -5147,7 +5138,7 @@ msgstr "提及"
 msgid "Mention a colleague"
 msgstr "提及同事"
 
-#: lib/square_web/components/layouts.ex:77
+#: lib/square_web/components/layouts.ex:78
 #, elixir-autogen, elixir-format
 msgid "Menu"
 msgstr "菜单"
@@ -5157,14 +5148,14 @@ msgstr "菜单"
 msgid "Merge fields"
 msgstr "合并字段"
 
-#: lib/square_web/live/crm/enquiry_live.ex:493
+#: lib/square_web/live/crm/enquiry_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Merge with %{name}"
 msgstr "与%{name}合并"
 
 #: lib/square_web/live/communications/message_live.ex:401
 #: lib/square_web/live/communications/message_live.ex:652
-#: lib/square_web/live/inventory/public_live.ex:623
+#: lib/square_web/live/inventory/public_live.ex:617
 #, elixir-autogen, elixir-format
 msgid "Message"
 msgstr "留言"
@@ -5187,22 +5178,17 @@ msgstr "含独立链接的消息"
 msgid "Messages"
 msgstr "消息"
 
-#: lib/square_web/live/rentals/rental_live.ex:851
+#: lib/square_web/live/rentals/rental_live.ex:875
 #, elixir-autogen, elixir-format
 msgid "Method"
 msgstr "付款方式"
 
-#: lib/square_web/live/inventory/public_live.ex:418
+#: lib/square_web/live/inventory/public_live.ex:420
 #, elixir-autogen, elixir-format
 msgid "Min price (RM)"
 msgstr "最低价（RM）"
 
-#: lib/square_web/live/viewings/calendar_live.ex:496
-#, elixir-autogen, elixir-format
-msgid "Minutes"
-msgstr "分钟"
-
-#: lib/square_web/live/rentals/rental_live.ex:1037
+#: lib/square_web/live/rentals/rental_live.ex:1061
 #, elixir-autogen, elixir-format
 msgid "Missed promise"
 msgstr "未按承诺付款"
@@ -5222,28 +5208,28 @@ msgstr "周一"
 msgid "Monday"
 msgstr "星期一"
 
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:788
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:801
 #, elixir-autogen, elixir-format
 msgid "Month"
 msgstr "月份"
 
-#: lib/square_web/live/rentals/rental_live.ex:774
+#: lib/square_web/live/rentals/rental_live.ex:787
 #, elixir-autogen, elixir-format
 msgid "Monthly charges"
 msgstr "每月账单"
 
 #: lib/square_web/live/commissions/commission_live.ex:306
-#: lib/square_web/live/rentals/rental_live.ex:647
-#: lib/square_web/live/rentals/rental_live.ex:673
-#: lib/square_web/live/rentals/rental_live.ex:1137
+#: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:686
+#: lib/square_web/live/rentals/rental_live.ex:1161
 #, elixir-autogen, elixir-format
 msgid "Monthly rent"
 msgstr "月租金"
 
 #: lib/square_web/live/assistant/assistant_live.ex:465
 #: lib/square_web/live/conversion_live.ex:178
-#: lib/square_web/live/rentals/rental_live.ex:619
+#: lib/square_web/live/rentals/rental_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Monthly rent (RM)"
 msgstr "月租（RM）"
@@ -5290,8 +5276,8 @@ msgstr "将照片 %{number} 后移"
 msgid "Move-in"
 msgstr "入住"
 
-#: lib/square_web/live/crm/components.ex:139
-#: lib/square_web/live/inventory/public_live.ex:614
+#: lib/square_web/live/crm/components.ex:157
+#: lib/square_web/live/inventory/public_live.ex:631
 #, elixir-autogen, elixir-format
 msgid "Move-in date"
 msgstr "入住日期"
@@ -5302,7 +5288,7 @@ msgstr "入住日期"
 msgid "Move-out"
 msgstr "退租"
 
-#: lib/square_web/live/rentals/rental_live.ex:439
+#: lib/square_web/live/rentals/rental_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Moved in %{date}"
 msgstr "%{date}入住"
@@ -5312,14 +5298,14 @@ msgstr "%{date}入住"
 msgid "Moved out %{date}"
 msgstr "已于%{date}退租"
 
-#: lib/square_web/components/layouts.ex:130
+#: lib/square_web/components/layouts.ex:132
 #: lib/square_web/live/account_live.ex:9
 #: lib/square_web/live/account_live.ex:21
 #, elixir-autogen, elixir-format
 msgid "My account"
 msgstr "我的账号"
 
-#: lib/square_web/live/search_live.ex:18
+#: lib/square_web/live/search_live.ex:19
 #, elixir-autogen, elixir-format
 msgid "My account and sign out"
 msgstr "我的账户和退出登录"
@@ -5344,7 +5330,7 @@ msgstr "请为房间命名，以便区分其他单位。"
 msgid "Names, email addresses, phones and roles."
 msgstr "姓名、邮箱、电话和角色。"
 
-#: lib/square/discovery/filter.ex:22
+#: lib/square/discovery/filter.ex:36
 #, elixir-autogen, elixir-format
 msgid "Near %{area}"
 msgstr "%{area}附近"
@@ -5387,16 +5373,22 @@ msgstr "净收入"
 msgid "New"
 msgstr "新咨询"
 
-#: lib/square_web/live/crm/contact_live.ex:135
+#: lib/square_web/live/crm/contact_live.ex:33
+#: lib/square_web/live/crm/contact_live.ex:167
+#: lib/square_web/live/crm/enquiry_live.ex:330
+#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "New contact"
 msgstr "新建联系人"
 
 #: lib/square_web/controllers/install_controller.ex:16
-#: lib/square_web/live/crm/contact_live.ex:213
-#: lib/square_web/live/crm/enquiry_live.ex:279
-#: lib/square_web/live/crm/enquiry_live.ex:285
-#: lib/square_web/live/today_live.ex:231
+#: lib/square_web/live/crm/contact_live.ex:242
+#: lib/square_web/live/crm/enquiry_live.ex:299
+#: lib/square_web/live/crm/enquiry_live.ex:305
+#: lib/square_web/live/search_live.ex:92
+#: lib/square_web/live/today_live.ex:239
+#: lib/square_web/live/viewings/calendar_live.ex:454
 #, elixir-autogen, elixir-format
 msgid "New enquiry"
 msgstr "新建咨询"
@@ -5412,7 +5404,7 @@ msgstr "新增房源"
 msgid "New match"
 msgstr "新匹配"
 
-#: lib/square_web/live/inventory/public_live.ex:323
+#: lib/square_web/live/inventory/public_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "New matches"
 msgstr "新匹配的房源"
@@ -5428,7 +5420,7 @@ msgstr "新号码 · 需要授权"
 msgid "New password · 12 or more characters"
 msgstr "新密码 · 至少 12 个字符"
 
-#: lib/square_web/live/search_live.ex:9
+#: lib/square_web/live/search_live.ex:10
 #, elixir-autogen, elixir-format
 msgid "New property for rent or sale"
 msgstr "新增出租或出售的房产"
@@ -5449,8 +5441,8 @@ msgid "Next"
 msgstr "下一页"
 
 #: lib/square_web/live/assistant/assistant_live.ex:507
-#: lib/square_web/live/crm/contact_live.ex:254
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/crm/contact_live.ex:283
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Next action"
 msgstr "下一步"
@@ -5460,7 +5452,7 @@ msgstr "下一步"
 msgid "Next day"
 msgstr "后一天"
 
-#: lib/square_web/live/viewings/calendar_live.ex:527
+#: lib/square_web/live/viewings/calendar_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Next free slots"
 msgstr "接下来的可选时段"
@@ -5470,7 +5462,7 @@ msgstr "接下来的可选时段"
 msgid "Next invoice on %{date}"
 msgstr "下次开票日期为 %{date}"
 
-#: lib/square_web/live/rentals/rental_live.ex:605
+#: lib/square_web/live/rentals/rental_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "Next term begins %{date}. The parties, space, deposit and billing day stay the same."
 msgstr "下期租约于%{date}开始。签约双方、出租空间、押金和账单日保持不变。"
@@ -5490,12 +5482,12 @@ msgstr "下一周"
 msgid "No"
 msgstr "否"
 
-#: lib/square_web/live/crm/enquiry_live.ex:368
+#: lib/square_web/live/crm/enquiry_live.ex:415
 #, elixir-autogen, elixir-format
 msgid "No action due"
 msgstr "暂无待办"
 
-#: lib/square_web/live/crm/components.ex:98
+#: lib/square_web/live/crm/components.ex:116
 #, elixir-autogen, elixir-format
 msgid "No activity recorded."
 msgstr "暂无活动记录。"
@@ -5530,7 +5522,7 @@ msgstr "未保存更改。%{reason}"
 msgid "No contacts in this segment."
 msgstr "此群体中没有联系人。"
 
-#: lib/square_web/live/crm/contact_live.ex:167
+#: lib/square_web/live/crm/contact_live.ex:191
 #, elixir-autogen, elixir-format
 msgid "No contacts with this role."
 msgstr "此角色下暂无联系人。"
@@ -5550,27 +5542,27 @@ msgstr "没有符合条件的交易。"
 msgid "No dismissed items still apply."
 msgstr "已忽略的事项都已失效。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:357
+#: lib/square_web/live/crm/enquiry_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "No enquiries at this stage."
 msgstr "此阶段暂无咨询。"
 
-#: lib/square_web/live/inventory/public_live.ex:551
+#: lib/square_web/live/inventory/public_live.ex:556
 #, elixir-autogen, elixir-format
 msgid "No enquiry has been recorded."
 msgstr "未记录任何咨询。"
 
-#: lib/square_web/live/appointments/visit_live.ex:236
+#: lib/square_web/live/appointments/visit_live.ex:237
 #, elixir-autogen, elixir-format
 msgid "No free times that day. Try another date."
 msgstr "当天没有空档。请换个日期。"
 
-#: lib/square_web/live/inventory/public_live.ex:492
+#: lib/square_web/live/inventory/public_live.ex:494
 #, elixir-autogen, elixir-format
 msgid "No homes are available in %{market} right now."
 msgstr "%{market}暂无可租售的房源。"
 
-#: lib/square_web/live/inventory/public_live.ex:494
+#: lib/square_web/live/inventory/public_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "No homes match these filters."
 msgstr "没有符合筛选条件的房源。"
@@ -5595,7 +5587,7 @@ msgstr "尚未分配房源。创建草稿以开始。"
 msgid "No map locations for these filters."
 msgstr "地图上没有符合筛选条件的位置。"
 
-#: lib/square_web/live/search_live.ex:91
+#: lib/square_web/live/search_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "No matches."
 msgstr "没有匹配结果。"
@@ -5615,7 +5607,7 @@ msgstr "暂无匹配记录。"
 msgid "No messages here yet."
 msgstr "暂无消息。"
 
-#: lib/square_web/live/viewings/calendar_live.ex:663
+#: lib/square_web/live/viewings/calendar_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "No notices were scheduled."
 msgstr "未安排任何通知。"
@@ -5635,7 +5627,7 @@ msgstr "暂无可分配的未结咨询。"
 msgid "No owner conversation logged for %{days} days. Share a property update."
 msgstr "已有 %{days} 天未记录与业主的沟通。请告知房产近况。"
 
-#: lib/square_web/live/crm/owner_live.ex:53
+#: lib/square_web/live/crm/owner_live.ex:57
 #, elixir-autogen, elixir-format
 msgid "No owners at this stage."
 msgstr "此阶段暂无业主。"
@@ -5650,7 +5642,7 @@ msgstr "尚未使用密码登录"
 msgid "No payments recorded yet."
 msgstr "暂无付款记录。"
 
-#: lib/square_web/live/rentals/rental_live.ex:891
+#: lib/square_web/live/rentals/rental_live.ex:915
 #, elixir-autogen, elixir-format
 msgid "No payments recorded."
 msgstr "暂无付款记录。"
@@ -5741,15 +5733,15 @@ msgstr "%{date}没有看房安排。"
 msgid "No viewings this week. Start from an open enquiry to book one."
 msgstr "本周没有看房安排。请从尚未结案的咨询中预约看房。"
 
-#: lib/square_web/live/today_live.ex:313
+#: lib/square_web/live/today_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "No work matches these filters."
 msgstr "没有符合筛选条件的任务。"
 
 #: lib/square/activity.ex:61
-#: lib/square/viewings.ex:506
+#: lib/square/viewings.ex:515
 #: lib/square_web/live/crm/components.ex:9
-#: lib/square_web/live/viewings/calendar_live.ex:631
+#: lib/square_web/live/viewings/calendar_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "No-show"
 msgstr "未到场"
@@ -5841,7 +5833,7 @@ msgstr "10月"
 msgid "October"
 msgstr "10月"
 
-#: lib/square_web/live/crm/enquiry_live.ex:458
+#: lib/square_web/live/crm/enquiry_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "Off market"
 msgstr "已下架"
@@ -5867,7 +5859,7 @@ msgstr "推荐其他房产"
 msgid "Offer another viewing"
 msgstr "建议再次看房"
 
-#: lib/square_web/live/rentals/rental_live.ex:561
+#: lib/square_web/live/rentals/rental_live.ex:574
 #, elixir-autogen, elixir-format
 msgid "Offer closed. New terms need a new tenancy."
 msgstr "此方案已关闭，新条款需新建租约。"
@@ -5882,7 +5874,7 @@ msgstr "办公室"
 msgid "Old split voided. Change the amounts and save the new split."
 msgstr "旧分成已作废。请修改金额并保存新分成。"
 
-#: lib/square_web/live/rentals/rental_live.ex:564
+#: lib/square_web/live/rentals/rental_live.ex:577
 #, elixir-autogen, elixir-format
 msgid "Once signed, activate to reserve the space and carry over the deposit. Billing starts with the first unbilled month."
 msgstr "签署后请确认生效，以保留该空间并结转押金。账单从首个未计费月份开始。"
@@ -5892,7 +5884,7 @@ msgstr "签署后请确认生效，以保留该空间并结转押金。账单从
 msgid "Only %{amount} remains due for this recipient."
 msgstr "这位收款人仅剩 %{amount} 未付。"
 
-#: lib/square/rentals/ledger.ex:130
+#: lib/square/rentals/ledger.ex:132
 #, elixir-autogen, elixir-format
 msgid "Only %{amount} remains outstanding. Excess payments cannot be recorded."
 msgstr "仅剩%{amount}未付，不能登记超额付款。"
@@ -5929,7 +5921,7 @@ msgstr "打开"
 msgid "Open %{name}’s enquiry in a new tab"
 msgstr "在新标签页中打开 %{name} 的咨询"
 
-#: lib/square_web/live/search_live.ex:14
+#: lib/square_web/live/search_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "Open a property"
 msgstr "打开房产"
@@ -5939,12 +5931,12 @@ msgstr "打开房产"
 msgid "Open a record and choose Team notes to start a conversation."
 msgstr "打开一条记录，选择“团队备注”开始讨论。"
 
-#: lib/square_web/live/search_live.ex:15
+#: lib/square_web/live/search_live.ex:16
 #, elixir-autogen, elixir-format
 msgid "Open a tenancy"
 msgstr "打开租约"
 
-#: lib/square_web/live/search_live.ex:17
+#: lib/square_web/live/search_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Open an owner or tenant contact"
 msgstr "打开业主或租客的联系人资料"
@@ -5977,12 +5969,12 @@ msgstr "查看咨询"
 
 #: lib/square_web/live/commissions/commission_live.ex:298
 #: lib/square_web/live/insights/inbox_live.ex:96
-#: lib/square_web/live/viewings/calendar_live.ex:610
+#: lib/square_web/live/viewings/calendar_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "Open enquiry"
 msgstr "查看咨询"
 
-#: lib/square_web/live/today_live.ex:322
+#: lib/square_web/live/today_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Open inbox →"
 msgstr "打开收件箱 →"
@@ -5998,12 +5990,12 @@ msgid "Open listing"
 msgstr "查看房源"
 
 #: lib/square_web/live/assistant/assistant_live.ex:611
-#: lib/square_web/live/crm/enquiry_live.ex:289
+#: lib/square_web/live/crm/enquiry_live.ex:312
 #, elixir-autogen, elixir-format
 msgid "Open listings"
 msgstr "打开房源列表"
 
-#: lib/square_web/live/rentals/rental_live.ex:550
+#: lib/square_web/live/rentals/rental_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Open next term"
 msgstr "打开下期租约"
@@ -6029,7 +6021,7 @@ msgstr "查看租赁"
 msgid "Open setup using the server address."
 msgstr "请用服务器地址打开设置页面。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:449
+#: lib/square_web/live/crm/enquiry_live.ex:496
 #: lib/square_web/live/insights/inbox_live.ex:101
 #, elixir-autogen, elixir-format
 msgid "Open tenancy"
@@ -6041,7 +6033,8 @@ msgid "Open the renewed term to record a move-out."
 msgstr "请打开续签的租约记录搬出。"
 
 #: lib/square/assistant.ex:155
-#: lib/square_web/live/crm/enquiry_live.ex:438
+#: lib/square_web/live/crm/enquiry_live.ex:485
+#: lib/square_web/live/viewings/calendar_live.ex:469
 #, elixir-autogen, elixir-format
 msgid "Open viewing"
 msgstr "查看看房安排"
@@ -6066,7 +6059,7 @@ msgstr "或分别分享各房源链接"
 msgid "Original enquiry"
 msgstr "原始咨询"
 
-#: lib/square_web/live/rentals/rental_live.ex:310
+#: lib/square_web/live/rentals/rental_live.ex:322
 #, elixir-autogen, elixir-format
 msgid "Other"
 msgstr "其他"
@@ -6077,12 +6070,12 @@ msgid "Other fees (RM)"
 msgstr "其他费用（RM）"
 
 #: lib/square_web/live/communications/message_live.ex:7
-#: lib/square_web/live/crm/contact_live.ex:306
+#: lib/square_web/live/crm/contact_live.ex:335
 #, elixir-autogen, elixir-format
 msgid "Outbox"
 msgstr "发件箱"
 
-#: lib/square_web/live/viewings/calendar_live.ex:629
+#: lib/square_web/live/viewings/calendar_live.ex:640
 #, elixir-autogen, elixir-format
 msgid "Outcome"
 msgstr "结果"
@@ -6108,9 +6101,9 @@ msgstr "超出预算"
 
 #: lib/square_web/live/portals/portal_live.ex:112
 #: lib/square_web/live/portals/portal_live.ex:310
-#: lib/square_web/live/rentals/rental_live.ex:647
-#: lib/square_web/live/rentals/rental_live.ex:676
-#: lib/square_web/live/rentals/rental_live.ex:756
+#: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:689
+#: lib/square_web/live/rentals/rental_live.ex:769
 #, elixir-autogen, elixir-format
 msgid "Overdue"
 msgstr "逾期"
@@ -6134,7 +6127,7 @@ msgstr "概览"
 #: lib/square_web/live/maintenance/maintenance_live.ex:208
 #: lib/square_web/live/passport/passport_components.ex:112
 #: lib/square_web/live/passport/passport_live.ex:301
-#: lib/square_web/live/rentals/rental_live.ex:1123
+#: lib/square_web/live/rentals/rental_live.ex:1147
 #: lib/square_web/live/tools/transfer_live.ex:243
 #, elixir-autogen, elixir-format
 msgid "Owner"
@@ -6151,7 +6144,7 @@ msgstr "业主和租客"
 msgid "Owner approved quote"
 msgstr "业主已批准报价"
 
-#: lib/square_web/live/crm/contact_live.ex:236
+#: lib/square_web/live/crm/contact_live.ex:265
 #, elixir-autogen, elixir-format
 msgid "Owner conversation"
 msgstr "业主沟通"
@@ -6172,7 +6165,7 @@ msgstr "潜在业主"
 msgid "Owner pipeline"
 msgstr "业主跟进"
 
-#: lib/square_web/live/crm/contact_live.ex:117
+#: lib/square_web/live/crm/contact_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "Owner pipeline updated"
 msgstr "业主跟进已更新"
@@ -6189,7 +6182,7 @@ msgstr "业主门户"
 msgid "Owner record"
 msgstr "业主档案"
 
-#: lib/square_web/live/crm/contact_live.ex:249
+#: lib/square_web/live/crm/contact_live.ex:278
 #, elixir-autogen, elixir-format
 msgid "Owner stage"
 msgstr "业主阶段"
@@ -6292,7 +6285,7 @@ msgstr "粘贴租约条款或上传文件"
 msgid "Paste this private link into your calendar app. Shown once."
 msgstr "请将此专属链接粘贴到日历应用中。链接只显示一次。"
 
-#: lib/square_web/live/rentals/rental_live.ex:969
+#: lib/square_web/live/rentals/rental_live.ex:993
 #, elixir-autogen, elixir-format
 msgid "Pause and assign a review on %{date} if unpaid."
 msgstr "若到%{date}仍未付款，暂停提醒并分配审核。"
@@ -6302,7 +6295,7 @@ msgstr "若到%{date}仍未付款，暂停提醒并分配审核。"
 msgid "Pause checks"
 msgstr "暂停检查"
 
-#: lib/square_web/live/rentals/rental_live.ex:988
+#: lib/square_web/live/rentals/rental_live.ex:1012
 #, elixir-autogen, elixir-format
 msgid "Pause reminders"
 msgstr "暂停提醒"
@@ -6317,31 +6310,30 @@ msgstr "已暂停 · %{reason}"
 msgid "Paused · staff access changed"
 msgstr "已暂停 · 员工权限有变"
 
-#: lib/square_web/live/rentals/rental_live.ex:847
+#: lib/square_web/live/rentals/rental_live.ex:871
 #, elixir-autogen, elixir-format
 msgid "Payment date"
 msgstr "付款日期"
 
 #: lib/square_web/live/commissions/commission_live.ex:338
-#: lib/square_web/live/rentals/rental_live.ex:890
+#: lib/square_web/live/rentals/rental_live.ex:914
 #, elixir-autogen, elixir-format
 msgid "Payment history"
 msgstr "付款记录"
 
 #: lib/square/activity.ex:111
-#: lib/square_web/live/rentals/rental_live.ex:1038
+#: lib/square_web/live/rentals/rental_live.ex:1062
 #, elixir-autogen, elixir-format
 msgid "Payment promised"
 msgstr "已承诺付款"
 
-#: lib/square_web/live/rentals/rental_live.ex:956
+#: lib/square_web/live/rentals/rental_live.ex:980
 #, elixir-autogen, elixir-format
 msgid "Payment promised for %{date}."
 msgstr "承诺于%{date}付款。"
 
 #: lib/square_web/live/brand/agency_live.ex:152
 #: lib/square_web/live/commissions/commission_live.ex:134
-#: lib/square_web/live/rentals/rental_live.ex:220
 #, elixir-autogen, elixir-format
 msgid "Payment recorded."
 msgstr "付款已记录。"
@@ -6357,7 +6349,7 @@ msgstr "付款参考号"
 msgid "Payment reversed."
 msgstr "付款记录已冲销。"
 
-#: lib/square_web/live/rentals/rental_live.ex:232
+#: lib/square_web/live/rentals/rental_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Payment reversed. The allocations have been restored."
 msgstr "付款已冲销，分摊金额已还原。"
@@ -6392,9 +6384,10 @@ msgstr "授权决定已记录。定时消息将在发送前重新核验。"
 msgid "Permissions"
 msgstr "授权"
 
-#: lib/square_web/live/appointments/visit_live.ex:262
-#: lib/square_web/live/crm/contact_live.ex:345
-#: lib/square_web/live/inventory/public_live.ex:600
+#: lib/square_web/live/appointments/visit_live.ex:265
+#: lib/square_web/live/crm/contact_live.ex:370
+#: lib/square_web/live/crm/enquiry_live.ex:337
+#: lib/square_web/live/inventory/public_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Phone"
 msgstr "电话"
@@ -6436,12 +6429,12 @@ msgstr "安排%{date}的行程"
 msgid "Plan day"
 msgstr "安排行程"
 
-#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:9
 #, elixir-autogen, elixir-format
 msgid "Plan visits"
 msgstr "规划看房"
 
-#: lib/square_web/live/crm/contact_live.ex:228
+#: lib/square_web/live/crm/contact_live.ex:257
 #: lib/square_web/live/passport/passport_components.ex:142
 #: lib/square_web/live/portals/portal_access_live.ex:6
 #: lib/square_web/live/portals/portal_access_live.ex:63
@@ -6459,12 +6452,12 @@ msgstr "已撤销门户访问权限。"
 msgid "Portal unavailable"
 msgstr "门户不可用"
 
-#: lib/square_web/components/layouts.ex:84
+#: lib/square_web/components/layouts.ex:85
 #, elixir-autogen, elixir-format
 msgid "Portfolio"
 msgstr "房产业务"
 
-#: lib/square_web/live/crm/enquiry_live.ex:476
+#: lib/square_web/live/crm/enquiry_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "Possible duplicate"
 msgstr "可能重复"
@@ -6479,9 +6472,9 @@ msgstr "发布备注"
 msgid "Posting…"
 msgstr "发布中…"
 
-#: lib/square_web/live/crm/components.ex:81
-#: lib/square_web/live/crm/components.ex:136
-#: lib/square_web/live/inventory/public_live.ex:618
+#: lib/square_web/live/crm/components.ex:99
+#: lib/square_web/live/crm/components.ex:154
+#: lib/square_web/live/inventory/public_live.ex:635
 #, elixir-autogen, elixir-format
 msgid "Preferred areas"
 msgstr "意向地区"
@@ -6491,7 +6484,7 @@ msgstr "意向地区"
 msgid "Preview"
 msgstr "预览"
 
-#: lib/square_web/live/rentals/rental_live.ex:732
+#: lib/square_web/live/rentals/rental_live.ex:745
 #, elixir-autogen, elixir-format
 msgid "Preview for rent due %{date}"
 msgstr "预览%{date}到期的租金"
@@ -6526,7 +6519,7 @@ msgstr "前一天"
 msgid "Previous proposal withdrawn. Save new terms or update the tenant response."
 msgstr "原方案已撤回。请保存新条款或更新租客答复。"
 
-#: lib/square_web/live/rentals/rental_live.ex:431
+#: lib/square_web/live/rentals/rental_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "Previous term"
 msgstr "上期租约"
@@ -6558,7 +6551,7 @@ msgstr "打印或保存为 PDF"
 msgid "Print statement"
 msgstr "打印对账单"
 
-#: lib/square_web/live/today_live.ex:217
+#: lib/square_web/live/today_live.ex:225
 #, elixir-autogen, elixir-format
 msgid "Priority queue"
 msgstr "优先任务"
@@ -6580,12 +6573,12 @@ msgstr "私人链接"
 
 #: lib/square_web/live/inventory/listing_live.ex:869
 #: lib/square_web/live/viewings/calendar_live.ex:281
-#: lib/square_web/live/viewings/calendar_live.ex:598
+#: lib/square_web/live/viewings/calendar_live.ex:609
 #, elixir-autogen, elixir-format
 msgid "Private notes"
 msgstr "内部备注"
 
-#: lib/square_web/live/viewings/calendar_live.ex:522
+#: lib/square_web/live/viewings/calendar_live.ex:533
 #, elixir-autogen, elixir-format
 msgid "Private notes for staff"
 msgstr "员工内部备注"
@@ -6601,7 +6594,7 @@ msgstr "个人门户"
 msgid "Private street address and unit"
 msgstr "详细地址和门牌号（仅内部可见）"
 
-#: lib/square_web/live/appointments/visit_live.ex:318
+#: lib/square_web/live/appointments/visit_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "Private viewing link"
 msgstr "看房专属链接"
@@ -6621,7 +6614,7 @@ msgstr "处理中…"
 msgid "Promised on %{date}"
 msgstr "承诺于%{date}付款"
 
-#: lib/square_web/live/rentals/rental_live.ex:1068
+#: lib/square_web/live/rentals/rental_live.ex:1092
 #, elixir-autogen, elixir-format
 msgid "Promised payment date"
 msgstr "承诺付款日期"
@@ -6635,7 +6628,7 @@ msgstr "承诺付款日期"
 msgid "Properties"
 msgstr "房产"
 
-#: lib/square_web/live/crm/contact_live.ex:266
+#: lib/square_web/live/crm/contact_live.ex:295
 #, elixir-autogen, elixir-format
 msgid "Properties and tenancies"
 msgstr "房产与租约"
@@ -6644,19 +6637,19 @@ msgstr "房产与租约"
 #: lib/square/passport.ex:53
 #: lib/square_web/live/maintenance/maintenance_live.ex:155
 #: lib/square_web/live/passport/passport_live.ex:220
-#: lib/square_web/live/rentals/rental_live.ex:422
+#: lib/square_web/live/rentals/rental_live.ex:435
 #: lib/square_web/live/statement_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Property"
 msgstr "房产"
 
 #: lib/square/communications.ex:46
-#: lib/square/viewings.ex:485
+#: lib/square/viewings.ex:494
 #, elixir-autogen, elixir-format
 msgid "Property access has changed since the viewing was confirmed"
 msgstr "看房确认后，房产开放时间已更改"
 
-#: lib/square_web/live/viewings/calendar_live.ex:485
+#: lib/square_web/live/viewings/calendar_live.ex:498
 #, elixir-autogen, elixir-format
 msgid "Property access · MYT"
 msgstr "房产开放时间 · MYT"
@@ -6676,7 +6669,7 @@ msgstr "房产及租金月份"
 msgid "Property and space"
 msgstr "房产和单位"
 
-#: lib/square_web/live/rentals/rental_live.ex:647
+#: lib/square_web/live/rentals/rental_live.ex:660
 #, elixir-autogen, elixir-format
 msgid "Property and tenant"
 msgstr "房产与租客"
@@ -6686,7 +6679,7 @@ msgstr "房产与租客"
 msgid "Property comparison"
 msgstr "房产对比"
 
-#: lib/square_web/live/inventory/public_live.ex:572
+#: lib/square_web/live/inventory/public_live.ex:581
 #, elixir-autogen, elixir-format
 msgid "Property enquiry"
 msgstr "房产咨询"
@@ -6713,7 +6706,7 @@ msgid "Property owner"
 msgstr "业主"
 
 #: lib/square_web/live/inventory/listing_live.ex:765
-#: lib/square_web/live/inventory/public_live.ex:408
+#: lib/square_web/live/inventory/public_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Property type"
 msgstr "房产类型"
@@ -6733,15 +6726,15 @@ msgstr "房产不可用。"
 msgid "Propose terms"
 msgstr "提出条款"
 
-#: lib/square_web/live/viewings/calendar_live.ex:541
+#: lib/square_web/live/viewings/calendar_live.ex:552
 #, elixir-autogen, elixir-format
 msgid "Propose viewing"
 msgstr "提议看房时间"
 
 #: lib/square/activity.ex:56
-#: lib/square/viewings.ex:507
+#: lib/square/viewings.ex:516
 #: lib/square_web/live/crm/components.ex:22
-#: lib/square_web/live/rentals/rental_live.ex:316
+#: lib/square_web/live/rentals/rental_live.ex:328
 #, elixir-autogen, elixir-format
 msgid "Proposed"
 msgstr "已提议"
@@ -6751,7 +6744,7 @@ msgstr "已提议"
 msgid "Proposed term saved."
 msgstr "拟定租期已保存。"
 
-#: lib/square_web/live/rentals/rental_live.ex:555
+#: lib/square_web/live/rentals/rental_live.ex:568
 #, elixir-autogen, elixir-format
 msgid "Proposed · %{start} to %{end} · %{rent} per month"
 msgstr "拟定 · %{start}至%{end} · 月租%{rent}"
@@ -6789,7 +6782,7 @@ msgstr "英文公开介绍"
 msgid "Public features, separated by commas"
 msgstr "公开特色，用英文逗号分隔"
 
-#: lib/square_web/live/inventory/public_live.ex:519
+#: lib/square_web/live/inventory/public_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "Public link"
 msgstr "公开链接"
@@ -6799,7 +6792,7 @@ msgstr "公开链接"
 msgid "Public link ↗"
 msgstr "公开链接 ↗"
 
-#: lib/square_web/live/crm/enquiry_live.ex:457
+#: lib/square_web/live/crm/enquiry_live.ex:504
 #, elixir-autogen, elixir-format
 msgid "Public listing"
 msgstr "公开房源"
@@ -6834,7 +6827,7 @@ msgstr "公开房源 ↗"
 msgid "Public profile updated."
 msgstr "公开资料已更新。"
 
-#: lib/square_web/components/layouts.ex:125
+#: lib/square_web/components/layouts.ex:127
 #, elixir-autogen, elixir-format
 msgid "Public site"
 msgstr "公开网站"
@@ -6850,7 +6843,7 @@ msgstr "公开标题"
 msgid "Publish"
 msgstr "发布"
 
-#: lib/square_web/live/crm/enquiry_live.ex:288
+#: lib/square_web/live/crm/enquiry_live.ex:311
 #, elixir-autogen, elixir-format
 msgid "Publish a listing before adding an enquiry."
 msgstr "请先发布房源，再添加咨询。"
@@ -6931,7 +6924,7 @@ msgstr "读取中…"
 msgid "Ready-to-copy message"
 msgstr "可直接复制的消息"
 
-#: lib/square_web/live/rentals/rental_live.ex:987
+#: lib/square_web/live/rentals/rental_live.ex:1011
 #, elixir-autogen, elixir-format
 msgid "Reason for change"
 msgstr "更改原因"
@@ -6941,7 +6934,7 @@ msgstr "更改原因"
 msgid "Reason for correction"
 msgstr "更正原因"
 
-#: lib/square_web/live/rentals/rental_live.ex:917
+#: lib/square_web/live/rentals/rental_live.ex:941
 #, elixir-autogen, elixir-format
 msgid "Reason for reversal"
 msgstr "冲销原因"
@@ -6951,14 +6944,14 @@ msgstr "冲销原因"
 msgid "Reason for the owner"
 msgstr "向业主说明原因"
 
-#: lib/square_web/live/rentals/rental_live.ex:493
+#: lib/square_web/live/rentals/rental_live.ex:506
 #, elixir-autogen, elixir-format
 msgid "Reason if keeping any deposit"
 msgstr "扣留押金的原因"
 
 #: lib/square_web/live/inventory/listing_live.ex:425
 #: lib/square_web/live/maintenance/maintenance_live.ex:230
-#: lib/square_web/live/today_live.ex:299
+#: lib/square_web/live/today_live.ex:307
 #, elixir-autogen, elixir-format
 msgid "Reassign"
 msgstr "重新分配"
@@ -6983,7 +6976,7 @@ msgstr "重新分配所选咨询"
 msgid "Reassigned repair"
 msgstr "已重新分配维修"
 
-#: lib/square_web/live/rentals/rental_live.ex:858
+#: lib/square_web/live/rentals/rental_live.ex:882
 #, elixir-autogen, elixir-format
 msgid "Receipt or transfer ID"
 msgstr "收据号或转账编号"
@@ -7009,7 +7002,7 @@ msgstr "实收"
 msgid "Received %{amount}"
 msgstr "已收%{amount}"
 
-#: lib/square_web/live/search_live.ex:82
+#: lib/square_web/live/search_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "Recently opened"
 msgstr "最近打开"
@@ -7044,7 +7037,7 @@ msgstr "记录在其他渠道完成的付款"
 msgid "Record a reason for this change."
 msgstr "请填写更改原因。"
 
-#: lib/square_web/live/search_live.ex:13
+#: lib/square_web/live/search_live.ex:14
 #, elixir-autogen, elixir-format
 msgid "Record a repair"
 msgstr "登记维修"
@@ -7055,30 +7048,30 @@ msgstr "登记维修"
 msgid "Record completion"
 msgstr "登记完工"
 
-#: lib/square_web/live/crm/owner_live.ex:66
+#: lib/square_web/live/crm/owner_live.ex:70
 #, elixir-autogen, elixir-format
 msgid "Record conversation"
 msgstr "记录沟通"
 
-#: lib/square_web/live/rentals/rental_live.ex:401
+#: lib/square_web/live/rentals/rental_live.ex:414
 #, elixir-autogen, elixir-format
 msgid "Record move-in"
 msgstr "登记入住"
 
-#: lib/square_web/live/rentals/rental_live.ex:399
+#: lib/square_web/live/rentals/rental_live.ex:412
 #, elixir-autogen, elixir-format
 msgid "Record move-out"
 msgstr "登记搬出"
 
 #: lib/square/insights/rules.ex:94
-#: lib/square/viewings.ex:179
+#: lib/square/viewings.ex:188
 #, elixir-autogen, elixir-format
 msgid "Record outcome"
 msgstr "记录结果"
 
 #: lib/square_web/live/commissions/commission_live.ex:547
-#: lib/square_web/live/rentals/rental_live.ex:355
-#: lib/square_web/live/rentals/rental_live.ex:834
+#: lib/square_web/live/rentals/rental_live.ex:367
+#: lib/square_web/live/rentals/rental_live.ex:849
 #, elixir-autogen, elixir-format
 msgid "Record payment"
 msgstr "登记付款"
@@ -7093,7 +7086,7 @@ msgstr "记录回复"
 msgid "Record the invoice here on or after the repair date."
 msgstr "请在维修当天或之后在此登记发票。"
 
-#: lib/square_web/live/rentals/rental_live.ex:458
+#: lib/square_web/live/rentals/rental_live.ex:471
 #, elixir-autogen, elixir-format
 msgid "Record the refund after returning the money. This does not change the rent balance."
 msgstr "请在实际退款后登记。退款不影响租金余额。"
@@ -7103,7 +7096,7 @@ msgstr "请在实际退款后登记。退款不影响租金余额。"
 msgid "Record the tenant's interest before proposing a term."
 msgstr "请先记录租客的续租意向，再提出新租期。"
 
-#: lib/square_web/live/crm/components.ex:67
+#: lib/square_web/live/crm/components.ex:85
 #, elixir-autogen, elixir-format
 msgid "Record unavailable"
 msgstr "记录不可用"
@@ -7123,13 +7116,13 @@ msgstr "由 %{name} 记录"
 msgid "Recorded reply"
 msgstr "已记录的回复"
 
-#: lib/square_web/live/inventory/public_live.ex:631
-#: lib/square_web/live/rentals/rental_live.ex:879
+#: lib/square_web/live/inventory/public_live.ex:641
+#: lib/square_web/live/rentals/rental_live.ex:903
 #, elixir-autogen, elixir-format
 msgid "Recording…"
 msgstr "正在登记…"
 
-#: lib/square_web/live/rentals/rental_live.ex:856
+#: lib/square_web/live/rentals/rental_live.ex:880
 #, elixir-autogen, elixir-format
 msgid "Reference"
 msgstr "参考号"
@@ -7166,7 +7159,7 @@ msgstr "重新邀请成员"
 msgid "Related viewings and follow-ups move with the enquiry."
 msgstr "相关看房预约和跟进任务会随咨询一起转交。"
 
-#: lib/square_web/live/viewings/calendar_live.ex:665
+#: lib/square_web/live/viewings/calendar_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Reminder"
 msgstr "提醒"
@@ -7176,17 +7169,17 @@ msgstr "提醒"
 msgid "Reminder sequence changed"
 msgstr "提醒顺序已变更"
 
-#: lib/square_web/live/rentals/rental_live.ex:639
+#: lib/square_web/live/rentals/rental_live.ex:652
 #, elixir-autogen, elixir-format
 msgid "Reminder settings"
 msgstr "提醒设置"
 
-#: lib/square_web/live/rentals/rental_live.ex:244
+#: lib/square_web/live/rentals/rental_live.ex:256
 #, elixir-autogen, elixir-format
 msgid "Reminder settings updated."
 msgstr "提醒设置已更新。"
 
-#: lib/square_web/live/rentals/rental_live.ex:955
+#: lib/square_web/live/rentals/rental_live.ex:979
 #, elixir-autogen, elixir-format
 msgid "Reminders paused until review."
 msgstr "提醒已暂停，等待审核。"
@@ -7202,7 +7195,7 @@ msgid "Reminders simulated"
 msgstr "已模拟发送的提醒"
 
 #: lib/square_web/live/assistant/assistant_live.ex:632
-#: lib/square_web/live/inventory/public_live.ex:319
+#: lib/square_web/live/inventory/public_live.ex:321
 #: lib/square_web/live/maintenance/components.ex:46
 #: lib/square_web/live/stock/stock_components.ex:238
 #: lib/square_web/live/tools/transfer_live.ex:309
@@ -7291,12 +7284,12 @@ msgid "Renewal interest recorded."
 msgstr "续租意向已记录。"
 
 #: lib/square/activity.ex:101
-#: lib/square_web/live/rentals/rental_live.ex:668
+#: lib/square_web/live/rentals/rental_live.ex:681
 #, elixir-autogen, elixir-format
 msgid "Renewed"
 msgstr "已续租"
 
-#: lib/square_web/live/rentals/rental_live.ex:549
+#: lib/square_web/live/rentals/rental_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Renewed from %{date}"
 msgstr "自%{date}起续租"
@@ -7310,7 +7303,7 @@ msgstr "自%{date}起续租"
 msgid "Rent"
 msgstr "租金"
 
-#: lib/square_web/live/today_live.ex:343
+#: lib/square_web/live/today_live.ex:351
 #, elixir-autogen, elixir-format
 msgid "Rent and follow-ups through this date · Viewings from this date"
 msgstr "租金与跟进截至当日 · 看房从当日起"
@@ -7330,7 +7323,7 @@ msgstr "租金月份"
 msgid "Rent notices"
 msgstr "租金通知"
 
-#: lib/square_web/live/search_live.ex:15
+#: lib/square_web/live/search_live.ex:16
 #, elixir-autogen, elixir-format
 msgid "Rent payments and renewals"
 msgstr "租金支付与续约"
@@ -7346,6 +7339,7 @@ msgid "Rent permission withdrawn"
 msgstr "已撤回租金通知授权"
 
 #: lib/square_web/live/portals/portal_live.ex:240
+#: lib/square_web/live/rentals/rental_live.ex:772
 #, elixir-autogen, elixir-format
 msgid "Rent received"
 msgstr "实收租金"
@@ -7355,13 +7349,13 @@ msgstr "实收租金"
 msgid "Rent reminder policy saved."
 msgstr "租金提醒规则已保存。"
 
-#: lib/square_web/live/rentals/rental_live.ex:685
+#: lib/square_web/live/rentals/rental_live.ex:698
 #, elixir-autogen, elixir-format
 msgid "Rent reminders"
 msgstr "租金提醒"
 
 #: lib/square_web/live/rentals/rental_live.ex:89
-#: lib/square_web/live/rentals/rental_live.ex:384
+#: lib/square_web/live/rentals/rental_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Rent review"
 msgstr "租金审核"
@@ -7389,7 +7383,7 @@ msgstr "租赁条款"
 
 #: lib/square_web/components/layouts.ex:29
 #: lib/square_web/live/rentals/rental_live.ex:21
-#: lib/square_web/live/rentals/rental_live.ex:636
+#: lib/square_web/live/rentals/rental_live.ex:649
 #, elixir-autogen, elixir-format
 msgid "Rentals"
 msgstr "租赁"
@@ -7425,7 +7419,7 @@ msgstr "维修记录"
 msgid "Repairs at %{property}"
 msgstr "%{property}的维修记录"
 
-#: lib/square_web/live/rentals/rental_live.ex:716
+#: lib/square_web/live/rentals/rental_live.ex:729
 #, elixir-autogen, elixir-format
 msgid "Repeat every (days)"
 msgstr "重复间隔（天）"
@@ -7487,7 +7481,7 @@ msgid "Replace this language’s public description?"
 msgstr "替换公开房源中该语言的描述？"
 
 #: lib/square/communications.ex:48
-#: lib/square/viewings.ex:492
+#: lib/square/viewings.ex:501
 #, elixir-autogen, elixir-format
 msgid "Replaced by the viewing reminder"
 msgstr "已由看房提醒取代"
@@ -7534,7 +7528,8 @@ msgstr "报修时间为%{date}"
 msgid "Reported by"
 msgstr "报修人"
 
-#: lib/square_web/live/appointments/visit_live.ex:175
+#: lib/square_web/live/appointments/visit_live.ex:176
+#: lib/square_web/live/inventory/public_live.ex:569
 #, elixir-autogen, elixir-format
 msgid "Request a viewing"
 msgstr "申请看房"
@@ -7544,7 +7539,7 @@ msgstr "申请看房"
 msgid "Request changes"
 msgstr "要求修改"
 
-#: lib/square_web/live/appointments/visit_live.ex:290
+#: lib/square_web/live/appointments/visit_live.ex:293
 #, elixir-autogen, elixir-format
 msgid "Request new time"
 msgstr "申请更改时间"
@@ -7555,7 +7550,7 @@ msgstr "申请更改时间"
 msgid "Request unavailable"
 msgstr "无法查看报修单"
 
-#: lib/square_web/live/appointments/visit_live.ex:290
+#: lib/square_web/live/appointments/visit_live.ex:293
 #: lib/square_web/live/collections/collection_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "Request viewing"
@@ -7566,12 +7561,12 @@ msgstr "申请看房"
 msgid "Request viewing for %{title}"
 msgstr "申请看房 · %{title}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:464
+#: lib/square_web/live/crm/enquiry_live.ex:509
 #, elixir-autogen, elixir-format
 msgid "Requested viewing"
 msgstr "看房申请"
 
-#: lib/square_web/live/viewings/calendar_live.ex:576
+#: lib/square_web/live/viewings/calendar_live.ex:587
 #, elixir-autogen, elixir-format
 msgid "Reschedule"
 msgstr "改期"
@@ -7581,13 +7576,13 @@ msgstr "改期"
 msgid "Reschedule or cancel"
 msgstr "改期或取消"
 
-#: lib/square_web/live/viewings/calendar_live.ex:471
+#: lib/square_web/live/viewings/calendar_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Reschedule viewing"
 msgstr "改约看房"
 
 #: lib/square/activity.ex:59
-#: lib/square/viewings.ex:510
+#: lib/square/viewings.ex:519
 #: lib/square_web/live/crm/components.ex:24
 #, elixir-autogen, elixir-format
 msgid "Rescheduled"
@@ -7623,7 +7618,7 @@ msgstr "恢复访问权限"
 msgid "Restore text"
 msgstr "恢复文字"
 
-#: lib/square_web/live/search_live.ex:83
+#: lib/square_web/live/search_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Results for “%{query}”"
 msgstr "“%{query}”的搜索结果"
@@ -7633,7 +7628,7 @@ msgstr "“%{query}”的搜索结果"
 msgid "Resume checks"
 msgstr "恢复检查"
 
-#: lib/square_web/live/rentals/rental_live.ex:988
+#: lib/square_web/live/rentals/rental_live.ex:1012
 #, elixir-autogen, elixir-format
 msgid "Resume reminders"
 msgstr "恢复提醒"
@@ -7643,12 +7638,12 @@ msgstr "恢复提醒"
 msgid "Retail space"
 msgstr "零售空间"
 
-#: lib/square_web/live/rentals/rental_live.ex:499
+#: lib/square_web/live/rentals/rental_live.ex:512
 #, elixir-autogen, elixir-format
 msgid "Return %{amount}"
 msgstr "应退%{amount}"
 
-#: lib/square_web/live/crm/components.ex:69
+#: lib/square_web/live/crm/components.ex:87
 #, elixir-autogen, elixir-format
 msgid "Return to Today"
 msgstr "返回今天"
@@ -7673,7 +7668,7 @@ msgstr "返回维修列表"
 msgid "Return to public listings"
 msgstr "返回公开房源"
 
-#: lib/square_web/live/rentals/rental_live.ex:455
+#: lib/square_web/live/rentals/rental_live.ex:468
 #, elixir-autogen, elixir-format
 msgid "Returning keys leaves rent and the agreed end date unchanged."
 msgstr "归还钥匙不会改变租金或约定的结束日期。"
@@ -7689,7 +7684,7 @@ msgstr "%{date} 再次提醒"
 msgid "Reversal"
 msgstr "冲销"
 
-#: lib/square_web/live/rentals/rental_live.ex:923
+#: lib/square_web/live/rentals/rental_live.ex:947
 #, elixir-autogen, elixir-format
 msgid "Reverse %{amount} and restore the outstanding rent?"
 msgstr "确认冲销%{amount}并恢复欠租余额？"
@@ -7709,18 +7704,18 @@ msgstr "冲销付款记录"
 msgid "Reverse the payments before replacing this split."
 msgstr "请先冲销付款记录，再更改分成。"
 
-#: lib/square_web/live/rentals/rental_live.ex:905
+#: lib/square_web/live/rentals/rental_live.ex:929
 #, elixir-autogen, elixir-format
 msgid "Reverse this payment"
 msgstr "冲销此笔付款"
 
 #: lib/square_web/live/commissions/commission_live.ex:349
-#: lib/square_web/live/rentals/rental_live.ex:903
+#: lib/square_web/live/rentals/rental_live.ex:927
 #, elixir-autogen, elixir-format
 msgid "Reversed"
 msgstr "已冲销"
 
-#: lib/square_web/live/rentals/rental_live.ex:902
+#: lib/square_web/live/rentals/rental_live.ex:926
 #, elixir-autogen, elixir-format
 msgid "Reverses #%{id}"
 msgstr "冲销付款 #%{id}"
@@ -7730,12 +7725,12 @@ msgstr "冲销付款 #%{id}"
 msgid "Review"
 msgstr "复核"
 
-#: lib/square_web/live/rentals/rental_live.ex:1022
+#: lib/square_web/live/rentals/rental_live.ex:1046
 #, elixir-autogen, elixir-format
 msgid "Review %{amount} overdue"
 msgstr "审核逾期租金%{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:1038
+#: lib/square_web/live/rentals/rental_live.ex:1062
 #, elixir-autogen, elixir-format
 msgid "Review %{date}"
 msgstr "%{date}审核"
@@ -7745,7 +7740,7 @@ msgstr "%{date}审核"
 msgid "Review %{name}’s shortlist"
 msgstr "查看%{name}的候选房源"
 
-#: lib/square_web/live/search_live.ex:16
+#: lib/square_web/live/search_live.ex:17
 #, elixir-autogen, elixir-format
 msgid "Review commissions"
 msgstr "查看佣金"
@@ -7755,7 +7750,7 @@ msgstr "查看佣金"
 msgid "Review contact"
 msgstr "核对联系人"
 
-#: lib/square/viewings.ex:85
+#: lib/square/viewings.ex:94
 #, elixir-autogen, elixir-format
 msgid "Review contact match in the enquiry before booking."
 msgstr "预约前，请先核对咨询中的联系人匹配结果。"
@@ -7770,12 +7765,12 @@ msgstr "核对联系人"
 msgid "Review cover"
 msgstr "查看代班安排"
 
-#: lib/square_web/live/today_live.ex:226
+#: lib/square_web/live/today_live.ex:234
 #, elixir-autogen, elixir-format
 msgid "Review draft"
 msgstr "查看草稿"
 
-#: lib/square_web/live/rentals/rental_live.ex:644
+#: lib/square_web/live/rentals/rental_live.ex:657
 #: lib/square_web/live/tools/transfer_live.ex:457
 #, elixir-autogen, elixir-format
 msgid "Review enquiries"
@@ -7796,8 +7791,8 @@ msgstr "查看房源"
 msgid "Review listings"
 msgstr "核对房源"
 
-#: lib/square_web/live/crm/enquiry_live.ex:365
-#: lib/square_web/live/crm/enquiry_live.ex:392
+#: lib/square_web/live/crm/enquiry_live.ex:412
+#: lib/square_web/live/crm/enquiry_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Review match"
 msgstr "核对匹配"
@@ -7812,7 +7807,7 @@ msgstr "查看匹配"
 msgid "Review on Today"
 msgstr "在“今天”查看"
 
-#: lib/square_web/live/rentals/rental_live.ex:1106
+#: lib/square_web/live/rentals/rental_live.ex:1130
 #, elixir-autogen, elixir-format
 msgid "Review outcome"
 msgstr "审核结果"
@@ -7822,8 +7817,8 @@ msgstr "审核结果"
 msgid "Review payment history"
 msgstr "查看付款记录"
 
-#: lib/square_web/live/rentals/rental_live.ex:270
-#: lib/square_web/live/rentals/rental_live.ex:272
+#: lib/square_web/live/rentals/rental_live.ex:282
+#: lib/square_web/live/rentals/rental_live.ex:284
 #, elixir-autogen, elixir-format
 msgid "Review recorded."
 msgstr "审核结果已记录。"
@@ -7849,12 +7844,12 @@ msgstr "复核租金 · %{home}"
 msgid "Review repairs"
 msgstr "查看维修"
 
-#: lib/square_web/live/crm/enquiry_live.ex:430
+#: lib/square_web/live/crm/enquiry_live.ex:477
 #, elixir-autogen, elixir-format
 msgid "Review requested time"
 msgstr "核对申请时间"
 
-#: lib/square_web/live/viewings/calendar_live.ex:673
+#: lib/square_web/live/viewings/calendar_live.ex:684
 #, elixir-autogen, elixir-format
 msgid "Review scheduled notices"
 msgstr "查看已安排的通知"
@@ -7862,17 +7857,17 @@ msgstr "查看已安排的通知"
 #: lib/square_web/live/commissions/commission_live.ex:318
 #: lib/square_web/live/conversion_live.ex:48
 #: lib/square_web/live/conversion_live.ex:129
-#: lib/square_web/live/crm/enquiry_live.ex:444
+#: lib/square_web/live/crm/enquiry_live.ex:491
 #, elixir-autogen, elixir-format
 msgid "Review tenancy"
 msgstr "核对租约"
 
-#: lib/square/crm.ex:601
+#: lib/square/crm.ex:607
 #, elixir-autogen, elixir-format
 msgid "Review the contact match first."
 msgstr "请先核对匹配的联系人。"
 
-#: lib/square_web/live/rentals/rental_live.ex:1074
+#: lib/square_web/live/rentals/rental_live.ex:1098
 #, elixir-autogen, elixir-format
 msgid "Review the day after"
 msgstr "次日审核"
@@ -7887,7 +7882,7 @@ msgstr "分享前请对照原对话核实摘录。"
 msgid "Review time"
 msgstr "核对时间"
 
-#: lib/square_web/live/rentals/rental_live.ex:573
+#: lib/square_web/live/rentals/rental_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Revise proposal"
 msgstr "修改方案"
@@ -7929,20 +7924,20 @@ msgstr "立即撤销此链接？"
 msgid "Role"
 msgstr "角色"
 
-#: lib/square_web/live/crm/contact_live.ex:349
+#: lib/square_web/live/crm/contact_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Roles"
 msgstr "角色"
 
 #: lib/square/activity.ex:402
 #: lib/square/crm/matching.ex:122
-#: lib/square/discovery/filter.ex:26
+#: lib/square/discovery/filter.ex:40
 #: lib/square/inventory.ex:306
 #: lib/square_web/live/crm/matching_components.ex:142
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/home_components.ex:49
 #: lib/square_web/live/inventory/listing_live.ex:774
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #: lib/square_web/live/passport/passport_live.ex:355
 #: lib/square_web/live/stock/brochure_live.ex:97
 #, elixir-autogen, elixir-format
@@ -8014,12 +8009,12 @@ msgstr "保存更改"
 msgid "Save commission"
 msgstr "保存佣金"
 
-#: lib/square_web/live/crm/contact_live.ex:370
+#: lib/square_web/live/crm/contact_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Save contact"
 msgstr "保存联系人"
 
-#: lib/square_web/live/crm/contact_live.ex:262
+#: lib/square_web/live/crm/contact_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Save conversation"
 msgstr "保存沟通记录"
@@ -8039,12 +8034,12 @@ msgstr "保存文件"
 msgid "Save home"
 msgstr "收藏房源"
 
-#: lib/square_web/live/viewings/calendar_live.ex:540
+#: lib/square_web/live/viewings/calendar_live.ex:551
 #, elixir-autogen, elixir-format
 msgid "Save new time"
 msgstr "保存新时间"
 
-#: lib/square_web/live/viewings/calendar_live.ex:650
+#: lib/square_web/live/viewings/calendar_live.ex:661
 #, elixir-autogen, elixir-format
 msgid "Save outcome"
 msgstr "保存结果"
@@ -8055,7 +8050,7 @@ msgid "Save password"
 msgstr "保存密码"
 
 #: lib/square_web/live/commissions/commission_live.ex:589
-#: lib/square_web/live/rentals/rental_live.ex:879
+#: lib/square_web/live/rentals/rental_live.ex:903
 #, elixir-autogen, elixir-format
 msgid "Save payment"
 msgstr "保存付款记录"
@@ -8065,7 +8060,7 @@ msgstr "保存付款记录"
 msgid "Save private draft"
 msgstr "保存私人草稿"
 
-#: lib/square_web/live/rentals/rental_live.ex:625
+#: lib/square_web/live/rentals/rental_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "Save proposed term"
 msgstr "保存拟定租期"
@@ -8075,7 +8070,7 @@ msgstr "保存拟定租期"
 msgid "Save quote for review"
 msgstr "保存报价，提交审核"
 
-#: lib/square_web/live/rentals/rental_live.ex:601
+#: lib/square_web/live/rentals/rental_live.ex:614
 #, elixir-autogen, elixir-format
 msgid "Save response"
 msgstr "保存答复"
@@ -8090,12 +8085,12 @@ msgstr "保存角色"
 msgid "Save room photo"
 msgstr "保存房间照片"
 
-#: lib/square_web/live/inventory/public_live.ex:456
+#: lib/square_web/live/inventory/public_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "Save search"
 msgstr "保存搜索"
 
-#: lib/square_web/live/rentals/rental_live.ex:744
+#: lib/square_web/live/rentals/rental_live.ex:757
 #, elixir-autogen, elixir-format
 msgid "Save sequence"
 msgstr "保存提醒顺序"
@@ -8120,7 +8115,7 @@ msgstr "保存此资料？更改邮箱后需要设置新密码。"
 msgid "Save website"
 msgstr "保存网站"
 
-#: lib/square_web/live/inventory/public_live.ex:274
+#: lib/square_web/live/inventory/public_live.ex:276
 #, elixir-autogen, elixir-format
 msgid "Saved"
 msgstr "已收藏"
@@ -8140,19 +8135,19 @@ msgstr "已保存，等待配置。请联系托管服务商绑定 %{domain} 并�
 msgid "Saved for staff. Change access to share it."
 msgstr "已保存，仅员工可见。更改权限即可分享。"
 
-#: lib/square_web/live/inventory/public_live.ex:124
-#: lib/square_web/live/inventory/public_live.ex:500
+#: lib/square_web/live/inventory/public_live.ex:125
+#: lib/square_web/live/inventory/public_live.ex:502
 #, elixir-autogen, elixir-format
 msgid "Saved homes"
 msgstr "收藏的房源"
 
 #: lib/square/operations.ex:48
-#: lib/square_web/live/inventory/public_live.ex:297
+#: lib/square_web/live/inventory/public_live.ex:299
 #, elixir-autogen, elixir-format
 msgid "Saved searches"
 msgstr "已保存的搜索"
 
-#: lib/square_web/live/inventory/public_live.ex:462
+#: lib/square_web/live/inventory/public_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Saved · Manage alerts"
 msgstr "已保存 · 管理提醒"
@@ -8170,15 +8165,17 @@ msgstr "保存后，你将在所有设备上退出登录。"
 #: lib/square_web/live/commissions/commission_live.ex:492
 #: lib/square_web/live/commissions/commission_live.ex:589
 #: lib/square_web/live/commissions/commission_live.ex:608
-#: lib/square_web/live/crm/enquiry_live.ex:563
+#: lib/square_web/live/crm/contact_live.ex:406
+#: lib/square_web/live/crm/enquiry_live.ex:384
+#: lib/square_web/live/crm/enquiry_live.ex:608
 #: lib/square_web/live/inventory/listing_live.ex:876
 #: lib/square_web/live/maintenance/maintenance_live.ex:171
 #: lib/square_web/live/maintenance/maintenance_live.ex:292
 #: lib/square_web/live/maintenance/maintenance_live.ex:374
 #: lib/square_web/live/passport/passport_components.ex:143
 #: lib/square_web/live/passport/passport_live.ex:400
-#: lib/square_web/live/rentals/rental_live.ex:507
-#: lib/square_web/live/rentals/rental_live.ex:625
+#: lib/square_web/live/rentals/rental_live.ex:520
+#: lib/square_web/live/rentals/rental_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "Saving…"
 msgstr "保存中…"
@@ -8207,8 +8204,8 @@ msgstr "安排维修"
 #: lib/square_web/live/communications/message_live.ex:301
 #: lib/square_web/live/crm/components.ex:29
 #: lib/square_web/live/maintenance/components.ex:26
-#: lib/square_web/live/rentals/rental_live.ex:317
-#: lib/square_web/live/viewings/calendar_live.ex:549
+#: lib/square_web/live/rentals/rental_live.ex:329
+#: lib/square_web/live/viewings/calendar_live.ex:560
 #, elixir-autogen, elixir-format
 msgid "Scheduled"
 msgstr "已安排"
@@ -8242,28 +8239,28 @@ msgstr "安排中…"
 msgid "School, park, bus stop"
 msgstr "学校, 公园, 巴士站"
 
-#: lib/square_web/live/search_live.ex:29
+#: lib/square_web/live/search_live.ex:30
 #, elixir-autogen, elixir-format
 msgid "Search"
 msgstr "搜索"
 
-#: lib/square_web/live/inventory/public_live.ex:379
+#: lib/square_web/live/inventory/public_live.ex:381
 #, elixir-autogen, elixir-format
 msgid "Search listings"
 msgstr "搜索房源"
 
-#: lib/square_web/components/layouts.ex:113
 #: lib/square_web/components/layouts.ex:114
+#: lib/square_web/components/layouts.ex:115
 #, elixir-autogen, elixir-format
 msgid "Search or show recent records"
 msgstr "搜索或查看最近的记录"
 
-#: lib/square_web/components/layouts.ex:120
+#: lib/square_web/components/layouts.ex:122
 #, elixir-autogen, elixir-format
 msgid "Search workspace"
 msgstr "搜索工作区"
 
-#: lib/square_web/components/layouts.ex:118
+#: lib/square_web/components/layouts.ex:119
 #, elixir-autogen, elixir-format
 msgid "Search…"
 msgstr "搜索…"
@@ -8273,7 +8270,7 @@ msgstr "搜索…"
 msgid "Security deposit (RM)"
 msgstr "押金（RM）"
 
-#: lib/square_web/live/inventory/public_live.ex:552
+#: lib/square_web/live/inventory/public_live.ex:557
 #, elixir-autogen, elixir-format
 msgid "See available homes"
 msgstr "查看可租售的房源"
@@ -8288,7 +8285,7 @@ msgstr "选择%{title}"
 msgid "Select a 2:1 panorama from your photos or link an existing tour."
 msgstr "请选择一张比例为 2:1 的全景照片，或添加已有的虚拟看房链接。"
 
-#: lib/square_web/live/rentals/rental_live.ex:597
+#: lib/square_web/live/rentals/rental_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Select a response"
 msgstr "选择答复"
@@ -8338,13 +8335,13 @@ msgstr "已选中 · 请手动复制"
 msgid "Semi-detached"
 msgstr "双拼住宅"
 
-#: lib/square_web/live/inventory/public_live.ex:632
+#: lib/square_web/live/inventory/public_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Send enquiry"
 msgstr "发送咨询"
 
 #: lib/square_web/live/crm/components.ex:31
-#: lib/square_web/live/viewings/calendar_live.ex:550
+#: lib/square_web/live/viewings/calendar_live.ex:561
 #, elixir-autogen, elixir-format
 msgid "Sent"
 msgstr "已发送"
@@ -8369,7 +8366,7 @@ msgstr "押金（单独计算，RM）"
 msgid "September"
 msgstr "9月"
 
-#: lib/square_web/live/rentals/rental_live.ex:942
+#: lib/square_web/live/rentals/rental_live.ex:966
 #, elixir-autogen, elixir-format
 msgid "Sequence enabled"
 msgstr "提醒已启用"
@@ -8429,7 +8426,7 @@ msgstr "设置你的中介"
 msgid "Set your password"
 msgstr "设置你的密码"
 
-#: lib/square_web/live/rentals/rental_live.ex:398
+#: lib/square_web/live/rentals/rental_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "Settle deposit"
 msgstr "结算押金"
@@ -8437,8 +8434,7 @@ msgstr "结算押金"
 #: lib/square_web/live/commissions/commission_live.ex:210
 #: lib/square_web/live/commissions/commission_live.ex:256
 #: lib/square_web/live/commissions/commission_live.ex:505
-#: lib/square_web/live/rentals/rental_live.ex:759
-#: lib/square_web/live/rentals/rental_live.ex:810
+#: lib/square_web/live/rentals/rental_live.ex:823
 #, elixir-autogen, elixir-format
 msgid "Settled"
 msgstr "已结清"
@@ -8453,7 +8449,7 @@ msgstr "设置码"
 msgid "Setup code for %{email}"
 msgstr "%{email} 的设置码"
 
-#: lib/square_web/live/search_live.ex:17
+#: lib/square_web/live/search_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Share a portal"
 msgstr "分享门户"
@@ -8494,7 +8490,7 @@ msgstr "请私下将代码交给该成员。系统未发送邮件。"
 msgid "Shared files"
 msgstr "共享文件"
 
-#: lib/square_web/live/crm/enquiry_live.ex:413
+#: lib/square_web/live/crm/enquiry_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Shared shortlist"
 msgstr "已分享的候选清单"
@@ -8504,7 +8500,7 @@ msgstr "已分享的候选清单"
 msgid "Shared until %{date} · Shortlist changes appear automatically."
 msgstr "分享至 %{date} · 清单变动会自动同步。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:186
+#: lib/square_web/live/crm/enquiry_live.ex:190
 #, elixir-autogen, elixir-format
 msgid "Sharing stopped. The old link no longer works."
 msgstr "已停止分享，旧链接已失效。"
@@ -8559,7 +8555,7 @@ msgstr "候选清单已更改"
 msgid "Show all"
 msgstr "显示全部"
 
-#: lib/square_web/live/inventory/public_live.ex:495
+#: lib/square_web/live/inventory/public_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Show all listings"
 msgstr "查看全部房源"
@@ -8569,12 +8565,12 @@ msgstr "查看全部房源"
 msgid "Show all messages"
 msgstr "显示全部消息"
 
-#: lib/square_web/live/today_live.ex:220
+#: lib/square_web/live/today_live.ex:228
 #, elixir-autogen, elixir-format
 msgid "Show all work"
 msgstr "显示全部任务"
 
-#: lib/square_web/live/viewings/calendar_live.ex:560
+#: lib/square_web/live/viewings/calendar_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Show on calendar"
 msgstr "在日历中查看"
@@ -8610,7 +8606,7 @@ msgstr "退出登录"
 msgid "Signed agreement"
 msgstr "已签署的协议"
 
-#: lib/square_web/live/inventory/public_live.ex:637
+#: lib/square_web/live/inventory/public_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "Similar homes"
 msgstr "相似房源"
@@ -8620,7 +8616,7 @@ msgstr "相似房源"
 msgid "Simulate failure"
 msgstr "模拟发送失败"
 
-#: lib/square_web/live/rentals/rental_live.ex:734
+#: lib/square_web/live/rentals/rental_live.ex:747
 #, elixir-autogen, elixir-format
 msgid "Simulate reminders on %{dates}."
 msgstr "模拟提醒日期为%{dates}。"
@@ -8630,17 +8626,17 @@ msgstr "模拟提醒日期为%{dates}。"
 msgid "Simulate reply"
 msgstr "模拟回复"
 
-#: lib/square_web/live/viewings/calendar_live.ex:659
+#: lib/square_web/live/viewings/calendar_live.ex:670
 #, elixir-autogen, elixir-format
 msgid "Simulated WhatsApp"
 msgstr "WhatsApp 模拟消息"
 
-#: lib/square_web/live/rentals/rental_live.ex:939
+#: lib/square_web/live/rentals/rental_live.ex:963
 #, elixir-autogen, elixir-format
 msgid "Simulated WhatsApp reminders"
 msgstr "模拟WhatsApp提醒"
 
-#: lib/square_web/live/rentals/rental_live.ex:1044
+#: lib/square_web/live/rentals/rental_live.ex:1068
 #, elixir-autogen, elixir-format
 msgid "Simulated contact history"
 msgstr "模拟联系记录"
@@ -8650,7 +8646,7 @@ msgstr "模拟联系记录"
 msgid "Simulated delivery only"
 msgstr "仅模拟发送"
 
-#: lib/square_web/live/crm/contact_live.ex:305
+#: lib/square_web/live/crm/contact_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Simulated messages"
 msgstr "模拟消息"
@@ -8672,19 +8668,19 @@ msgstr "模拟租金通知将发给主租客%{name}。"
 
 #: lib/square_web/live/communications/message_live.ex:550
 #: lib/square_web/live/communications/message_live.ex:564
-#: lib/square_web/live/crm/contact_live.ex:315
+#: lib/square_web/live/crm/contact_live.ex:344
 #, elixir-autogen, elixir-format
 msgid "Simulated reply"
 msgstr "模拟回复"
 
-#: lib/square_web/live/rentals/rental_live.ex:1010
+#: lib/square_web/live/rentals/rental_live.ex:1034
 #, elixir-autogen, elixir-format
 msgid "Simulated reply · %{reply}"
 msgstr "模拟回复 · %{reply}"
 
 #: lib/square_web/live/communications/message_live.ex:299
 #: lib/square_web/live/crm/components.ex:30
-#: lib/square_web/live/rentals/rental_live.ex:1001
+#: lib/square_web/live/rentals/rental_live.ex:1025
 #, elixir-autogen, elixir-format
 msgid "Simulated sent"
 msgstr "已模拟发送"
@@ -8705,15 +8701,15 @@ msgstr "模拟结果已记录。"
 msgid "Size (sq ft)"
 msgstr "面积（平方英尺）"
 
-#: lib/square_web/components/layouts.ex:65
+#: lib/square_web/components/layouts.ex:66
 #, elixir-autogen, elixir-format
 msgid "Skip to content"
 msgstr "跳至主要内容"
 
 #: lib/square_web/live/communications/message_live.ex:300
 #: lib/square_web/live/crm/components.ex:32
-#: lib/square_web/live/rentals/rental_live.ex:318
-#: lib/square_web/live/viewings/calendar_live.ex:552
+#: lib/square_web/live/rentals/rental_live.ex:330
+#: lib/square_web/live/viewings/calendar_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Skipped"
 msgstr "已跳过"
@@ -8723,7 +8719,7 @@ msgstr "已跳过"
 msgid "Snooze 1 day"
 msgstr "推迟 1 天"
 
-#: lib/square_web/live/today_live.ex:284
+#: lib/square_web/live/today_live.ex:292
 #, elixir-autogen, elixir-format
 msgid "Snooze one day"
 msgstr "推迟一天"
@@ -8749,22 +8745,22 @@ msgstr "已售出"
 msgid "Sold and archived listings are read-only."
 msgstr "已售出和已归档的房源只能查看。"
 
-#: lib/square_web/components/layouts.ex:189
+#: lib/square_web/components/layouts.ex:191
 #, elixir-autogen, elixir-format
 msgid "Something went wrong!"
 msgstr "出错了！"
 
-#: lib/square_web/live/inventory/public_live.ex:470
+#: lib/square_web/live/inventory/public_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "Sort by"
 msgstr "排序"
 
-#: lib/square_web/live/inventory/public_live.ex:468
+#: lib/square_web/live/inventory/public_live.ex:470
 #, elixir-autogen, elixir-format
 msgid "Sort listings"
 msgstr "房源排序"
 
-#: lib/square_web/live/crm/enquiry_live.ex:321
+#: lib/square_web/live/crm/enquiry_live.ex:364
 #, elixir-autogen, elixir-format
 msgid "Source"
 msgstr "来源"
@@ -8774,12 +8770,12 @@ msgstr "来源"
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/listing_live.ex:647
 #: lib/square_web/live/inventory/listing_live.ex:725
-#: lib/square_web/live/inventory/public_live.ex:402
+#: lib/square_web/live/inventory/public_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "Space"
 msgstr "空间"
 
-#: lib/square_web/live/search_live.ex:23
+#: lib/square_web/live/search_live.ex:24
 #, elixir-autogen, elixir-format
 msgid "Spreadsheet CSV and bulk changes"
 msgstr "CSV 表格与批量修改"
@@ -8790,7 +8786,7 @@ msgstr "CSV 表格与批量修改"
 msgid "Staff"
 msgstr "员工"
 
-#: lib/square_web/live/inventory/public_live.ex:279
+#: lib/square_web/live/inventory/public_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Staff access"
 msgstr "员工入口"
@@ -8828,7 +8824,7 @@ msgstr "员工已报修"
 msgid "Staff sign in"
 msgstr "员工登录"
 
-#: lib/square_web/live/crm/enquiry_live.ex:520
+#: lib/square_web/live/crm/enquiry_live.ex:565
 #, elixir-autogen, elixir-format
 msgid "Stage"
 msgstr "阶段"
@@ -8853,12 +8849,12 @@ msgstr "开始按月记录"
 msgid "Start time"
 msgstr "开始时间"
 
-#: lib/square_web/live/viewings/calendar_live.ex:493
+#: lib/square_web/live/viewings/calendar_live.ex:506
 #, elixir-autogen, elixir-format
 msgid "Start time (MYT)"
 msgstr "开始时间（MYT）"
 
-#: lib/square_web/live/appointments/visit_live.ex:243
+#: lib/square_web/live/appointments/visit_live.ex:246
 #, elixir-autogen, elixir-format
 msgid "Start time in Malaysia"
 msgstr "开始时间（马来西亚时间）"
@@ -8868,8 +8864,8 @@ msgstr "开始时间（马来西亚时间）"
 msgid "Statement unavailable"
 msgstr "无法查看对账单"
 
-#: lib/square_web/live/rentals/rental_live.ex:782
-#: lib/square_web/live/rentals/rental_live.ex:797
+#: lib/square_web/live/rentals/rental_live.ex:795
+#: lib/square_web/live/rentals/rental_live.ex:810
 #, elixir-autogen, elixir-format
 msgid "Status"
 msgstr "状态"
@@ -8975,12 +8971,12 @@ msgstr "跟随系统"
 msgid "Take photo"
 msgstr "拍照"
 
-#: lib/square_web/live/inventory/public_live.ex:332
+#: lib/square_web/live/inventory/public_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Tap a heart to keep a home on this browser. Only available homes appear here."
 msgstr "点按爱心即可在此浏览器收藏房源。这里只显示仍可租售的房源。"
 
-#: lib/square_web/live/crm/contact_live.ex:296
+#: lib/square_web/live/crm/contact_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "Tasks"
 msgstr "任务"
@@ -9010,22 +9006,22 @@ msgstr "团队成员"
 msgid "Team member unavailable."
 msgstr "该团队成员当前不可用。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:555
+#: lib/square_web/live/crm/enquiry_live.ex:600
 #: lib/square_web/live/insights/inbox_live.ex:130
 #, elixir-autogen, elixir-format
 msgid "Team note"
 msgstr "团队备注"
 
-#: lib/square_web/live/crm/contact_live.ex:229
-#: lib/square_web/live/crm/enquiry_live.ex:404
-#: lib/square_web/live/crm/enquiry_live.ex:506
+#: lib/square_web/live/crm/contact_live.ex:258
+#: lib/square_web/live/crm/enquiry_live.ex:451
+#: lib/square_web/live/crm/enquiry_live.ex:551
 #: lib/square_web/live/insights/inbox_live.ex:7
 #: lib/square_web/live/insights/inbox_live.ex:38
 #: lib/square_web/live/insights/inbox_live.ex:116
 #: lib/square_web/live/inventory/listing_live.ex:661
 #: lib/square_web/live/passport/passport_live.ex:214
-#: lib/square_web/live/rentals/rental_live.ex:430
-#: lib/square_web/live/viewings/calendar_live.ex:605
+#: lib/square_web/live/rentals/rental_live.ex:443
+#: lib/square_web/live/viewings/calendar_live.ex:616
 #, elixir-autogen, elixir-format
 msgid "Team notes"
 msgstr "团队备注"
@@ -9037,7 +9033,7 @@ msgstr "团队备注"
 msgid "Team tools"
 msgstr "团队工具"
 
-#: lib/square_web/live/search_live.ex:21
+#: lib/square_web/live/search_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Team, access and roles"
 msgstr "团队、权限与角色"
@@ -9062,13 +9058,13 @@ msgstr "模板"
 msgid "Tenancies"
 msgstr "租约"
 
-#: lib/square_web/live/rentals/rental_live.ex:637
+#: lib/square_web/live/rentals/rental_live.ex:650
 #, elixir-autogen, elixir-format
 msgid "Tenancies by expiry date · %{date}"
 msgstr "按到期日排列 · %{date}"
 
 #: lib/square/activity.ex:180
-#: lib/square_web/live/crm/contact_live.ex:277
+#: lib/square_web/live/crm/contact_live.ex:306
 #, elixir-autogen, elixir-format
 msgid "Tenancy"
 msgstr "租约"
@@ -9094,17 +9090,17 @@ msgstr "租约未生效或已结束"
 msgid "Tenancy or recipient changed"
 msgstr "租约或收件人已更改"
 
-#: lib/square_web/live/rentals/rental_live.ex:941
+#: lib/square_web/live/rentals/rental_live.ex:965
 #, elixir-autogen, elixir-format
 msgid "Tenancy paused"
 msgstr "本租约的提醒已暂停"
 
-#: lib/square_web/live/rentals/rental_live.ex:538
+#: lib/square_web/live/rentals/rental_live.ex:551
 #, elixir-autogen, elixir-format
 msgid "Tenancy renewal"
 msgstr "续租"
 
-#: lib/square_web/live/rentals/rental_live.ex:1120
+#: lib/square_web/live/rentals/rental_live.ex:1144
 #, elixir-autogen, elixir-format
 msgid "Tenancy terms"
 msgstr "租约条款"
@@ -9129,13 +9125,13 @@ msgstr "租客门户"
 msgid "Tenant reported repair"
 msgstr "租客已报修"
 
-#: lib/square_web/live/rentals/rental_live.ex:596
+#: lib/square_web/live/rentals/rental_live.ex:609
 #, elixir-autogen, elixir-format
 msgid "Tenant response"
 msgstr "租客答复"
 
 #: lib/square_web/live/passport/passport_components.ex:114
-#: lib/square_web/live/rentals/rental_live.ex:1126
+#: lib/square_web/live/rentals/rental_live.ex:1150
 #, elixir-autogen, elixir-format
 msgid "Tenants"
 msgstr "租客"
@@ -9146,13 +9142,13 @@ msgstr "租客"
 msgid "Tenure"
 msgstr "产权类型"
 
-#: lib/square_web/live/rentals/rental_live.ex:1129
+#: lib/square_web/live/rentals/rental_live.ex:1153
 #, elixir-autogen, elixir-format
 msgid "Term"
 msgstr "租期"
 
-#: lib/square_web/live/rentals/rental_live.ex:647
 #: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:673
 #, elixir-autogen, elixir-format
 msgid "Term ends"
 msgstr "租约到期日"
@@ -9177,7 +9173,7 @@ msgstr "文字版 PDF（前五页）、TXT、JPEG 或 PNG · 最大 5 MB"
 msgid "Text saved automatically. Reattach new photos if you leave."
 msgstr "文字已自动保存。离开本页后需重新添加新照片。"
 
-#: lib/square_web/live/today_live.ex:115
+#: lib/square_web/live/today_live.ex:122
 #, elixir-autogen, elixir-format
 msgid "That action is unavailable. Check the assignment and try again."
 msgstr "此操作不可用。请检查任务分配后重试。"
@@ -9222,7 +9218,7 @@ msgstr "此房间已存在。请从单位列表中选择。"
 msgid "That saved search is no longer available."
 msgstr "该搜索记录已不存在。"
 
-#: lib/square_web/live/appointments/visit_live.ex:69
+#: lib/square_web/live/appointments/visit_live.ex:70
 #, elixir-autogen, elixir-format
 msgid "That time is no longer available. Choose another."
 msgstr "该时段已不可用。请选择其他时间。"
@@ -9252,12 +9248,12 @@ msgstr "经纪人和业主可以查看报修内容和照片。请勿包含个人
 msgid "The agent can now see your question."
 msgstr "经纪人现在可以看到您的问题。"
 
-#: lib/square_web/live/appointments/visit_live.ex:295
+#: lib/square_web/live/appointments/visit_live.ex:298
 #, elixir-autogen, elixir-format
 msgid "The agent confirms your time after you request it."
 msgstr "提交申请后，经纪人将确认看房时间。"
 
-#: lib/square_web/live/appointments/visit_live.ex:299
+#: lib/square_web/live/appointments/visit_live.ex:302
 #, elixir-autogen, elixir-format
 msgid "The agent needs to confirm your request. Check this page for updates."
 msgstr "申请正在等待经纪人确认。请在本页查看最新进展。"
@@ -9282,7 +9278,7 @@ msgstr "交易已变更。请刷新并查看新条款。"
 msgid "The enquiry or listing changed. Review it before continuing."
 msgstr "咨询或房源有变动，请核对后继续。"
 
-#: lib/square_web/live/rentals/rental_live.ex:1148
+#: lib/square_web/live/rentals/rental_live.ex:1172
 #, elixir-autogen, elixir-format
 msgid "The first month was billed under the previous term."
 msgstr "首月已在上期租约中计费。"
@@ -9307,7 +9303,7 @@ msgstr "入住日必须在租期内。"
 msgid "The new term must end on or after %{date}."
 msgstr "新租期的结束日不得早于%{date}。"
 
-#: lib/square/crm.ex:624
+#: lib/square/crm.ex:630
 #, elixir-autogen, elixir-format
 msgid "The original listing is no longer available. Offer another property."
 msgstr "原房源已下架，请推荐其他房产。"
@@ -9362,7 +9358,7 @@ msgstr "方案已变更，请先核对新条款。"
 msgid "The proposed start date has passed. Review this tenancy before proceeding."
 msgstr "拟定的起租日已过，请先核对租约。"
 
-#: lib/square/viewings.ex:418
+#: lib/square/viewings.ex:427
 #, elixir-autogen, elixir-format
 msgid "The receiving agent has a conflict. Reschedule the viewing first."
 msgstr "接手的经纪人有时间冲突。请先为看房改期。"
@@ -9447,7 +9443,7 @@ msgstr "这家公司已开始试用或订阅。"
 msgid "This agency is already set up."
 msgstr "该中介已完成设置。"
 
-#: lib/square/viewings.ex:347
+#: lib/square/viewings.ex:356
 #, elixir-autogen, elixir-format
 msgid "This appointment has changed. Check the latest details first."
 msgstr "此预约已更改。请先查看最新详情。"
@@ -9487,13 +9483,13 @@ msgstr "此草稿已不可用。"
 msgid "This enquiry already has a tenancy. Return to the enquiry to open it."
 msgstr "这条咨询已有租约，请返回咨询查看。"
 
-#: lib/square/crm.ex:600
-#: lib/square/viewings.ex:88
+#: lib/square/crm.ex:606
+#: lib/square/viewings.ex:97
 #, elixir-autogen, elixir-format
 msgid "This enquiry is closed."
 msgstr "此咨询已关闭。"
 
-#: lib/square/rentals/ledger.ex:171
+#: lib/square/rentals/ledger.ex:173
 #, elixir-autogen, elixir-format
 msgid "This entry cannot be reversed again."
 msgstr "该记录不能再次冲销。"
@@ -9523,12 +9519,12 @@ msgstr "此链接不可用"
 msgid "This link is unavailable. Check the contact's current assignment."
 msgstr "此链接不可用，请核实目前由谁负责该联系人。"
 
-#: lib/square/viewings.ex:93
+#: lib/square/viewings.ex:102
 #, elixir-autogen, elixir-format
 msgid "This listing has been withdrawn. Offer another property."
 msgstr "该房源已下架。请推荐其他房产。"
 
-#: lib/square_web/live/inventory/public_live.ex:550
+#: lib/square_web/live/inventory/public_live.ex:555
 #: lib/square_web/live/stock/brochure_live.ex:63
 #, elixir-autogen, elixir-format
 msgid "This listing is no longer available."
@@ -9564,7 +9560,7 @@ msgstr "此备注已发布。"
 msgid "This owner statement is unavailable."
 msgstr "此业主对账单不可用。"
 
-#: lib/square/rentals/ledger.ex:96
+#: lib/square/rentals/ledger.ex:98
 #, elixir-autogen, elixir-format
 msgid "This payment has already been submitted."
 msgstr "此付款已提交。"
@@ -9585,7 +9581,7 @@ msgid "This payment was already submitted. Refresh the ledger to see the latest 
 msgstr "付款已提交。请刷新账本查看最新记录。"
 
 #: lib/square/crm.ex:407
-#: lib/square_web/live/crm/contact_live.ex:103
+#: lib/square_web/live/crm/contact_live.ex:117
 #, elixir-autogen, elixir-format
 msgid "This phone or email already appears on another record."
 msgstr "其他记录已使用此电话或电子邮箱。"
@@ -9671,7 +9667,7 @@ msgstr "此步骤已记录，或操作顺序有误。"
 msgid "This template name already exists. Choose a new name."
 msgstr "模板名称已存在。请换一个名称。"
 
-#: lib/square_web/live/appointments/visit_live.ex:191
+#: lib/square_web/live/appointments/visit_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "This viewing is unavailable"
 msgstr "本次看房暂不可用"
@@ -9718,8 +9714,8 @@ msgstr "待设置"
 
 #: lib/square_web/components/layouts.ex:15
 #: lib/square_web/live/today_live.ex:18
-#: lib/square_web/live/today_live.ex:143
-#: lib/square_web/live/today_live.ex:154
+#: lib/square_web/live/today_live.ex:150
+#: lib/square_web/live/today_live.ex:161
 #, elixir-autogen, elixir-format
 msgid "Today"
 msgstr "今天"
@@ -9796,7 +9792,7 @@ msgstr "将这些咨询和相关看房预约转交给 %{agent}？"
 msgid "Transfer work to"
 msgstr "将工作移交给"
 
-#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:9
 #, elixir-autogen, elixir-format
 msgid "Travel and calendar export"
 msgstr "行程与日历导出"
@@ -9821,12 +9817,12 @@ msgstr "试用期至 %{date}。"
 msgid "Trial started."
 msgstr "试用已开始。"
 
-#: lib/square_web/live/search_live.ex:91
+#: lib/square_web/live/search_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "Try a name, property or action like “book” in the search bar."
 msgstr "在搜索栏输入姓名、房产或“预约”等操作。"
 
-#: lib/square_web/live/inventory/public_live.ex:380
+#: lib/square_web/live/inventory/public_live.ex:382
 #, elixir-autogen, elixir-format
 msgid "Try “2 bed condo under RM3,000”"
 msgstr "试试“低于RM3,000 的 2 房共管公寓”"
@@ -9841,17 +9837,17 @@ msgstr "周二"
 msgid "Tuesday"
 msgstr "星期二"
 
-#: lib/square_web/live/inventory/public_live.ex:312
+#: lib/square_web/live/inventory/public_live.ex:314
 #, elixir-autogen, elixir-format
 msgid "Turn off alerts"
 msgstr "关闭提醒"
 
-#: lib/square_web/live/inventory/public_live.ex:312
+#: lib/square_web/live/inventory/public_live.ex:314
 #, elixir-autogen, elixir-format
 msgid "Turn on alerts"
 msgstr "开启提醒"
 
-#: lib/square_web/live/inventory/public_live.ex:298
+#: lib/square_web/live/inventory/public_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "Turn on alerts for new matches here on this browser."
 msgstr "开启提醒后，新匹配的房源会显示在此浏览器中。"
@@ -9871,17 +9867,12 @@ msgstr "无法更改日历访问权限。"
 msgid "Unable to save this note."
 msgstr "无法保存此备注。"
 
-#: lib/square_web/live/today_live.ex:9
-#, elixir-autogen, elixir-format
-msgid "Unanswered"
-msgstr "未回复"
-
 #: lib/square_web/live/crm/components.ex:6
 #, elixir-autogen, elixir-format
 msgid "Unassigned"
 msgstr "未分配"
 
-#: lib/square_web/live/inventory/public_live.ex:88
+#: lib/square_web/live/inventory/public_live.ex:89
 #, elixir-autogen, elixir-format
 msgid "Unavailable"
 msgstr "暂不可用"
@@ -9922,7 +9913,7 @@ msgstr "取消置顶"
 msgid "Unprocessable Entity"
 msgstr "无法处理此数据"
 
-#: lib/square_web/components/layouts.ex:101
+#: lib/square_web/components/layouts.ex:102
 #, elixir-autogen, elixir-format
 msgid "Unread mentions"
 msgstr "未读提及"
@@ -9942,7 +9933,7 @@ msgstr "%{minutes} 分钟内"
 msgid "Up to 8 MB"
 msgstr "最大 8 MB"
 
-#: lib/square/discovery/filter.ex:21
+#: lib/square/discovery/filter.ex:35
 #, elixir-autogen, elixir-format
 msgid "Up to RM%{amount}"
 msgstr "最高 RM%{amount}"
@@ -9954,7 +9945,7 @@ msgid "Upcoming"
 msgstr "即将到期"
 
 #: lib/square/portals.ex:246
-#: lib/square_web/live/rentals/rental_live.ex:328
+#: lib/square_web/live/rentals/rental_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Upcoming tenancy"
 msgstr "即将开始的租约"
@@ -10015,7 +10006,7 @@ msgstr "请输入类似 homes.example.com 的域名，不要包含路径或端�
 msgid "Use a new description of up to 3,000 characters."
 msgstr "请输入新介绍，最多 3,000 个字符。"
 
-#: lib/square/rentals/ledger.ex:107
+#: lib/square/rentals/ledger.ex:109
 #, elixir-autogen, elixir-format
 msgid "Use a payment date no later than today."
 msgstr "付款日期不能晚于今天。"
@@ -10110,7 +10101,7 @@ msgstr "视频链接"
 msgid "View %{title}"
 msgstr "查看%{title}"
 
-#: lib/square/viewings.ex:180
+#: lib/square/viewings.ex:189
 #, elixir-autogen, elixir-format
 msgid "View appointment"
 msgstr "查看预约"
@@ -10120,7 +10111,7 @@ msgstr "查看预约"
 msgid "View assigned listings"
 msgstr "查看分配给我的房源"
 
-#: lib/square_web/live/crm/enquiry_live.ex:585
+#: lib/square_web/live/crm/enquiry_live.ex:630
 #, elixir-autogen, elixir-format
 msgid "View commission"
 msgstr "查看佣金"
@@ -10171,7 +10162,7 @@ msgstr "查看照片或预约看房"
 msgid "View properties, rent statements and shared files. Review repair quotes."
 msgstr "查看房产、租金对账单和共享文件，审核维修报价。"
 
-#: lib/square_web/live/crm/contact_live.ex:271
+#: lib/square_web/live/crm/contact_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "View rent statement →"
 msgstr "查看租金对账单 →"
@@ -10198,46 +10189,46 @@ msgstr "查看网站"
 #: lib/square_web/live/appointments/visit_live.ex:18
 #: lib/square_web/live/discovery/components.ex:58
 #: lib/square_web/live/viewings/calendar_live.ex:282
-#: lib/square_web/live/viewings/calendar_live.ex:559
+#: lib/square_web/live/viewings/calendar_live.ex:570
 #, elixir-autogen, elixir-format
 msgid "Viewing"
 msgstr "看房"
 
 #: lib/square/activity.ex:64
 #: lib/square/communications.ex:49
-#: lib/square/viewings.ex:356
-#: lib/square_web/live/appointments/visit_live.ex:178
+#: lib/square/viewings.ex:365
+#: lib/square_web/live/appointments/visit_live.ex:179
 #, elixir-autogen, elixir-format
 msgid "Viewing cancelled"
 msgstr "已取消看房"
 
 #: lib/square/activity.ex:66
 #: lib/square/communications.ex:50
-#: lib/square/viewings.ex:353
+#: lib/square/viewings.ex:362
 #, elixir-autogen, elixir-format
 msgid "Viewing completed"
 msgstr "已完成看房"
 
 #: lib/square/activity.ex:63
 #: lib/square/communications.ex:51
-#: lib/square/viewings.ex:355
-#: lib/square_web/live/appointments/visit_live.ex:177
+#: lib/square/viewings.ex:364
+#: lib/square_web/live/appointments/visit_live.ex:178
 #, elixir-autogen, elixir-format
 msgid "Viewing confirmed"
 msgstr "已确认看房"
 
-#: lib/square_web/live/viewings/calendar_live.ex:492
+#: lib/square_web/live/viewings/calendar_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "Viewing date"
 msgstr "看房日期"
 
 #: lib/square/communications.ex:45
-#: lib/square/viewings.ex:482
+#: lib/square/viewings.ex:491
 #, elixir-autogen, elixir-format
 msgid "Viewing has already started"
 msgstr "看房已经开始"
 
-#: lib/square_web/live/viewings/calendar_live.ex:653
+#: lib/square_web/live/viewings/calendar_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Viewing history"
 msgstr "看房记录"
@@ -10248,7 +10239,7 @@ msgid "Viewing hours start at 9 am and end at 6 pm. Change them when editing a d
 msgstr "看房时间为上午 9 点至下午 6 点。编辑草稿时可以修改。"
 
 #: lib/square/communications.ex:53
-#: lib/square/viewings.ex:354
+#: lib/square/viewings.ex:363
 #, elixir-autogen, elixir-format
 msgid "Viewing no-show"
 msgstr "看房未到场"
@@ -10263,7 +10254,7 @@ msgstr "看房通知"
 msgid "Viewing on %{date} ended without a recorded outcome."
 msgstr "%{date} 的看房已结束，尚未记录结果。"
 
-#: lib/square_web/live/today_live.ex:331
+#: lib/square_web/live/today_live.ex:339
 #, elixir-autogen, elixir-format
 msgid "Viewing outcomes"
 msgstr "看房结果"
@@ -10279,29 +10270,29 @@ msgstr "已撤回看房通知授权"
 msgid "Viewing proposed"
 msgstr "已提议看房"
 
-#: lib/square_web/live/appointments/visit_live.ex:176
+#: lib/square_web/live/appointments/visit_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "Viewing requested"
 msgstr "已提交看房申请"
 
 #: lib/square/activity.ex:65
 #: lib/square/communications.ex:52
-#: lib/square/viewings.ex:352
+#: lib/square/viewings.ex:361
 #, elixir-autogen, elixir-format
 msgid "Viewing rescheduled"
 msgstr "已改期看房"
 
-#: lib/square_web/live/appointments/visit_live.ex:179
+#: lib/square_web/live/appointments/visit_live.ex:180
 #, elixir-autogen, elixir-format
 msgid "Viewing time has passed"
 msgstr "看房时间已过"
 
-#: lib/square_web/live/appointments/visit_live.ex:83
+#: lib/square_web/live/appointments/visit_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Viewing · %{title}"
 msgstr "看房 · %{title}"
 
-#: lib/square_web/live/crm/components.ex:115
+#: lib/square_web/live/crm/components.ex:133
 #: lib/square_web/live/today_live.ex:10
 #: lib/square_web/live/viewings/calendar_live.ex:11
 #, elixir-autogen, elixir-format
@@ -10368,12 +10359,12 @@ msgstr "仓库"
 msgid "Watch video"
 msgstr "观看视频"
 
-#: lib/square_web/components/layouts.ex:174
+#: lib/square_web/components/layouts.ex:176
 #, elixir-autogen, elixir-format
 msgid "We can't find the internet"
 msgstr "网络连接已断开"
 
-#: lib/square_web/live/appointments/visit_live.ex:169
+#: lib/square_web/live/appointments/visit_live.ex:170
 #, elixir-autogen, elixir-format
 msgid "We couldn't save this request. Please choose another time."
 msgstr "无法保存此申请。请选择其他时间。"
@@ -10426,13 +10417,13 @@ msgstr "每一列该怎么填？"
 msgid "What needs fixing?"
 msgstr "哪里需要维修？"
 
-#: lib/square_web/live/crm/enquiry_live.ex:556
+#: lib/square_web/live/crm/enquiry_live.ex:601
 #: lib/square_web/live/insights/inbox_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "What should a colleague know?"
 msgstr "同事需要知道什么？"
 
-#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:11
 #, elixir-autogen, elixir-format
 msgid "WhatsApp campaigns and permissions"
 msgstr "WhatsApp 营销与授权"
@@ -10457,7 +10448,7 @@ msgstr "WhatsApp 号码缺失或无效"
 msgid "WhatsApp permissions"
 msgstr "WhatsApp 授权"
 
-#: lib/square_web/live/inventory/public_live.ex:624
+#: lib/square_web/live/inventory/public_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "When could I view this property?"
 msgstr "什么时候可以看房？"
@@ -10472,10 +10463,10 @@ msgstr "谁休假？"
 msgid "Who's covering?"
 msgstr "谁代班？"
 
-#: lib/square/discovery/filter.ex:26
+#: lib/square/discovery/filter.ex:40
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/home_components.ex:50
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Whole home"
 msgstr "整套房屋"
@@ -10514,7 +10505,7 @@ msgstr "撤回"
 msgid "Withdraw the existing public listing for this space and transaction first."
 msgstr "请先下架此单位同一交易类型的现有房源。"
 
-#: lib/square_web/live/rentals/rental_live.ex:572
+#: lib/square_web/live/rentals/rental_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Withdraw this unsigned offer to revise the terms?"
 msgstr "撤回此未签署的方案以修改条款？"
@@ -10560,7 +10551,7 @@ msgstr "已于%{date}完工"
 msgid "Work included"
 msgstr "维修内容"
 
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Work item"
 msgstr "任务"
@@ -10570,28 +10561,28 @@ msgstr "任务"
 msgid "Work stays with the colleague after leave."
 msgstr "休假结束后，已转交的工作仍由代班同事负责。"
 
-#: lib/square_web/live/today_live.ex:154
+#: lib/square_web/live/today_live.ex:161
 #, elixir-autogen, elixir-format
 msgid "Workload"
 msgstr "工作量"
 
-#: lib/square_web/live/today_live.ex:181
+#: lib/square_web/live/today_live.ex:188
 #, elixir-autogen, elixir-format
 msgid "Workload date"
 msgstr "工作日期"
 
-#: lib/square_web/components/layouts.ex:80
-#: lib/square_web/components/layouts.ex:83
+#: lib/square_web/components/layouts.ex:81
+#: lib/square_web/components/layouts.ex:84
 #, elixir-autogen, elixir-format
 msgid "Workspace"
 msgstr "工作区"
 
-#: lib/square_web/live/today_live.ex:322
+#: lib/square_web/live/today_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Worth a look"
 msgstr "值得关注"
 
-#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:11
 #, elixir-autogen, elixir-format
 msgid "Write a message"
 msgstr "撰写消息"
@@ -10660,8 +10651,8 @@ msgid "Your manager has not set the commission yet."
 msgstr "经理尚未设置佣金。"
 
 #: lib/square_web/controllers/role_html.ex:33
-#: lib/square_web/live/appointments/visit_live.ex:252
-#: lib/square_web/live/inventory/public_live.ex:586
+#: lib/square_web/live/appointments/visit_live.ex:255
+#: lib/square_web/live/inventory/public_live.ex:596
 #, elixir-autogen, elixir-format
 msgid "Your name"
 msgstr "你的姓名"
@@ -10677,7 +10668,7 @@ msgstr "要问经纪人的问题"
 msgid "Your shortlist"
 msgstr "您的候选清单"
 
-#: lib/square_web/live/appointments/visit_live.ex:166
+#: lib/square_web/live/appointments/visit_live.ex:167
 #, elixir-autogen, elixir-format
 msgid "Your viewing changed. Check the current time before trying again."
 msgstr "看房安排已更改。请先核对最新时间再重试。"
@@ -10687,7 +10678,7 @@ msgstr "看房安排已更改。请先核对最新时间再重试。"
 msgid "You’ll be the first manager. You can invite your team next."
 msgstr "你将成为首位经理，接下来就可以邀请团队成员。"
 
-#: lib/square_web/live/today_live.ex:316
+#: lib/square_web/live/today_live.ex:324
 #, elixir-autogen, elixir-format
 msgid "You’re caught up."
 msgstr "任务已全部完成。"
@@ -10748,12 +10739,12 @@ msgstr "周"
 msgid "year"
 msgstr "年"
 
-#: lib/square_web/live/today_live.ex:309
+#: lib/square_web/live/today_live.ex:317
 #, elixir-autogen, elixir-format
 msgid "“%{title}” is a draft. Publish it to start receiving enquiries."
 msgstr "“%{title}”仍是草稿。发布后即可接收咨询。"
 
-#: lib/square_web/live/rentals/rental_live.ex:342
+#: lib/square_web/live/rentals/rental_live.ex:354
 #, elixir-autogen, elixir-format
 msgid "← All rentals"
 msgstr "← 全部租赁"
@@ -10778,13 +10769,13 @@ msgstr "自 %{date} 起每月 %{amount}"
 msgid "%{amount} paid in full"
 msgstr "%{amount} 已付清"
 
-#: lib/square_web/live/rentals/rental_live.ex:801
+#: lib/square_web/live/rentals/rental_live.ex:814
 #, elixir-autogen, elixir-format
 msgid "%{count} day late"
 msgid_plural "%{count} days late"
 msgstr[0] "逾期%{count}天"
 
-#: lib/square_web/live/rentals/rental_live.ex:661
+#: lib/square_web/live/rentals/rental_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "%{days}-day renewal · %{count} day left"
 msgid_plural "%{days}-day renewal · %{count} days left"
@@ -10820,7 +10811,7 @@ msgstr "可访问 7 天"
 msgid "Activated"
 msgstr "已生效"
 
-#: lib/square_web/live/rentals/rental_live.ex:313
+#: lib/square_web/live/rentals/rental_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "Active tenancy"
 msgstr "租约生效中"
@@ -11296,7 +11287,7 @@ msgstr "已更换候选清单链接"
 msgid "Restored demo access"
 msgstr "已恢复试用权限"
 
-#: lib/square_web/live/rentals/rental_live.ex:1079
+#: lib/square_web/live/rentals/rental_live.ex:1103
 #, elixir-autogen, elixir-format
 msgid "Resume after %{count} day if unpaid. Any tenancy pause still applies."
 msgid_plural "Resume after %{count} days if unpaid. Any tenancy pause still applies."
@@ -11327,7 +11318,7 @@ msgstr "%{date} 后跟进"
 msgid "Review complete"
 msgstr "已完成审核"
 
-#: lib/square_web/live/rentals/rental_live.ex:960
+#: lib/square_web/live/rentals/rental_live.ex:984
 #, elixir-autogen, elixir-format
 msgid "Review completed %{date}. Reminders repeat every %{count} day."
 msgid_plural "Review completed %{date}. Reminders repeat every %{count} days."
@@ -11419,7 +11410,7 @@ msgstr "租约已生效"
 msgid "Tenant added"
 msgstr "已添加租客"
 
-#: lib/square_web/live/rentals/rental_live.ex:820
+#: lib/square_web/live/rentals/rental_live.ex:833
 #, elixir-autogen, elixir-format
 msgid "The next charge opens %{count} day before its due date, through %{date}."
 msgid_plural "The next charge opens %{count} days before its due date, through %{date}."
@@ -11685,7 +11676,7 @@ msgstr "将标记移至%{name}"
 msgid "Add a town, state or postcode to narrow the match, or place the pin on the map."
 msgstr "请添加城市、州属或邮编来缩小范围，或在地图上标记位置。"
 
-#: lib/square_web/components/layouts.ex:148
+#: lib/square_web/components/layouts.ex:150
 #, elixir-autogen, elixir-format
 msgid "Malaysia"
 msgstr "马来西亚"
@@ -11715,7 +11706,7 @@ msgstr "返回联系人"
 msgid "Copy reply"
 msgstr "复制回复"
 
-#: lib/square_web/live/crm/enquiry_live.ex:472
+#: lib/square_web/live/crm/enquiry_live.ex:517
 #, elixir-autogen, elixir-format
 msgid "Copy the reply and send it from your own app."
 msgstr "复制回复后，在自己的应用中发送。"
@@ -11725,7 +11716,7 @@ msgstr "复制回复后，在自己的应用中发送。"
 msgid "Copy this reply into WhatsApp or email and send it there. Saving a draft keeps it private."
 msgstr "将回复复制到 WhatsApp 或电子邮件中发送。保存的草稿仅自己可见。"
 
-#: lib/square_web/live/crm/contact_live.ex:212
+#: lib/square_web/live/crm/contact_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "Create marketing message"
 msgstr "撰写营销消息"
@@ -11735,7 +11726,7 @@ msgstr "撰写营销消息"
 msgid "Customer preferences updated"
 msgstr "已更新客户偏好"
 
-#: lib/square_web/live/crm/enquiry_live.ex:237
+#: lib/square_web/live/crm/enquiry_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "Enquiry saved. No message sent."
 msgstr "咨询已保存。未发送消息。"
@@ -11746,7 +11737,7 @@ msgid "Have you sent the reply yourself? This will mark the enquiry as Contacted
 msgstr "您已自行发送回复吗？确认后，该咨询将标记为“已联系”。"
 
 #: lib/square/activity.ex:10
-#: lib/square_web/live/crm/enquiry_live.ex:504
+#: lib/square_web/live/crm/enquiry_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Internal update"
 msgstr "内部跟进"
@@ -11756,7 +11747,7 @@ msgstr "内部跟进"
 msgid "Mark as replied"
 msgstr "标记为已回复"
 
-#: lib/square_web/live/crm/enquiry_live.ex:533
+#: lib/square_web/live/crm/enquiry_live.ex:578
 #, elixir-autogen, elixir-format
 msgid "Next task"
 msgstr "下一项任务"
@@ -11766,12 +11757,12 @@ msgstr "下一项任务"
 msgid "Next task updated"
 msgstr "已更新下一项任务"
 
-#: lib/square_web/live/crm/enquiry_live.ex:236
+#: lib/square_web/live/crm/enquiry_live.ex:240
 #, elixir-autogen, elixir-format
 msgid "No changes to save."
 msgstr "没有需要保存的更改。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:566
+#: lib/square_web/live/crm/enquiry_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Only your team can see these changes."
 msgstr "这些更改仅团队可见。"
@@ -11786,17 +11777,102 @@ msgstr "已手动记录回复"
 msgid "Reply recorded. Enquiry moved to Contacted."
 msgstr "回复已记录。咨询已改为“已联系”。"
 
-#: lib/square_web/live/crm/enquiry_live.ex:563
+#: lib/square_web/live/crm/enquiry_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "Save internal update"
 msgstr "保存内部跟进"
 
-#: lib/square_web/live/crm/enquiry_live.ex:235
+#: lib/square_web/live/crm/enquiry_live.ex:239
 #, elixir-autogen, elixir-format
 msgid "Team note saved. No message sent."
 msgstr "团队备注已保存。未发送消息。"
 
-#: lib/square/crm.ex:604
+#: lib/square/crm.ex:610
 #, elixir-autogen, elixir-format
 msgid "This enquiry has already moved on."
 msgstr "此咨询的阶段已更改。"
+
+#: lib/square_web/live/rentals/rental_live.ex:227
+#, elixir-autogen, elixir-format
+msgid "%{paid} recorded. %{due} still due."
+msgstr "已记录 %{paid}，尚欠 %{due}。"
+
+#: lib/square_web/live/rentals/rental_live.ex:226
+#, elixir-autogen, elixir-format
+msgid "%{paid} recorded. No rent due now."
+msgstr "已记录 %{paid}，目前没有到期未付的租金。"
+
+#: lib/square_web/live/today_live.ex:139
+#, elixir-autogen, elixir-format
+msgid "Charges due"
+msgstr "到期租单"
+
+#: lib/square_web/live/today_live.ex:7
+#, elixir-autogen, elixir-format
+msgid "Charges due today"
+msgstr "今日到期租单"
+
+#: lib/square_web/live/today_live.ex:322
+#, elixir-autogen, elixir-format
+msgid "Clear filters"
+msgstr "清除筛选"
+
+#: lib/square_web/live/search_live.ex:86
+#, elixir-autogen, elixir-format
+msgid "Clear search"
+msgstr "清除搜索"
+
+#: lib/square_web/live/viewings/calendar_live.ex:517
+#, elixir-autogen, elixir-format
+msgid "Customer availability"
+msgstr "客户方便的时间"
+
+#: lib/square_web/live/viewings/calendar_live.ex:509
+#, elixir-autogen, elixir-format
+msgid "Duration (min)"
+msgstr "时长（分钟）"
+
+#: lib/square_web/live/viewings/calendar_live.ex:130
+#, elixir-autogen, elixir-format
+msgid "Main entrance"
+msgstr "正门"
+
+#: lib/square_web/live/crm/enquiry_live.ex:336
+#, elixir-autogen, elixir-format
+msgid "Name"
+msgstr "姓名"
+
+#: lib/square_web/live/crm/enquiry_live.ex:385
+#, elixir-autogen, elixir-format
+msgid "Save enquiry and choose time"
+msgstr "保存咨询并选择时间"
+
+#: lib/square_web/live/today_live.ex:109
+#, elixir-autogen, elixir-format
+msgid "Snoozed until %{date}."
+msgstr "已推迟到 %{date}。"
+
+#: lib/square_web/live/today_live.ex:110
+#, elixir-autogen, elixir-format
+msgid "Task assigned to %{name}."
+msgstr "任务已分配给%{name}。"
+
+#: lib/square_web/live/today_live.ex:108
+#, elixir-autogen, elixir-format
+msgid "Task completed."
+msgstr "任务已完成。"
+
+#: lib/square_web/live/today_live.ex:9
+#, elixir-autogen, elixir-format
+msgid "Unanswered enquiries"
+msgstr "待回复咨询"
+
+#: lib/square_web/live/viewings/calendar_live.ex:520
+#, elixir-autogen, elixir-format
+msgid "Until"
+msgstr "结束"
+
+#: lib/square_web/live/rentals/rental_live.ex:857
+#, elixir-autogen, elixir-format
+msgid "Use %{amount} due"
+msgstr "填入应付金额 %{amount}"

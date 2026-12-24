@@ -66,7 +66,8 @@ defmodule SquareWeb.PublicLive do
         saved_ids: saved.ids,
         saved_count: length(saved.homes),
         alert_count: saved.unread,
-        results_query: results_query(a, a.focus_id)
+        results_query: results_query(a, a.focus_id),
+        visit_query: Filter.return_query(a.params)
       )
 
     case a.live_action do
@@ -239,7 +240,8 @@ defmodule SquareWeb.PublicLive do
         {:noreply,
          assign(socket,
            received: true,
-           next_visit: ~p"/visit/#{id}?#{[receipt: receipt]}",
+           next_visit:
+             ~p"/visit/#{id}?#{Map.put(socket.assigns.visit_query, "receipt", receipt)}",
            error: nil
          )}
 
@@ -539,25 +541,32 @@ defmodule SquareWeb.PublicLive do
           </div>
           <div :if={@received} id="enquiry-received" role="status" class="sq-empty">
             <h1>{t("Enquiry received")}</h1>
+            <p :if={@home}>{@home.title}</p>
             <div class="receipt-next">
               <a :if={@home} id="add-viewing" class="button primary" href={@next_visit}>{t(
                 "Choose a viewing time"
               )}</a>
-              <a href={~p"/?#{@criteria}"}>{t("Browse other homes")}</a>
+              <a href={if @params["from"] == "saved", do: "/saved", else: ~p"/?#{@results_query}"}>{t(
+                "Browse other homes"
+              )}</a>
             </div>
           </div>
           <div :if={!@home && !@received} id="listing-unavailable" class="sq-empty">
             <h1>{t("This listing is no longer available.")}</h1>
             <p>{t("No enquiry has been recorded.")}</p>
-            <a href={~p"/?#{@criteria}"}>{t("See available homes")}</a>
+            <a href={if @params["from"] == "saved", do: "/saved", else: ~p"/?#{@results_query}"}>{t(
+              "See available homes"
+            )}</a>
           </div>
           <div :if={@home && !@received} class="sq-detail">
             <.home_details home={@home} today={@today}>
               <:action>
                 <div class="ds-book">
-                  <a class="button primary" id="book-visit" href={"/visit/#{@home.id}"}>{t(
-                    "Book a viewing"
-                  )}</a>
+                  <a
+                    class="button primary"
+                    id="book-visit"
+                    href={~p"/visit/#{@home.id}?#{@visit_query}"}
+                  >{t("Request a viewing")}</a>
                   <a class="button sq-mobile-action" href="#public-enquiry">{t("Enquire")}</a>
                 </div>
               </:action>
@@ -573,6 +582,7 @@ defmodule SquareWeb.PublicLive do
                 phx-submit="enquire"
                 class="sq-fields"
               >
+                <h2>{t("Ask the agent")}</h2>
                 <div :if={@profile} class="ds-agent">
                   <strong>{@profile.name}</strong>
                   · {@profile.ren}
@@ -600,6 +610,13 @@ defmodule SquareWeb.PublicLive do
                   label={t("Phone")}
                   autocomplete="tel"
                 />
+                <.input
+                  field={@form[:message]}
+                  type="textarea"
+                  rows="2"
+                  label={t("Message")}
+                  placeholder={t("When could I view this property?")}
+                />
                 <div class="sq-pair">
                   <.input
                     field={@form[:budget]}
@@ -616,13 +633,6 @@ defmodule SquareWeb.PublicLive do
                   />
                 </div>
                 <.input field={@form[:areas]} label={t("Preferred areas")} />
-                <.input
-                  field={@form[:message]}
-                  type="textarea"
-                  rows="2"
-                  label={t("Message")}
-                  placeholder={t("When could I view this property?")}
-                />
                 <p :if={@error} class="error" role="alert">{@error}</p>
                 <button
                   id="submit-enquiry"

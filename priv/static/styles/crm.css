@@ -34,6 +34,16 @@
 @media(max-width:520px){.crm-line{padding:15px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.crm-line .badge{white-space:normal}.crm-fields{grid-template-columns:1fr}.crm-tabs a{padding:6px 9px}}
 .crm-fields>.fieldset+.fieldset,.crm-roles>.fieldset+.fieldset{margin-top:0}
 .crm-line>div{min-width:0}
+#contact-list .contact-agent{color:var(--muted);font-size:12px}
+#contact-list .contact-address{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 12px}
+#contact-list .contact-address small{margin:0}
+@media(max-width:1030px){
+  #contact-list .crm-line{gap:5px 10px}
+  #contact-list :is(.contact-address,.contact-agent){grid-column:1/-1}
+}
+.crm .contact-links{gap:6px 14px}
+#customer-enquiry .contact-links{margin-top:8px}
+#contact-editor #contact-method-help{margin-top:-6px}
 .crm-history li>strong{font-size:13px}
 .crm .crm-line>.badge{white-space:normal}
 .crm .crm-list .empty:not(:only-child){display:none}

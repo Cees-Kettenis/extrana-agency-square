@@ -7,7 +7,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: lib/square_web/live/rentals/rental_live.ex:506
+#: lib/square_web/live/rentals/rental_live.ex:519
 #, elixir-autogen, elixir-format
 msgid "%{action}? This entry is final."
 msgstr "%{action}? Catatan ini tidak boleh diubah."
@@ -23,7 +23,7 @@ msgstr "Komisen %{amount}"
 msgid "%{amount} commission at %{rate}%"
 msgstr "Komisen %{amount} pada kadar %{rate}%"
 
-#: lib/square_web/live/rentals/rental_live.ex:436
+#: lib/square_web/live/rentals/rental_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "%{amount} deposit"
 msgstr "Deposit %{amount}"
@@ -33,7 +33,7 @@ msgstr "Deposit %{amount}"
 msgid "%{amount} due"
 msgstr "Perlu dibayar %{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:449
+#: lib/square_web/live/rentals/rental_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "%{amount} kept for %{reason}"
 msgstr "%{amount} dipotong untuk %{reason}"
@@ -41,7 +41,7 @@ msgstr "%{amount} dipotong untuk %{reason}"
 #: lib/square_web/live/brand/agency_live.ex:444
 #: lib/square_web/live/commissions/commission_live.ex:242
 #: lib/square_web/live/commissions/commission_live.ex:504
-#: lib/square_web/live/rentals/rental_live.ex:949
+#: lib/square_web/live/rentals/rental_live.ex:973
 #, elixir-autogen, elixir-format
 msgid "%{amount} outstanding"
 msgstr "Baki belum dibayar %{amount}"
@@ -63,7 +63,7 @@ msgstr "%{amount} dibayar"
 msgid "%{amount} per month"
 msgstr "%{amount} sebulan"
 
-#: lib/square_web/live/rentals/rental_live.ex:445
+#: lib/square_web/live/rentals/rental_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "%{amount} returned on %{date}"
 msgstr "%{amount} dipulangkan pada %{date}"
@@ -107,7 +107,7 @@ msgstr[0] "%{count} pertanyaan dipindahkan."
 msgid "%{count} excluded"
 msgstr "%{count} dikecualikan"
 
-#: lib/square_web/live/inventory/public_live.ex:275
+#: lib/square_web/live/inventory/public_live.ex:277
 #, elixir-autogen, elixir-format
 msgid "%{count} new"
 msgstr "%{count} baharu"
@@ -125,7 +125,7 @@ msgstr[0] "%{count} tugasan baharu dipindahkan."
 msgid "%{cover} covers %{agent}"
 msgstr "%{cover} menggantikan %{agent}"
 
-#: lib/square_web/live/rentals/rental_live.ex:546
+#: lib/square_web/live/rentals/rental_live.ex:559
 #, elixir-autogen, elixir-format
 msgid "%{days}-day review"
 msgstr "Semakan %{days} hari"
@@ -141,7 +141,7 @@ msgstr "%{first} hingga %{last}"
 msgid "%{method} (reversed)"
 msgstr "%{method} (dibalikkan)"
 
-#: lib/square/discovery/filter.ex:23
+#: lib/square/discovery/filter.ex:37
 #, elixir-autogen, elixir-format
 msgid "%{minutes} min"
 msgstr "%{minutes} minit"
@@ -151,7 +151,7 @@ msgstr "%{minutes} minit"
 msgid "%{minutes} min between visits"
 msgstr "Jarak masa antara lawatan %{minutes} minit"
 
-#: lib/square_web/live/appointments/visit_live.ex:200
+#: lib/square_web/live/appointments/visit_live.ex:201
 #, elixir-autogen, elixir-format
 msgid "%{minutes} minutes"
 msgstr "%{minutes} minit"
@@ -176,7 +176,7 @@ msgstr "Tempoh sewaan %{name} tamat pada %{date}."
 msgid "%{paid} paid of %{total}"
 msgstr "%{paid} daripada %{total} telah dibayar"
 
-#: lib/square_web/live/rentals/rental_live.ex:899
+#: lib/square_web/live/rentals/rental_live.ex:923
 #, elixir-autogen, elixir-format
 msgid "%{period} rent %{amount}"
 msgstr "Sewa %{period} sebanyak %{amount}"
@@ -272,7 +272,7 @@ msgid "%{size} sq ft"
 msgstr "%{size} kaki persegi"
 
 #: lib/square_web/live/brand/agency_live.ex:476
-#: lib/square_web/live/rentals/rental_live.ex:1130
+#: lib/square_web/live/rentals/rental_live.ex:1154
 #, elixir-autogen, elixir-format
 msgid "%{start} to %{end}"
 msgstr "%{start} hingga %{end}"
@@ -286,12 +286,12 @@ msgstr "%{start} hingga %{end}"
 msgid "%{start} to %{finish}"
 msgstr "%{start} hingga %{finish}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:574
+#: lib/square_web/live/crm/enquiry_live.ex:619
 #, elixir-autogen, elixir-format
 msgid "%{status} at %{price}"
 msgstr "%{status} pada harga %{price}"
 
-#: lib/square_web/live/today_live.ex:335
+#: lib/square_web/live/today_live.ex:343
 #, elixir-autogen, elixir-format
 msgid "%{status} by %{agent}"
 msgstr "%{status} oleh %{agent}"
@@ -344,13 +344,13 @@ msgid "1 bedroom"
 msgid_plural "%{count} bedrooms"
 msgstr[0] "%{count} bilik tidur"
 
-#: lib/square_web/live/today_live.ex:260
+#: lib/square_web/live/today_live.ex:268
 #, elixir-autogen, elixir-format
 msgid "1 day late"
 msgid_plural "%{count} days late"
 msgstr[0] "Lewat %{count} hari"
 
-#: lib/square_web/live/inventory/public_live.ex:432
+#: lib/square_web/live/inventory/public_live.ex:434
 #, elixir-autogen, elixir-format
 msgid "1 listing"
 msgid_plural "%{count} listings"
@@ -437,7 +437,7 @@ msgid "Access updated."
 msgstr "Akses dikemas kini."
 
 #: lib/square_web/live/inventory/listing_live.ex:486
-#: lib/square_web/live/search_live.ex:57
+#: lib/square_web/live/search_live.ex:58
 #, elixir-autogen, elixir-format
 msgid "Action"
 msgstr "Tindakan"
@@ -447,7 +447,7 @@ msgstr "Tindakan"
 msgid "Actions"
 msgstr "Tindakan"
 
-#: lib/square_web/live/rentals/rental_live.ex:581
+#: lib/square_web/live/rentals/rental_live.ex:594
 #, elixir-autogen, elixir-format
 msgid "Activate signed renewal"
 msgstr "Aktifkan pembaharuan yang ditandatangani"
@@ -468,12 +468,12 @@ msgstr "Aktifkan sewaan sebelum menetapkan komisen."
 msgid "Activate the tenancy to calculate commission on the agreed rent."
 msgstr "Aktifkan sewaan untuk mengira komisen berdasarkan sewa yang dipersetujui."
 
-#: lib/square_web/live/rentals/rental_live.ex:579
+#: lib/square_web/live/rentals/rental_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Activate this signed renewal and start billing?"
 msgstr "Aktifkan pembaharuan yang ditandatangani dan mula mengeluarkan bil?"
 
-#: lib/square_web/live/rentals/rental_live.ex:580
+#: lib/square_web/live/rentals/rental_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Activating…"
 msgstr "Mengaktifkan…"
@@ -500,7 +500,7 @@ msgstr "Sedang berjalan dan akan datang"
 msgid "Activity"
 msgstr "Aktiviti"
 
-#: lib/square_web/live/today_live.ex:345
+#: lib/square_web/live/today_live.ex:353
 #, elixir-autogen, elixir-format
 msgid "Activity summary →"
 msgstr "Ringkasan aktiviti →"
@@ -520,11 +520,6 @@ msgstr[0] "Tambah %{count} kenalan"
 #, elixir-autogen, elixir-format
 msgid "Add REN"
 msgstr "Tambah REN"
-
-#: lib/square_web/live/crm/enquiry_live.ex:308
-#, elixir-autogen, elixir-format
-msgid "Add a contact"
-msgstr "Tambah kenalan"
 
 #: lib/square_web/live/inventory/listing_live.ex:733
 #, elixir-autogen, elixir-format
@@ -557,7 +552,6 @@ msgid "Add a public title."
 msgstr "Masukkan tajuk untuk paparan umum."
 
 #: lib/square_web/live/search_live.ex:6
-#: lib/square_web/live/viewings/calendar_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "Add an enquiry"
 msgstr "Tambah pertanyaan"
@@ -603,7 +597,7 @@ msgstr "Tambah foto semasa keluar"
 msgid "Add note"
 msgstr "Tambah nota"
 
-#: lib/square_web/live/crm/owner_live.ex:41
+#: lib/square_web/live/crm/owner_live.ex:45
 #: lib/square_web/live/tools/transfer_live.ex:286
 #, elixir-autogen, elixir-format
 msgid "Add owner"
@@ -631,7 +625,7 @@ msgstr "Tambah foto untuk menerbitkan iklan"
 msgid "Add property"
 msgstr "Tambah hartanah"
 
-#: lib/square_web/live/crm/contact_live.ex:331
+#: lib/square_web/live/crm/contact_live.ex:32
 #: lib/square_web/live/today_live.ex:71
 #, elixir-autogen, elixir-format
 msgid "Add property owner"
@@ -687,13 +681,13 @@ msgstr "Selepas"
 msgid "After 3 days · %{message}"
 msgstr "Selepas 3 hari · %{message}"
 
-#: lib/square_web/live/viewings/calendar_live.ex:626
+#: lib/square_web/live/viewings/calendar_live.ex:637
 #, elixir-autogen, elixir-format
 msgid "After the viewing"
 msgstr "Selepas lawatan"
 
 #: lib/square/activity.ex:164
-#: lib/square_web/components/layouts.ex:85
+#: lib/square_web/components/layouts.ex:86
 #: lib/square_web/live/brand/agency_live.ex:8
 #: lib/square_web/live/brand/agency_live.ex:215
 #: lib/square_web/live/brand/agency_live.ex:219
@@ -747,12 +741,12 @@ msgstr "Persediaan agensi"
 msgid "Agency templates"
 msgstr "Templat agensi"
 
-#: lib/square_web/live/rentals/rental_live.ex:687
+#: lib/square_web/live/rentals/rental_live.ex:700
 #, elixir-autogen, elixir-format
 msgid "Agency-wide · Simulated WhatsApp only. You can pause a tenancy from its ledger."
 msgstr "Seluruh agensi · Simulasi WhatsApp sahaja. Jeda peringatan bagi satu sewaan melalui lejarnya."
 
-#: lib/square_web/components/layouts.ex:134
+#: lib/square_web/components/layouts.ex:136
 #: lib/square_web/live/account_live.ex:34
 #: lib/square_web/live/commissions/commission_live.ex:212
 #: lib/square_web/live/inventory/listing_live.ex:645
@@ -761,18 +755,18 @@ msgstr "Seluruh agensi · Simulasi WhatsApp sahaja. Jeda peringatan bagi satu se
 #: lib/square_web/live/team_live.ex:227
 #: lib/square_web/live/team_live.ex:305
 #: lib/square_web/live/team_live.ex:329
-#: lib/square_web/live/viewings/calendar_live.ex:589
+#: lib/square_web/live/viewings/calendar_live.ex:600
 #, elixir-autogen, elixir-format
 msgid "Agent"
 msgstr "Ejen"
 
 #: lib/square/communications.ex:42
-#: lib/square/viewings.ex:424
+#: lib/square/viewings.ex:433
 #, elixir-autogen, elixir-format
 msgid "Agent changed"
 msgstr "Ejen bertukar"
 
-#: lib/square_web/live/search_live.ex:16
+#: lib/square_web/live/search_live.ex:17
 #, elixir-autogen, elixir-format
 msgid "Agent fees and splits"
 msgstr "Fi dan pembahagian komisen ejen"
@@ -802,12 +796,12 @@ msgstr "Yuran bulanan yang dipersetujui (%{currency})"
 msgid "Agreed price"
 msgstr "Harga dipersetujui"
 
-#: lib/square_web/live/crm/enquiry_live.ex:545
+#: lib/square_web/live/crm/enquiry_live.ex:590
 #, elixir-autogen, elixir-format
 msgid "Agreed sale value (RM, required)"
 msgstr "Harga jualan dipersetujui (RM, wajib)"
 
-#: lib/square_web/live/inventory/public_live.ex:462
+#: lib/square_web/live/inventory/public_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Alerts on"
 msgstr "Pemberitahuan aktif"
@@ -817,12 +811,12 @@ msgstr "Pemberitahuan aktif"
 msgid "All"
 msgstr "Semua"
 
-#: lib/square_web/live/today_live.ex:170
+#: lib/square_web/live/today_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "All agents"
 msgstr "Semua ejen"
 
-#: lib/square_web/live/inventory/public_live.ex:396
+#: lib/square_web/live/inventory/public_live.ex:398
 #, elixir-autogen, elixir-format
 msgid "All areas"
 msgstr "Semua kawasan"
@@ -837,8 +831,8 @@ msgstr "Semua pembeli"
 msgid "All deals"
 msgstr "Semua urus niaga"
 
-#: lib/square/discovery/filter.ex:32
-#: lib/square_web/live/inventory/public_live.ex:508
+#: lib/square/discovery/filter.ex:46
+#: lib/square_web/live/inventory/public_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "All homes"
 msgstr "Semua rumah"
@@ -848,7 +842,7 @@ msgstr "Semua rumah"
 msgid "All invoices"
 msgstr "Semua invois"
 
-#: lib/square_web/live/rentals/rental_live.ex:946
+#: lib/square_web/live/rentals/rental_live.ex:970
 #, elixir-autogen, elixir-format
 msgid "All issued rent settled. Future months remain on schedule."
 msgstr "Semua bil sewa telah dijelaskan. Bil seterusnya kekal mengikut jadual."
@@ -864,7 +858,7 @@ msgid "All owners"
 msgstr "Semua pemilik"
 
 #: lib/square_web/live/maintenance/maintenance_live.ex:143
-#: lib/square_web/live/today_live.ex:176
+#: lib/square_web/live/today_live.ex:183
 #, elixir-autogen, elixir-format
 msgid "All properties"
 msgstr "Semua hartanah"
@@ -879,18 +873,18 @@ msgstr "Semua bakal penyewa"
 msgid "All tenants"
 msgstr "Semua penyewa"
 
-#: lib/square_web/live/inventory/public_live.ex:409
+#: lib/square_web/live/inventory/public_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "All types"
 msgstr "Semua jenis"
 
-#: lib/square_web/live/rentals/rental_live.ex:779
 #: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:805
 #, elixir-autogen, elixir-format
 msgid "Allocated"
 msgstr "Diagihkan"
 
-#: lib/square/rentals/ledger.ex:155
+#: lib/square/rentals/ledger.ex:157
 #, elixir-autogen, elixir-format
 msgid "Allocations must add up to the payment and stay within each outstanding balance."
 msgstr "Jumlah agihan mesti sama dengan bayaran dan tidak melebihi baki setiap bil."
@@ -901,12 +895,12 @@ msgid "Already in Contacts"
 msgstr "Sudah ada dalam Kenalan"
 
 #: lib/square_web/live/commissions/commission_live.ex:573
-#: lib/square_web/live/rentals/rental_live.ex:840
+#: lib/square_web/live/rentals/rental_live.ex:864
 #, elixir-autogen, elixir-format
 msgid "Amount (RM)"
 msgstr "Amaun (RM)"
 
-#: lib/square_web/live/rentals/rental_live.ex:484
+#: lib/square_web/live/rentals/rental_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Amount kept (RM)"
 msgstr "Amaun dipotong (RM)"
@@ -926,8 +920,8 @@ msgstr "Tarikh yang dicadangkan bertindih dengan sewaan aktif."
 msgid "Another team member already uses this REN."
 msgstr "Ahli pasukan lain sudah menggunakan nombor REN ini."
 
-#: lib/square_web/live/inventory/public_live.ex:419
-#: lib/square_web/live/inventory/public_live.ex:428
+#: lib/square_web/live/inventory/public_live.ex:421
+#: lib/square_web/live/inventory/public_live.ex:430
 #, elixir-autogen, elixir-format
 msgid "Any"
 msgstr "Tiada had"
@@ -944,7 +938,7 @@ msgid "Any duration"
 msgstr "Tiada had"
 
 #: lib/square/activity.ex:403
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Any space"
 msgstr "Semua jenis ruang"
@@ -954,7 +948,7 @@ msgstr "Semua jenis ruang"
 msgid "Anyone with this link can change the shared favourites."
 msgstr "Sesiapa yang mempunyai pautan ini boleh mengubah senarai kegemaran bersama."
 
-#: lib/square_web/live/appointments/visit_live.ex:278
+#: lib/square_web/live/appointments/visit_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Anything the agent should know? (optional)"
 msgstr "Ada maklumat untuk ejen? (pilihan)"
@@ -964,7 +958,7 @@ msgstr "Ada maklumat untuk ejen? (pilihan)"
 msgid "Apartment"
 msgstr "Pangsapuri"
 
-#: lib/square_web/live/rentals/rental_live.ex:880
+#: lib/square_web/live/rentals/rental_live.ex:904
 #, elixir-autogen, elixir-format
 msgid "Applied to oldest outstanding rent first. No excess payments."
 msgstr "Bayaran digunakan untuk tunggakan paling lama dahulu. Bayaran berlebihan tidak diterima."
@@ -985,13 +979,13 @@ msgid "Apply to %{count} selected"
 msgstr "Gunakan untuk %{count} iklan"
 
 #: lib/square/communications.ex:47
-#: lib/square/viewings.ex:488
+#: lib/square/viewings.ex:497
 #, elixir-autogen, elixir-format
 msgid "Appointment has changed"
 msgstr "Janji temu telah berubah"
 
 #: lib/square/communications.ex:43
-#: lib/square/viewings.ex:476
+#: lib/square/viewings.ex:485
 #, elixir-autogen, elixir-format
 msgid "Appointment is no longer confirmed for this recipient"
 msgstr "Janji temu untuk penerima ini tidak lagi disahkan"
@@ -1054,7 +1048,7 @@ msgstr "Iklan yang diarkibkan hanya boleh dibaca."
 #: lib/square/crm/matching.ex:111
 #: lib/square/crm/matching.ex:115
 #: lib/square_web/live/discovery/components.ex:13
-#: lib/square_web/live/inventory/public_live.ex:395
+#: lib/square_web/live/inventory/public_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Area"
 msgstr "Kawasan"
@@ -1064,7 +1058,7 @@ msgstr "Kawasan"
 msgid "Areas, comma separated"
 msgstr "Kawasan, pisahkan dengan koma"
 
-#: lib/square_web/live/search_live.ex:22
+#: lib/square_web/live/search_live.ex:23
 #, elixir-autogen, elixir-format
 msgid "Arrange cover"
 msgstr "Atur pengganti"
@@ -1080,7 +1074,7 @@ msgstr "Atur pengganti semasa cuti"
 msgid "As of %{date}"
 msgstr "Setakat %{date}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:483
+#: lib/square_web/live/crm/enquiry_live.ex:528
 #, elixir-autogen, elixir-format
 msgid "Ask a manager to check possible matches assigned to another agent."
 msgstr "Minta pengurus menyemak kemungkinan padanan di bawah ejen lain."
@@ -1105,7 +1099,8 @@ msgstr "Tanya soalan"
 msgid "Ask a question about %{title}"
 msgstr "Tanya tentang %{title}"
 
-#: lib/square_web/live/appointments/visit_live.ex:237
+#: lib/square_web/live/appointments/visit_live.ex:238
+#: lib/square_web/live/inventory/public_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Ask the agent"
 msgstr "Tanya ejen"
@@ -1151,13 +1146,13 @@ msgid "Assign new contacts to"
 msgstr "Agihkan kenalan baharu kepada"
 
 #: lib/square_web/live/inventory/listing_live.ex:499
-#: lib/square_web/live/today_live.ex:294
+#: lib/square_web/live/today_live.ex:302
 #: lib/square_web/live/tools/transfer_live.ex:502
 #, elixir-autogen, elixir-format
 msgid "Assign to"
 msgstr "Tugaskan kepada"
 
-#: lib/square_web/live/viewings/calendar_live.ex:483
+#: lib/square_web/live/viewings/calendar_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "Assigned agent"
 msgstr "Ejen yang ditugaskan"
@@ -1167,17 +1162,19 @@ msgstr "Ejen yang ditugaskan"
 msgid "Assigned agent is no longer active"
 msgstr "Ejen yang ditugaskan tidak lagi aktif"
 
-#: lib/square_web/live/crm/contact_live.ex:342
-#: lib/square_web/live/crm/enquiry_live.ex:328
-#: lib/square_web/live/crm/enquiry_live.ex:527
+#: lib/square_web/live/crm/contact_live.ex:365
+#: lib/square_web/live/crm/enquiry_live.ex:371
+#: lib/square_web/live/crm/enquiry_live.ex:572
 #: lib/square_web/live/inventory/listing_live.ex:811
 #: lib/square_web/live/maintenance/maintenance_live.ex:226
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Assigned to"
 msgstr "Ditugaskan kepada"
 
 #: lib/square_web/live/conversion_live.ex:142
+#: lib/square_web/live/crm/contact_live.ex:200
+#: lib/square_web/live/crm/contact_live.ex:229
 #: lib/square_web/live/maintenance/maintenance_live.ex:205
 #, elixir-autogen, elixir-format
 msgid "Assigned to %{agent}"
@@ -1188,13 +1185,13 @@ msgstr "Ditugaskan kepada %{agent}"
 msgid "Assigned to %{agent}."
 msgstr "Diagihkan kepada %{agent}."
 
-#: lib/square_web/live/search_live.ex:11
+#: lib/square_web/live/search_live.ex:12
 #, elixir-autogen, elixir-format
 msgid "Assistant, translation and documents"
 msgstr "Pembantu, terjemahan dan dokumen"
 
-#: lib/square_web/components/layouts.ex:182
-#: lib/square_web/components/layouts.ex:197
+#: lib/square_web/components/layouts.ex:184
+#: lib/square_web/components/layouts.ex:199
 #, elixir-autogen, elixir-format
 msgid "Attempting to reconnect"
 msgstr "Cuba menyambung semula"
@@ -1229,12 +1226,12 @@ msgstr "Ogos"
 msgid "Automatic checks paused."
 msgstr "Semakan automatik dijeda."
 
-#: lib/square_web/live/rentals/rental_live.ex:952
+#: lib/square_web/live/rentals/rental_live.ex:976
 #, elixir-autogen, elixir-format
 msgid "Automatic reminders and escalation are paused for this tenancy."
 msgstr "Peringatan automatik dan rujukan untuk semakan dijeda bagi sewaan ini."
 
-#: lib/square_web/live/inventory/public_live.ex:473
+#: lib/square_web/live/inventory/public_live.ex:475
 #, elixir-autogen, elixir-format
 msgid "Available first"
 msgstr "Tersedia paling awal"
@@ -1251,7 +1248,7 @@ msgstr "Tersedia mulai"
 msgid "Available from %{date}"
 msgstr "Tersedia mulai %{date}"
 
-#: lib/square_web/live/rentals/rental_live.ex:461
+#: lib/square_web/live/rentals/rental_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Available from %{date}."
 msgstr "Tersedia mulai %{date}."
@@ -1268,7 +1265,6 @@ msgid "Available now"
 msgstr "Tersedia sekarang"
 
 #: lib/square_web/live/viewings/calendar_live.ex:279
-#: lib/square_web/live/viewings/calendar_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "Available until"
 msgstr "Tersedia hingga"
@@ -1278,7 +1274,7 @@ msgstr "Tersedia hingga"
 msgid "Awaiting approval"
 msgstr "Menunggu kelulusan"
 
-#: lib/square_web/live/rentals/rental_live.ex:813
+#: lib/square_web/live/rentals/rental_live.ex:826
 #, elixir-autogen, elixir-format
 msgid "Awaiting review"
 msgstr "Menunggu semakan"
@@ -1299,7 +1295,7 @@ msgid "Back to calendar"
 msgstr "Kembali ke kalendar"
 
 #: lib/square_web/live/assistant/assistant_live.ex:608
-#: lib/square_web/live/viewings/calendar_live.ex:474
+#: lib/square_web/live/viewings/calendar_live.ex:487
 #, elixir-autogen, elixir-format
 msgid "Back to enquiry"
 msgstr "Kembali ke pertanyaan"
@@ -1309,7 +1305,7 @@ msgstr "Kembali ke pertanyaan"
 msgid "Back to listing"
 msgstr "Kembali ke iklan"
 
-#: lib/square_web/live/inventory/public_live.ex:508
+#: lib/square_web/live/inventory/public_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "Back to results"
 msgstr "Kembali ke hasil carian"
@@ -1324,7 +1320,7 @@ msgstr "Kembali ke log masuk"
 msgid "Back to tenancy"
 msgstr "Kembali ke sewaan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:473
+#: lib/square_web/live/viewings/calendar_live.ex:486
 #, elixir-autogen, elixir-format
 msgid "Back to viewing"
 msgstr "Kembali ke lawatan"
@@ -1344,8 +1340,8 @@ msgstr "Bahasa Melayu"
 msgid "Bahasa Malaysia and Chinese descriptions"
 msgstr "Penerangan dalam bahasa Melayu dan Cina"
 
-#: lib/square_web/live/rentals/rental_live.ex:780
-#: lib/square_web/live/rentals/rental_live.ex:796
+#: lib/square_web/live/rentals/rental_live.ex:793
+#: lib/square_web/live/rentals/rental_live.ex:809
 #, elixir-autogen, elixir-format
 msgid "Balance"
 msgstr "Baki"
@@ -1355,7 +1351,7 @@ msgstr "Baki"
 msgid "Balcony, gym, pool"
 msgstr "Balkoni, gim, kolam renang"
 
-#: lib/square_web/live/rentals/rental_live.ex:307
+#: lib/square_web/live/rentals/rental_live.ex:319
 #, elixir-autogen, elixir-format
 msgid "Bank transfer"
 msgstr "Pindahan bank"
@@ -1388,8 +1384,8 @@ msgid "Bill %{amount} for %{period}"
 msgstr "Bil %{amount} untuk %{period}"
 
 #: lib/square_web/live/portals/portal_live.ex:257
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:791
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:804
 #: lib/square_web/live/statement_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Billed"
@@ -1406,63 +1402,64 @@ msgstr "Dibilkan kepada"
 msgid "Billing day"
 msgstr "Hari bil"
 
-#: lib/square_web/live/rentals/rental_live.ex:1138
+#: lib/square_web/live/rentals/rental_live.ex:1162
 #, elixir-autogen, elixir-format
 msgid "Billing day %{day}"
 msgstr "Hari bil %{day}"
 
 #: lib/square_web/live/appointments/planner_live.ex:69
-#: lib/square_web/live/inventory/public_live.ex:558
 #: lib/square_web/live/search_live.ex:7
+#: lib/square_web/live/search_live.ex:93
 #, elixir-autogen, elixir-format
 msgid "Book a viewing"
 msgstr "Tempah lawatan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:429
+#: lib/square_web/live/crm/enquiry_live.ex:476
+#: lib/square_web/live/viewings/calendar_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Book another"
 msgstr "Tempah satu lagi"
 
-#: lib/square_web/live/viewings/calendar_live.ex:614
+#: lib/square_web/live/viewings/calendar_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "Book another viewing"
 msgstr "Tempah lawatan lain"
 
 #: lib/square/assistant.ex:157
-#: lib/square_web/live/crm/enquiry_live.ex:431
-#: lib/square_web/live/today_live.ex:233
+#: lib/square_web/live/crm/enquiry_live.ex:478
+#: lib/square_web/live/today_live.ex:241
 #: lib/square_web/live/viewings/calendar_live.ex:333
 #: lib/square_web/live/viewings/calendar_live.ex:447
-#: lib/square_web/live/viewings/calendar_live.ex:471
+#: lib/square_web/live/viewings/calendar_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Book viewing"
 msgstr "Tempah lawatan"
 
-#: lib/square_web/live/search_live.ex:24
+#: lib/square_web/live/search_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Brand, logo and subscription"
 msgstr "Jenama, logo dan langganan"
 
-#: lib/square_web/live/inventory/public_live.ex:512
+#: lib/square_web/live/inventory/public_live.ex:514
 #: lib/square_web/live/stock/brochure_live.ex:67
 #, elixir-autogen, elixir-format
 msgid "Brochure"
 msgstr "Risalah"
 
-#: lib/square_web/live/appointments/visit_live.ex:192
+#: lib/square_web/live/appointments/visit_live.ex:193
 #: lib/square_web/live/collections/collection_live.ex:190
 #: lib/square_web/live/collections/collection_live.ex:298
 #, elixir-autogen, elixir-format
 msgid "Browse available homes"
 msgstr "Lihat rumah yang tersedia"
 
-#: lib/square_web/live/appointments/visit_live.ex:328
-#: lib/square_web/live/inventory/public_live.ex:286
+#: lib/square_web/live/appointments/visit_live.ex:331
+#: lib/square_web/live/inventory/public_live.ex:288
 #, elixir-autogen, elixir-format
 msgid "Browse homes"
 msgstr "Lihat rumah"
 
-#: lib/square_web/live/inventory/public_live.ex:546
+#: lib/square_web/live/inventory/public_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Browse other homes"
 msgstr "Lihat rumah lain"
@@ -1475,13 +1472,13 @@ msgstr "Lihat hartanah lain"
 #: lib/square/crm/matching.ex:84
 #: lib/square/crm/matching.ex:87
 #: lib/square/crm/matching.ex:108
-#: lib/square_web/live/crm/components.ex:131
+#: lib/square_web/live/crm/components.ex:149
 #, elixir-autogen, elixir-format
 msgid "Budget"
 msgstr "Bajet"
 
-#: lib/square_web/live/crm/components.ex:79
-#: lib/square_web/live/inventory/public_live.ex:609
+#: lib/square_web/live/crm/components.ex:97
+#: lib/square_web/live/inventory/public_live.ex:626
 #, elixir-autogen, elixir-format
 msgid "Budget (RM)"
 msgstr "Bajet (RM)"
@@ -1496,7 +1493,7 @@ msgstr "Banglo"
 msgid "Buy"
 msgstr "Beli"
 
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #, elixir-autogen, elixir-format
 msgid "Buy or rent"
 msgstr "Beli atau sewa"
@@ -1525,7 +1522,7 @@ msgstr "Janji temu dalam kalendar"
 msgid "Call"
 msgstr "Panggilan"
 
-#: lib/square_web/live/rentals/rental_live.ex:1033
+#: lib/square_web/live/rentals/rental_live.ex:1057
 #, elixir-autogen, elixir-format
 msgid "Call %{name} to agree a payment date"
 msgstr "Hubungi %{name} untuk menetapkan tarikh bayaran"
@@ -1545,8 +1542,9 @@ msgstr "Telefon untuk menetapkan tarikh bayaran"
 #: lib/square_web/live/commissions/commission_live.ex:590
 #: lib/square_web/live/commissions/commission_live.ex:611
 #: lib/square_web/live/conversion_live.ex:218
-#: lib/square_web/live/crm/contact_live.ex:333
-#: lib/square_web/live/crm/enquiry_live.ex:285
+#: lib/square_web/live/crm/contact_live.ex:155
+#: lib/square_web/live/crm/contact_live.ex:213
+#: lib/square_web/live/crm/enquiry_live.ex:304
 #: lib/square_web/live/inventory/listing_live.ex:512
 #: lib/square_web/live/inventory/listing_live.ex:674
 #: lib/square_web/live/team_live.ex:133
@@ -1589,29 +1587,29 @@ msgstr "Batalkan jemputan ini?"
 msgid "Cancel this repair?"
 msgstr "Batalkan pembaikan ini?"
 
-#: lib/square_web/live/viewings/calendar_live.ex:581
+#: lib/square_web/live/viewings/calendar_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Cancel this viewing and all pending reminders?"
 msgstr "Batalkan lawatan ini dan semua peringatan yang belum dihantar?"
 
-#: lib/square_web/live/appointments/visit_live.ex:309
+#: lib/square_web/live/appointments/visit_live.ex:312
 #, elixir-autogen, elixir-format
 msgid "Cancel this viewing?"
 msgstr "Batalkan lawatan ini?"
 
-#: lib/square_web/live/appointments/visit_live.ex:310
-#: lib/square_web/live/viewings/calendar_live.ex:582
+#: lib/square_web/live/appointments/visit_live.ex:313
+#: lib/square_web/live/viewings/calendar_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Cancel viewing"
 msgstr "Batalkan lawatan"
 
 #: lib/square/activity.ex:58
-#: lib/square/viewings.ex:509
+#: lib/square/viewings.ex:518
 #: lib/square_web/live/communications/message_live.ex:303
 #: lib/square_web/live/crm/components.ex:25
 #: lib/square_web/live/maintenance/components.ex:28
-#: lib/square_web/live/rentals/rental_live.ex:319
-#: lib/square_web/live/viewings/calendar_live.ex:551
+#: lib/square_web/live/rentals/rental_live.ex:331
+#: lib/square_web/live/viewings/calendar_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Cancelled"
 msgstr "Dibatalkan"
@@ -1632,7 +1630,7 @@ msgstr "Baki mesej dalam siri ini dibatalkan."
 msgid "Cancelled repair"
 msgstr "Pembaikan dibatalkan"
 
-#: lib/square_web/live/rentals/rental_live.ex:308
+#: lib/square_web/live/rentals/rental_live.ex:320
 #, elixir-autogen, elixir-format
 msgid "Cash"
 msgstr "Tunai"
@@ -1644,7 +1642,7 @@ msgstr "Ubah akses"
 
 #: lib/square_web/live/account_live.ex:50
 #: lib/square_web/live/account_live.ex:80
-#: lib/square_web/live/search_live.ex:18
+#: lib/square_web/live/search_live.ex:19
 #, elixir-autogen, elixir-format
 msgid "Change password"
 msgstr "Tukar kata laluan"
@@ -1664,7 +1662,7 @@ msgstr "Tukar tarikh pembaikan"
 msgid "Change split"
 msgstr "Ubah pembahagian"
 
-#: lib/square_web/live/appointments/visit_live.ex:303
+#: lib/square_web/live/appointments/visit_live.ex:306
 #, elixir-autogen, elixir-format
 msgid "Change time"
 msgstr "Tukar waktu"
@@ -1694,7 +1692,7 @@ msgstr "Menukar e-mel log masuk akan membatalkan akses dan menjana kod persediaa
 msgid "Charged %{amount}"
 msgstr "Caj %{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:1023
+#: lib/square_web/live/rentals/rental_live.ex:1047
 #, elixir-autogen, elixir-format
 msgid "Chasing paused"
 msgstr "Kutipan susulan dijeda"
@@ -1829,7 +1827,7 @@ msgstr "Semak tarikh pemulangan dan potongan. Nyatakan sebab bagi setiap potonga
 msgid "Check the room counts, floor area and description lengths."
 msgstr "Semak bilangan bilik, keluasan dan panjang penerangan."
 
-#: lib/square/crm.ex:994
+#: lib/square/crm.ex:1000
 #, elixir-autogen, elixir-format
 msgid "Check the submitted details."
 msgstr "Semak butiran yang dihantar."
@@ -1879,7 +1877,7 @@ msgstr "Semak masa perjalanan"
 msgid "Check with owner"
 msgstr "Semak dengan pemilik"
 
-#: lib/square_web/live/viewings/calendar_live.ex:536
+#: lib/square_web/live/viewings/calendar_live.ex:547
 #, elixir-autogen, elixir-format
 msgid "Check with the customer before selecting another day."
 msgstr "Semak dengan pelanggan sebelum memilih hari lain."
@@ -1894,7 +1892,7 @@ msgstr "Semak perubahan dan cuba lagi."
 msgid "Check your current password."
 msgstr "Semak kata laluan semasa anda."
 
-#: lib/square_web/live/inventory/public_live.ex:250
+#: lib/square_web/live/inventory/public_live.ex:252
 #, elixir-autogen, elixir-format
 msgid "Check your details, then try again."
 msgstr "Semak maklumat anda dan cuba lagi."
@@ -1910,7 +1908,7 @@ msgid "Check your name and work email."
 msgstr "Semak nama dan e-mel kerja anda."
 
 #: lib/square_web/live/conversion_live.ex:213
-#: lib/square_web/live/viewings/calendar_live.ex:539
+#: lib/square_web/live/viewings/calendar_live.ex:550
 #, elixir-autogen, elixir-format
 msgid "Checking availability…"
 msgstr "Menyemak kekosongan…"
@@ -1921,7 +1919,7 @@ msgstr "Menyemak kekosongan…"
 msgid "Checking calendars…"
 msgstr "Menyemak kalendar…"
 
-#: lib/square_web/live/appointments/visit_live.ex:288
+#: lib/square_web/live/appointments/visit_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Checking time…"
 msgstr "Menyemak waktu…"
@@ -1937,7 +1935,7 @@ msgstr "Menyemak…"
 msgid "Checks every five minutes."
 msgstr "Semakan setiap lima minit."
 
-#: lib/square_web/live/rentals/rental_live.ex:309
+#: lib/square_web/live/rentals/rental_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "Cheque"
 msgstr "Cek"
@@ -1994,7 +1992,8 @@ msgstr "Pilih logo PNG atau JPEG sehingga 2 MB. Lebar dan tinggi maksimum ialah 
 msgid "Choose a colleague"
 msgstr "Pilih rakan sekerja"
 
-#: lib/square_web/live/crm/enquiry_live.ex:305
+#: lib/square_web/live/crm/enquiry_live.ex:330
+#: lib/square_web/live/crm/enquiry_live.ex:348
 #, elixir-autogen, elixir-format
 msgid "Choose a contact"
 msgstr "Pilih kenalan"
@@ -2009,12 +2008,12 @@ msgstr "Pilih sewaan yang masih aktif."
 msgid "Choose a date on or after the advertised availability."
 msgstr "Pilih tarikh pada atau selepas tarikh tersedia dalam iklan."
 
-#: lib/square/viewings.ex:313
+#: lib/square/viewings.ex:322
 #, elixir-autogen, elixir-format
 msgid "Choose a date to contact the customer about another slot."
 msgstr "Pilih tarikh untuk menghubungi pelanggan tentang waktu lain."
 
-#: lib/square_web/live/appointments/visit_live.ex:103
+#: lib/square_web/live/appointments/visit_live.ex:104
 #, elixir-autogen, elixir-format
 msgid "Choose a date within the next 30 days."
 msgstr "Pilih tarikh dalam tempoh 30 hari akan datang."
@@ -2044,7 +2043,7 @@ msgstr "Pilih fail untuk disimpan."
 msgid "Choose a fixed amount or a percentage."
 msgstr "Pilih jumlah tetap atau peratusan."
 
-#: lib/square/viewings.ex:317
+#: lib/square/viewings.ex:326
 #, elixir-autogen, elixir-format
 msgid "Choose a follow-up for today or later."
 msgstr "Pilih tarikh susulan hari ini atau selepasnya."
@@ -2054,7 +2053,7 @@ msgstr "Pilih tarikh susulan hari ini atau selepasnya."
 msgid "Choose a listing action."
 msgstr "Pilih tindakan untuk iklan."
 
-#: lib/square_web/live/viewings/calendar_live.ex:461
+#: lib/square_web/live/viewings/calendar_live.ex:453
 #, elixir-autogen, elixir-format
 msgid "Choose a listing and customer before booking."
 msgstr "Pilih iklan dan pelanggan sebelum membuat tempahan."
@@ -2074,22 +2073,22 @@ msgstr "Pilih ahli agensi anda."
 msgid "Choose a move-in date from today onwards, or leave the date flexible."
 msgstr "Pilih tarikh masuk mulai hari ini atau kosongkan jika fleksibel."
 
-#: lib/square/crm.ex:565
+#: lib/square/crm.ex:571
 #, elixir-autogen, elixir-format
 msgid "Choose a move-in date from today onwards."
 msgstr "Pilih tarikh masuk mulai hari ini."
 
-#: lib/square_web/live/appointments/visit_live.ex:208
+#: lib/square_web/live/appointments/visit_live.ex:209
 #, elixir-autogen, elixir-format
 msgid "Choose a new time"
 msgstr "Pilih waktu baharu"
 
-#: lib/square/rentals/ledger.ex:110
+#: lib/square/rentals/ledger.ex:112
 #, elixir-autogen, elixir-format
 msgid "Choose a payment method."
 msgstr "Pilih kaedah bayaran."
 
-#: lib/square_web/live/crm/enquiry_live.ex:315
+#: lib/square_web/live/crm/enquiry_live.ex:358
 #, elixir-autogen, elixir-format
 msgid "Choose a property"
 msgstr "Pilih hartanah"
@@ -2139,7 +2138,7 @@ msgstr "Pilih foto yang lebih kecil."
 msgid "Choose a tenancy for this inspection."
 msgstr "Pilih sewaan untuk pemeriksaan ini."
 
-#: lib/square_web/live/appointments/visit_live.ex:245
+#: lib/square_web/live/appointments/visit_live.ex:248
 #: lib/square_web/live/discovery/components.ex:64
 #, elixir-autogen, elixir-format
 msgid "Choose a time"
@@ -2185,12 +2184,12 @@ msgstr "Pilih julat bulan yang sah, bermula dengan bulan terawal."
 msgid "Choose a valid response."
 msgstr "Pilih jawapan yang sah."
 
-#: lib/square/crm.ex:609
+#: lib/square/crm.ex:615
 #, elixir-autogen, elixir-format
 msgid "Choose a valid stage."
 msgstr "Pilih peringkat yang sah."
 
-#: lib/square_web/live/inventory/public_live.ex:543
+#: lib/square_web/live/inventory/public_live.ex:546
 #, elixir-autogen, elixir-format
 msgid "Choose a viewing time"
 msgstr "Pilih masa lawatan"
@@ -2222,7 +2221,7 @@ msgstr "Pilih ahli pasukan yang aktif dalam agensi ini."
 msgid "Choose an active team member."
 msgstr "Pilih ahli pasukan yang aktif."
 
-#: lib/square/discovery/filter.ex:57
+#: lib/square/discovery/filter.ex:71
 #, elixir-autogen, elixir-format
 msgid "Choose an area with a map location."
 msgstr "Pilih kawasan yang mempunyai lokasi pada peta."
@@ -2257,17 +2256,17 @@ msgstr "Pilih hartanah tersedia yang di bawah tanggungjawab anda."
 msgid "Choose an available space."
 msgstr "Pilih ruang yang tersedia."
 
-#: lib/square_web/live/appointments/visit_live.ex:167
+#: lib/square_web/live/appointments/visit_live.ex:168
 #, elixir-autogen, elixir-format
 msgid "Choose an available time."
 msgstr "Pilih waktu yang tersedia."
 
-#: lib/square/crm.ex:533
+#: lib/square/crm.ex:539
 #, elixir-autogen, elixir-format
 msgid "Choose an enquiry source."
 msgstr "Pilih sumber pertanyaan."
 
-#: lib/square_web/live/viewings/calendar_live.ex:451
+#: lib/square_web/live/viewings/calendar_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Choose an open enquiry"
 msgstr "Pilih pertanyaan yang masih dibuka"
@@ -2298,11 +2297,12 @@ msgid "Choose another file"
 msgstr "Pilih fail lain"
 
 #: lib/square/crm.ex:417
+#: lib/square_web/live/crm/contact_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Choose at least one role."
 msgstr "Pilih sekurang-kurangnya satu peranan."
 
-#: lib/square_web/live/inventory/public_live.ex:359
+#: lib/square_web/live/inventory/public_live.ex:361
 #, elixir-autogen, elixir-format
 msgid "Choose at least two saved homes to compare."
 msgstr "Pilih sekurang-kurangnya dua rumah yang disimpan untuk dibandingkan."
@@ -2322,7 +2322,7 @@ msgstr "Pilih penyewa tambahan yang berbeza daripada senarai kenalan anda."
 msgid "Choose distinct tenants from this agency."
 msgstr "Pilih penyewa yang berbeza daripada agensi ini."
 
-#: lib/square_web/live/rentals/rental_live.ex:863
+#: lib/square_web/live/rentals/rental_live.ex:887
 #, elixir-autogen, elixir-format
 msgid "Choose how to split this payment"
 msgstr "Pilih cara mengagihkan bayaran ini"
@@ -2392,7 +2392,7 @@ msgstr "Pilih seseorang yang mempunyai akses kepada rekod ini."
 msgid "Choose the invoice date or a later date up to today."
 msgstr "Pilih tarikh invois atau mana-mana tarikh selepasnya hingga hari ini."
 
-#: lib/square_web/live/viewings/calendar_live.ex:458
+#: lib/square_web/live/viewings/calendar_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Choose time →"
 msgstr "Pilih waktu →"
@@ -2439,23 +2439,22 @@ msgstr "Gunakan butang Bandingkan untuk memilih dua hingga empat rumah."
 msgid "Choose up to 10 photos."
 msgstr "Pilih sehingga 10 foto."
 
-#: lib/square_web/live/inventory/public_live.ex:346
+#: lib/square_web/live/inventory/public_live.ex:348
 #, elixir-autogen, elixir-format
 msgid "Choose up to four homes. Highlighted rows show differences."
 msgstr "Pilih hingga empat rumah. Baris berwarna menunjukkan perbezaan."
 
-#: lib/square_web/live/today_live.ex:185
-#: lib/square_web/live/today_live.ex:314
+#: lib/square_web/live/today_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "Clear"
 msgstr "Kosongkan"
 
-#: lib/square_web/live/inventory/public_live.ex:433
+#: lib/square_web/live/inventory/public_live.ex:435
 #, elixir-autogen, elixir-format
 msgid "Clear all"
 msgstr "Kosongkan semua"
 
-#: lib/square_web/live/search_live.ex:85
+#: lib/square_web/live/search_live.ex:87
 #, elixir-autogen, elixir-format
 msgid "Clear history"
 msgstr "Padam sejarah"
@@ -2477,8 +2476,8 @@ msgstr "Tutup"
 msgid "Close comparison"
 msgstr "Tutup perbandingan"
 
-#: lib/square_web/live/inventory/public_live.ex:442
-#: lib/square_web/live/inventory/public_live.ex:445
+#: lib/square_web/live/inventory/public_live.ex:444
+#: lib/square_web/live/inventory/public_live.ex:447
 #, elixir-autogen, elixir-format
 msgid "Close map"
 msgstr "Tutup peta"
@@ -2488,7 +2487,7 @@ msgstr "Tutup peta"
 msgid "Close preview"
 msgstr "Tutup pratonton"
 
-#: lib/square_web/live/crm/enquiry_live.ex:539
+#: lib/square_web/live/crm/enquiry_live.ex:584
 #, elixir-autogen, elixir-format
 msgid "Closing reason (required)"
 msgstr "Sebab ditutup (wajib)"
@@ -2561,7 +2560,7 @@ msgstr "Komisen"
 
 #: lib/square_web/live/collections/collection_live.ex:213
 #: lib/square_web/live/discovery/components.ex:46
-#: lib/square_web/live/inventory/public_live.ex:464
+#: lib/square_web/live/inventory/public_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Compare"
 msgstr "Bandingkan"
@@ -2572,18 +2571,18 @@ msgid "Compare contacts"
 msgstr "Bandingkan kenalan"
 
 #: lib/square_web/live/collections/collection_live.ex:159
-#: lib/square_web/live/inventory/public_live.ex:136
-#: lib/square_web/live/inventory/public_live.ex:292
+#: lib/square_web/live/inventory/public_live.ex:137
+#: lib/square_web/live/inventory/public_live.ex:294
 #, elixir-autogen, elixir-format
 msgid "Compare homes"
 msgstr "Bandingkan rumah"
 
-#: lib/square_web/live/crm/enquiry_live.ex:478
+#: lib/square_web/live/crm/enquiry_live.ex:523
 #, elixir-autogen, elixir-format
 msgid "Compare the phone number and email before linking this request to an existing contact. Their saved details take priority."
 msgstr "Bandingkan nombor telefon dan e-mel sebelum memautkan permintaan ini kepada kenalan sedia ada. Butiran yang disimpan akan diutamakan."
 
-#: lib/square_web/live/today_live.ex:283
+#: lib/square_web/live/today_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Complete"
 msgstr "Selesaikan"
@@ -2593,12 +2592,12 @@ msgstr "Selesaikan"
 msgid "Complete and record expense"
 msgstr "Sahkan kerja siap dan rekod kos"
 
-#: lib/square_web/live/rentals/rental_live.ex:1110
+#: lib/square_web/live/rentals/rental_live.ex:1134
 #, elixir-autogen, elixir-format
 msgid "Complete review"
 msgstr "Selesaikan semakan"
 
-#: lib/square_web/live/rentals/rental_live.ex:1077
+#: lib/square_web/live/rentals/rental_live.ex:1101
 #, elixir-autogen, elixir-format
 msgid "Complete review and resume reminders"
 msgstr "Selesaikan semakan dan sambung semula peringatan"
@@ -2615,10 +2614,10 @@ msgstr "Lengkapkan nama hartanah, alamat dan kawasan."
 
 #: lib/square/activity.ex:60
 #: lib/square/activity.ex:254
-#: lib/square/viewings.ex:511
+#: lib/square/viewings.ex:520
 #: lib/square_web/live/crm/components.ex:26
 #: lib/square_web/live/maintenance/components.ex:27
-#: lib/square_web/live/viewings/calendar_live.ex:631
+#: lib/square_web/live/viewings/calendar_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Completed"
 msgstr "Selesai"
@@ -2659,7 +2658,7 @@ msgstr "Sahkan dan jadualkan untuk %{count} penerima"
 msgid "Confirm new password"
 msgstr "Sahkan kata laluan baharu"
 
-#: lib/square_web/live/rentals/rental_live.ex:400
+#: lib/square_web/live/rentals/rental_live.ex:413
 #, elixir-autogen, elixir-format
 msgid "Confirm occupancy"
 msgstr "Sahkan penghunian"
@@ -2671,40 +2670,40 @@ msgid "Confirm password"
 msgstr "Sahkan kata laluan"
 
 #: lib/square_web/live/commissions/commission_live.ex:609
-#: lib/square_web/live/rentals/rental_live.ex:927
+#: lib/square_web/live/rentals/rental_live.ex:951
 #, elixir-autogen, elixir-format
 msgid "Confirm reversal"
 msgstr "Sahkan pembatalan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:542
+#: lib/square_web/live/viewings/calendar_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Confirm separately once the customer agrees."
 msgstr "Sahkan lawatan selepas pelanggan bersetuju."
 
-#: lib/square_web/live/crm/enquiry_live.ex:498
+#: lib/square_web/live/crm/enquiry_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Confirm these are different people?"
 msgstr "Sahkan mereka orang yang berbeza?"
 
-#: lib/square_web/live/viewings/calendar_live.ex:660
+#: lib/square_web/live/viewings/calendar_live.ex:671
 #, elixir-autogen, elixir-format
 msgid "Confirm to schedule the notice and a reminder two hours before the viewing, if time permits."
 msgstr "Sahkan untuk menjadualkan notis dan, jika sempat, peringatan dua jam sebelum lawatan."
 
 #: lib/square/crm.ex:98
-#: lib/square/viewings.ex:178
-#: lib/square_web/live/viewings/calendar_live.ex:575
+#: lib/square/viewings.ex:187
+#: lib/square_web/live/viewings/calendar_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Confirm viewing"
 msgstr "Sahkan lawatan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:665
+#: lib/square_web/live/viewings/calendar_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Confirmation"
 msgstr "Pengesahan"
 
 #: lib/square/activity.ex:57
-#: lib/square/viewings.ex:508
+#: lib/square/viewings.ex:517
 #: lib/square_web/live/crm/components.ex:23
 #, elixir-autogen, elixir-format
 msgid "Confirmed"
@@ -2737,12 +2736,7 @@ msgstr "Kenalan sudah membalas"
 msgid "Contact customer"
 msgstr "Hubungi pelanggan"
 
-#: lib/square_web/live/crm/contact_live.ex:331
-#, elixir-autogen, elixir-format
-msgid "Contact details"
-msgstr "Butiran kenalan"
-
-#: lib/square_web/live/crm/enquiry_live.ex:397
+#: lib/square_web/live/crm/enquiry_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "Contact history"
 msgstr "Sejarah kenalan"
@@ -2763,7 +2757,7 @@ msgid "Contact request"
 msgstr "Permintaan kenalan"
 
 #: lib/square/activity.ex:26
-#: lib/square_web/live/crm/enquiry_live.ex:221
+#: lib/square_web/live/crm/enquiry_live.ex:225
 #, elixir-autogen, elixir-format
 msgid "Contact reviewed"
 msgstr "Kenalan disemak"
@@ -2782,8 +2776,9 @@ msgstr "Telah dihubungi"
 #: lib/square/activity.ex:377
 #: lib/square_web/components/layouts.ex:21
 #: lib/square_web/live/crm/contact_live.ex:11
-#: lib/square_web/live/crm/contact_live.ex:134
-#: lib/square_web/live/crm/contact_live.ex:194
+#: lib/square_web/live/crm/contact_live.ex:31
+#: lib/square_web/live/crm/contact_live.ex:225
+#: lib/square_web/live/search_live.ex:8
 #: lib/square_web/live/tools/transfer_live.ex:427
 #, elixir-autogen, elixir-format
 msgid "Contacts"
@@ -2799,17 +2794,17 @@ msgstr "Hamparan kenalan"
 msgid "Continue draft · %{name}"
 msgstr "Sambung draf · %{name}"
 
-#: lib/square_web/live/viewings/calendar_live.ex:610
+#: lib/square_web/live/viewings/calendar_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "Continue enquiry"
 msgstr "Teruskan pertanyaan"
 
-#: lib/square_web/live/crm/contact_live.ex:368
+#: lib/square_web/live/crm/contact_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Continue to enquiry"
 msgstr "Teruskan ke pertanyaan"
 
-#: lib/square_web/live/crm/contact_live.ex:368
+#: lib/square_web/live/crm/contact_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Continue to listing"
 msgstr "Teruskan ke iklan"
@@ -2834,7 +2829,7 @@ msgstr "Kontraktor"
 msgid "Contractor quote"
 msgstr "Sebut harga kontraktor"
 
-#: lib/square_web/live/crm/contact_live.ex:258
+#: lib/square_web/live/crm/contact_live.ex:287
 #, elixir-autogen, elixir-format
 msgid "Conversation notes"
 msgstr "Nota perbualan"
@@ -2851,7 +2846,7 @@ msgstr "Salin sebagai draf"
 
 #: lib/square_web/live/collections/collection_live.ex:176
 #: lib/square_web/live/crm/matching_components.ex:85
-#: lib/square_web/live/inventory/public_live.ex:518
+#: lib/square_web/live/inventory/public_live.ex:520
 #: lib/square_web/live/portals/portal_access_live.ex:100
 #: lib/square_web/live/viewings/calendar_live.ex:433
 #, elixir-autogen, elixir-format
@@ -2864,7 +2859,7 @@ msgstr "Salin pautan"
 msgid "Copy message"
 msgstr "Salin mesej"
 
-#: lib/square_web/live/appointments/visit_live.ex:325
+#: lib/square_web/live/appointments/visit_live.ex:328
 #, elixir-autogen, elixir-format
 msgid "Copy private link"
 msgstr "Salin pautan peribadi"
@@ -2919,7 +2914,7 @@ msgstr "Foto ini tidak dapat diproses. Cuba foto JPEG, PNG atau WebP yang lebih 
 msgid "Could not read that file. Try a text PDF, clear photo or pasted text."
 msgstr "Fail tidak dapat dibaca. Cuba PDF teks, foto yang jelas atau tampal teks."
 
-#: lib/square_web/live/inventory/public_live.ex:260
+#: lib/square_web/live/inventory/public_live.ex:262
 #, elixir-autogen, elixir-format
 msgid "Could not save the change. Try again."
 msgstr "Perubahan tidak dapat disimpan. Cuba lagi."
@@ -2929,7 +2924,7 @@ msgstr "Perubahan tidak dapat disimpan. Cuba lagi."
 msgid "Could not save these details. Reopen the record and check your access."
 msgstr "Butiran tidak dapat disimpan. Buka semula rekod dan semak akses anda."
 
-#: lib/square_web/live/rentals/rental_live.ex:297
+#: lib/square_web/live/rentals/rental_live.ex:309
 #, elixir-autogen, elixir-format
 msgid "Could not save. Check the details and your access."
 msgstr "Tidak dapat menyimpan. Semak butiran dan hak akses anda."
@@ -2991,7 +2986,8 @@ msgstr[0] "Cipta %{count} draf"
 msgid "Create 7-day link"
 msgstr "Buat pautan 7 hari"
 
-#: lib/square_web/live/search_live.ex:9
+#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:95
 #, elixir-autogen, elixir-format
 msgid "Create a listing"
 msgstr "Cipta iklan"
@@ -3006,13 +3002,13 @@ msgstr "Buat iklan baharu untuk menukar antara sewa dan jual."
 msgid "Create draft"
 msgstr "Buat draf"
 
-#: lib/square_web/live/crm/contact_live.ex:242
-#: lib/square_web/live/crm/owner_live.ex:63
+#: lib/square_web/live/crm/contact_live.ex:271
+#: lib/square_web/live/crm/owner_live.ex:67
 #, elixir-autogen, elixir-format
 msgid "Create draft listing"
 msgstr "Cipta draf iklan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:340
+#: lib/square_web/live/crm/enquiry_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Create enquiry"
 msgstr "Cipta pertanyaan"
@@ -3047,7 +3043,7 @@ msgstr "Cipta pautan langganan"
 msgid "Create workspace"
 msgstr "Cipta ruang kerja"
 
-#: lib/square_web/live/today_live.ex:189
+#: lib/square_web/live/today_live.ex:196
 #, elixir-autogen, elixir-format
 msgid "Create your first listing"
 msgstr "Cipta iklan pertama anda"
@@ -3068,7 +3064,7 @@ msgstr "Penerangan semasa"
 msgid "Current password"
 msgstr "Kata laluan semasa"
 
-#: lib/square_web/live/rentals/rental_live.ex:540
+#: lib/square_web/live/rentals/rental_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Current term ends %{date} · %{rent} per month"
 msgstr "Tempoh semasa tamat pada %{date} · %{rent} sebulan"
@@ -3083,30 +3079,26 @@ msgstr "Kini di bawah jagaan"
 msgid "Custom domain (optional)"
 msgstr "Domain sendiri (pilihan)"
 
-#: lib/square_web/live/crm/enquiry_live.ex:303
-#: lib/square_web/live/viewings/calendar_live.ex:482
-#: lib/square_web/live/viewings/calendar_live.ex:587
+#: lib/square_web/live/crm/enquiry_live.ex:323
+#: lib/square_web/live/crm/enquiry_live.ex:346
+#: lib/square_web/live/viewings/calendar_live.ex:495
+#: lib/square_web/live/viewings/calendar_live.ex:598
 #, elixir-autogen, elixir-format
 msgid "Customer"
 msgstr "Pelanggan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:592
+#: lib/square_web/live/viewings/calendar_live.ex:603
 #, elixir-autogen, elixir-format
 msgid "Customer available"
 msgstr "Waktu pelanggan lapang"
-
-#: lib/square_web/live/viewings/calendar_live.ex:506
-#, elixir-autogen, elixir-format
-msgid "Customer available from"
-msgstr "Pelanggan lapang mulai"
 
 #: lib/square_web/live/crm/matching_components.ex:129
 #, elixir-autogen, elixir-format
 msgid "Customer preferences"
 msgstr "Pilihan pelanggan"
 
-#: lib/square_web/live/crm/components.ex:58
-#: lib/square_web/live/crm/enquiry_live.ex:336
+#: lib/square_web/live/crm/components.ex:76
+#: lib/square_web/live/crm/enquiry_live.ex:379
 #, elixir-autogen, elixir-format
 msgid "Customer request"
 msgstr "Permintaan pelanggan"
@@ -3141,8 +3133,8 @@ msgstr "Sandaran harian"
 msgid "Dark"
 msgstr "Gelap"
 
-#: lib/square_web/live/appointments/visit_live.ex:223
-#: lib/square_web/live/rentals/rental_live.ex:477
+#: lib/square_web/live/appointments/visit_live.ex:224
+#: lib/square_web/live/rentals/rental_live.ex:490
 #, elixir-autogen, elixir-format
 msgid "Date"
 msgstr "Tarikh"
@@ -3163,7 +3155,7 @@ msgstr "Jadual harian"
 msgid "Day to plan"
 msgstr "Tarikh untuk dirancang"
 
-#: lib/square_web/live/rentals/rental_live.ex:700
+#: lib/square_web/live/rentals/rental_live.ex:713
 #, elixir-autogen, elixir-format
 msgid "Days before due date"
 msgstr "Hari sebelum tarikh akhir"
@@ -3190,8 +3182,8 @@ msgstr "Sumber keputusan"
 
 #: lib/square/activity.ex:39
 #: lib/square_web/live/crm/components.ex:21
-#: lib/square_web/live/rentals/rental_live.ex:315
-#: lib/square_web/live/rentals/rental_live.ex:598
+#: lib/square_web/live/rentals/rental_live.ex:327
+#: lib/square_web/live/rentals/rental_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Declined"
 msgstr "Ditolak"
@@ -3222,7 +3214,7 @@ msgstr "Deposit"
 msgid "Deposit (RM)"
 msgstr "Deposit (RM)"
 
-#: lib/square_web/live/rentals/rental_live.ex:396
+#: lib/square_web/live/rentals/rental_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Deposit carried forward"
 msgstr "Deposit dibawa ke tempoh baharu"
@@ -3232,13 +3224,13 @@ msgstr "Deposit dibawa ke tempoh baharu"
 msgid "Deposit returned on %{date}"
 msgstr "Deposit dipulangkan pada %{date}"
 
-#: lib/square_web/live/rentals/rental_live.ex:325
-#: lib/square_web/live/rentals/rental_live.ex:397
+#: lib/square_web/live/rentals/rental_live.ex:337
+#: lib/square_web/live/rentals/rental_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Deposit settled"
 msgstr "Deposit diselesaikan"
 
-#: lib/square_web/live/rentals/rental_live.ex:326
+#: lib/square_web/live/rentals/rental_live.ex:338
 #, elixir-autogen, elixir-format
 msgid "Deposit to settle"
 msgstr "Deposit perlu diselesaikan"
@@ -3273,7 +3265,7 @@ msgstr "Bahasa penerangan"
 msgid "Description updated."
 msgstr "Penerangan dikemas kini."
 
-#: lib/square_web/live/crm/components.ex:80
+#: lib/square_web/live/crm/components.ex:98
 #, elixir-autogen, elixir-format
 msgid "Desired move-in"
 msgstr "Tarikh masuk pilihan"
@@ -3319,7 +3311,7 @@ msgid "Document name"
 msgstr "Nama dokumen"
 
 #: lib/square_web/live/passport/passport_live.ex:289
-#: lib/square_web/live/rentals/rental_live.ex:426
+#: lib/square_web/live/rentals/rental_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Documents"
 msgstr "Dokumen"
@@ -3365,7 +3357,7 @@ msgstr "Muat turun templat"
 msgid "Draft"
 msgstr "Draf"
 
-#: lib/square_web/live/rentals/rental_live.ex:429
+#: lib/square_web/live/rentals/rental_live.ex:442
 #, elixir-autogen, elixir-format
 msgid "Draft agreement"
 msgstr "Draf perjanjian"
@@ -3396,7 +3388,7 @@ msgid "Draft outreach"
 msgstr "Draf mesej pengenalan"
 
 #: lib/square_web/live/assistant/assistant_live.ex:9
-#: lib/square_web/live/crm/enquiry_live.ex:471
+#: lib/square_web/live/crm/enquiry_live.ex:516
 #, elixir-autogen, elixir-format
 msgid "Draft reply"
 msgstr "Draf balasan"
@@ -3411,7 +3403,7 @@ msgstr "Draf peribadi anda disimpan."
 msgid "Draft tenancy terms"
 msgstr "Draf syarat sewaan"
 
-#: lib/square_web/live/search_live.ex:11
+#: lib/square_web/live/search_live.ex:12
 #, elixir-autogen, elixir-format
 msgid "Draft with help"
 msgstr "Bantu tulis draf"
@@ -3431,9 +3423,9 @@ msgstr "Seret atau gunakan kekunci anak panah untuk melihat sekeliling."
 msgid "Drive time"
 msgstr "Masa memandu"
 
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:788
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:801
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Due"
 msgstr "Tarikh akhir"
@@ -3443,7 +3435,7 @@ msgstr "Tarikh akhir"
 msgid "Due %{date}"
 msgstr "Perlu dibayar pada %{date}"
 
-#: lib/square_web/live/rentals/rental_live.ex:1026
+#: lib/square_web/live/rentals/rental_live.ex:1050
 #, elixir-autogen, elixir-format
 msgid "Due %{date} · Assigned to %{agent}"
 msgstr "Perlu dibayar pada %{date} · Ditugaskan kepada %{agent}"
@@ -3458,11 +3450,6 @@ msgstr "Dijadualkan pada %{time} MYT"
 msgid "Due by %{time} MYT"
 msgstr "Perlu selesai sebelum %{time} MYT"
 
-#: lib/square_web/live/today_live.ex:132
-#, elixir-autogen, elixir-format
-msgid "Due on date"
-msgstr "Pada tarikh ini"
-
 #: lib/square_web/live/portals/portal_live.ex:304
 #, elixir-autogen, elixir-format
 msgid "Due on day %{day}"
@@ -3475,11 +3462,10 @@ msgstr "Bayar pada %{day} haribulan atau hari terakhir jika bulan lebih pendek"
 
 #: lib/square_web/live/portals/portal_live.ex:113
 #: lib/square_web/live/portals/portal_live.ex:315
-#: lib/square_web/live/rentals/rental_live.ex:649
-#: lib/square_web/live/rentals/rental_live.ex:679
-#: lib/square_web/live/rentals/rental_live.ex:757
-#: lib/square_web/live/rentals/rental_live.ex:804
-#: lib/square_web/live/today_live.ex:7
+#: lib/square_web/live/rentals/rental_live.ex:662
+#: lib/square_web/live/rentals/rental_live.ex:692
+#: lib/square_web/live/rentals/rental_live.ex:770
+#: lib/square_web/live/rentals/rental_live.ex:817
 #, elixir-autogen, elixir-format
 msgid "Due today"
 msgstr "Perlu dibayar hari ini"
@@ -3499,12 +3485,13 @@ msgstr "Tempoh"
 msgid "Edit"
 msgstr "Sunting"
 
-#: lib/square_web/live/search_live.ex:24
+#: lib/square_web/live/search_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Edit agency"
 msgstr "Edit agensi"
 
-#: lib/square_web/live/crm/contact_live.ex:204
+#: lib/square_web/live/crm/contact_live.ex:212
+#: lib/square_web/live/crm/contact_live.ex:233
 #, elixir-autogen, elixir-format
 msgid "Edit contact"
 msgstr "Sunting kenalan"
@@ -3529,9 +3516,10 @@ msgstr "Edit profil"
 msgid "Either"
 msgstr "Mana-mana"
 
-#: lib/square_web/live/appointments/visit_live.ex:269
-#: lib/square_web/live/crm/contact_live.ex:346
-#: lib/square_web/live/inventory/public_live.ex:594
+#: lib/square_web/live/appointments/visit_live.ex:272
+#: lib/square_web/live/crm/contact_live.ex:377
+#: lib/square_web/live/crm/enquiry_live.ex:338
+#: lib/square_web/live/inventory/public_live.ex:604
 #, elixir-autogen, elixir-format
 msgid "Email"
 msgstr "E-mel"
@@ -3551,7 +3539,7 @@ msgstr "Tamatkan tugas pengganti"
 msgid "End cover? Work already transferred will stay with the covering colleague."
 msgstr "Tamatkan tugas pengganti? Kerja yang telah dipindahkan kekal di bawah tanggungjawab pengganti."
 
-#: lib/square_web/live/rentals/rental_live.ex:612
+#: lib/square_web/live/rentals/rental_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "End date"
 msgstr "Tarikh akhir"
@@ -3561,22 +3549,22 @@ msgstr "Tarikh akhir"
 msgid "English voice note · MP3, M4A, WAV, WebM or OGG · 2 minutes, 8 MB"
 msgstr "Nota suara bahasa Inggeris · MP3, M4A, WAV, WebM atau OGG · 2 minit, 8 MB"
 
-#: lib/square_web/live/inventory/public_live.ex:561
+#: lib/square_web/live/inventory/public_live.ex:570
 #, elixir-autogen, elixir-format
 msgid "Enquire"
 msgstr "Buat pertanyaan"
 
 #: lib/square/activity.ex:379
 #: lib/square_web/components/layouts.ex:17
-#: lib/square_web/live/crm/enquiry_live.ex:24
-#: lib/square_web/live/crm/enquiry_live.ex:278
-#: lib/square_web/live/crm/enquiry_live.ex:389
+#: lib/square_web/live/crm/enquiry_live.ex:26
+#: lib/square_web/live/crm/enquiry_live.ex:299
+#: lib/square_web/live/crm/enquiry_live.ex:436
 #: lib/square_web/live/tools/transfer_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "Enquiries"
 msgstr "Pertanyaan"
 
-#: lib/square_web/live/crm/contact_live.ex:281
+#: lib/square_web/live/crm/contact_live.ex:310
 #, elixir-autogen, elixir-format
 msgid "Enquiries and preferences"
 msgstr "Pertanyaan dan pilihan"
@@ -3593,13 +3581,13 @@ msgstr "Pertanyaan #%{id} · %{reason}"
 
 #: lib/square/activity.ex:248
 #: lib/square/communications.ex:41
-#: lib/square/viewings.ex:396
-#: lib/square/viewings.ex:397
+#: lib/square/viewings.ex:405
+#: lib/square/viewings.ex:406
 #, elixir-autogen, elixir-format
 msgid "Enquiry closed or listing withdrawn"
 msgstr "Pertanyaan ditutup atau iklan ditarik balik"
 
-#: lib/square_web/live/inventory/public_live.ex:541
+#: lib/square_web/live/inventory/public_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Enquiry received"
 msgstr "Pertanyaan diterima"
@@ -3644,12 +3632,14 @@ msgstr "Masukkan nota."
 msgid "Enter a payment reference up to 140 characters."
 msgstr "Masukkan rujukan bayaran sehingga 140 aksara."
 
-#: lib/square/rentals/ledger.ex:114
+#: lib/square/rentals/ledger.ex:116
 #, elixir-autogen, elixir-format
 msgid "Enter a payment reference."
 msgstr "Masukkan rujukan bayaran."
 
 #: lib/square/crm.ex:209
+#: lib/square_web/live/crm/contact_live.ex:383
+#: lib/square_web/live/crm/enquiry_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Enter a phone number or email address."
 msgstr "Masukkan nombor telefon atau alamat e-mel."
@@ -3664,7 +3654,7 @@ msgstr "Masukkan nombor telefon dengan 7 hingga 15 digit."
 msgid "Enter a positive RM amount with at most two decimal places."
 msgstr "Masukkan jumlah RM melebihi sifar dengan maksimum dua tempat perpuluhan."
 
-#: lib/square/crm.ex:952
+#: lib/square/crm.ex:958
 #, elixir-autogen, elixir-format
 msgid "Enter a positive RM amount with up to two decimal places."
 msgstr "Masukkan amaun RM positif dengan maksimum dua tempat perpuluhan."
@@ -3719,7 +3709,7 @@ msgstr "Nyatakan sebab ringkas untuk pembetulan ini."
 msgid "Enter a template name and a message of up to 1,800 characters."
 msgstr "Masukkan nama templat dan mesej sehingga 1,800 aksara."
 
-#: lib/square/crm.ex:956
+#: lib/square/crm.ex:962
 #, elixir-autogen, elixir-format
 msgid "Enter a valid RM amount."
 msgstr "Masukkan amaun RM yang sah."
@@ -3734,8 +3724,8 @@ msgstr "Masukkan komisen yang sah dengan maksimum dua tempat perpuluhan."
 msgid "Enter a valid date and start time."
 msgstr "Masukkan tarikh dan waktu mula yang sah."
 
-#: lib/square/crm.ex:963
-#: lib/square/crm.ex:967
+#: lib/square/crm.ex:969
+#: lib/square/crm.ex:973
 #, elixir-autogen, elixir-format
 msgid "Enter a valid date."
 msgstr "Masukkan tarikh yang sah."
@@ -3770,7 +3760,7 @@ msgstr "Tetapkan waktu tamat selepas waktu mula."
 msgid "Enter an agency name."
 msgstr "Masukkan nama agensi."
 
-#: lib/square/rentals/ledger.ex:104
+#: lib/square/rentals/ledger.ex:106
 #, elixir-autogen, elixir-format
 msgid "Enter an amount above zero."
 msgstr "Masukkan amaun melebihi sifar."
@@ -3795,7 +3785,7 @@ msgstr "Masukkan kedua-dua koordinat atau kosongkan kedua-duanya."
 msgid "Enter both dates."
 msgstr "Masukkan kedua-dua tarikh."
 
-#: lib/square/viewings.ex:310
+#: lib/square/viewings.ex:319
 #, elixir-autogen, elixir-format
 msgid "Enter feedback of up to 1,500 characters."
 msgstr "Masukkan maklum balas tidak melebihi 1,500 aksara."
@@ -3820,7 +3810,7 @@ msgstr "Masukkan peratusan ejen dari 0 hingga 100 dengan maksimum dua tempat per
 msgid "Enter the agreed rate to see the split."
 msgstr "Masukkan kadar yang dipersetujui untuk melihat pembahagian."
 
-#: lib/square/crm.ex:634
+#: lib/square/crm.ex:640
 #, elixir-autogen, elixir-format
 msgid "Enter the agreed sale value."
 msgstr "Masukkan harga jualan yang dipersetujui."
@@ -3870,7 +3860,7 @@ msgstr "Masukkan tindakan seterusnya dan tarikhnya."
 msgid "Enter the one-time code from your manager. It expires after 24 hours."
 msgstr "Masukkan kod sekali guna daripada pengurus anda. Kod ini sah selama 24 jam."
 
-#: lib/square_web/live/rentals/rental_live.ex:262
+#: lib/square_web/live/rentals/rental_live.ex:274
 #, elixir-autogen, elixir-format
 msgid "Enter the promised payment date."
 msgstr "Masukkan tarikh bayaran yang dijanjikan."
@@ -3890,12 +3880,12 @@ msgstr "Masukkan fi rujukan atau padamkan nama pemberi rujukan."
 msgid "Enter your question."
 msgstr "Masukkan soalan anda."
 
-#: lib/square_web/live/rentals/rental_live.ex:501
+#: lib/square_web/live/rentals/rental_live.ex:514
 #, elixir-autogen, elixir-format
 msgid "Enter zero up to %{amount}."
 msgstr "Masukkan nilai dari sifar hingga %{amount}."
 
-#: lib/square_web/live/rentals/rental_live.ex:724
+#: lib/square_web/live/rentals/rental_live.ex:737
 #, elixir-autogen, elixir-format
 msgid "Escalate after (days late)"
 msgstr "Rujuk untuk semakan selepas (hari lewat)"
@@ -3925,7 +3915,7 @@ msgstr "Kenalan sedia ada tidak akan berubah."
 msgid "Expected four columns"
 msgstr "Empat lajur diperlukan"
 
-#: lib/square_web/live/rentals/rental_live.ex:327
+#: lib/square_web/live/rentals/rental_live.ex:339
 #, elixir-autogen, elixir-format
 msgid "Expired"
 msgstr "Tamat tempoh"
@@ -3952,8 +3942,8 @@ msgstr "Eksport CSV"
 
 #: lib/square_web/live/communications/message_live.ex:302
 #: lib/square_web/live/crm/components.ex:33
-#: lib/square_web/live/rentals/rental_live.ex:320
-#: lib/square_web/live/viewings/calendar_live.ex:553
+#: lib/square_web/live/rentals/rental_live.ex:332
+#: lib/square_web/live/viewings/calendar_live.ex:564
 #, elixir-autogen, elixir-format
 msgid "Failed"
 msgstr "Gagal"
@@ -3988,12 +3978,12 @@ msgstr "Feb"
 msgid "February"
 msgstr "Februari"
 
-#: lib/square_web/live/viewings/calendar_live.ex:601
+#: lib/square_web/live/viewings/calendar_live.ex:612
 #, elixir-autogen, elixir-format
 msgid "Feedback"
 msgstr "Maklum balas"
 
-#: lib/square_web/live/viewings/calendar_live.ex:635
+#: lib/square_web/live/viewings/calendar_live.ex:646
 #, elixir-autogen, elixir-format
 msgid "Feedback and next action"
 msgstr "Maklum balas dan tindakan seterusnya"
@@ -4013,22 +4003,22 @@ msgstr "Simpan di bawah"
 msgid "Fill from document"
 msgstr "Isi daripada dokumen"
 
-#: lib/square_web/live/today_live.ex:167
+#: lib/square_web/live/today_live.ex:174
 #, elixir-autogen, elixir-format
 msgid "Filter by agent"
 msgstr "Tapis mengikut ejen"
 
-#: lib/square_web/live/today_live.ex:175
+#: lib/square_web/live/today_live.ex:182
 #, elixir-autogen, elixir-format
 msgid "Filter by property"
 msgstr "Tapis mengikut hartanah"
 
-#: lib/square_web/live/crm/contact_live.ex:153
+#: lib/square_web/live/crm/contact_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "Filter by role"
 msgstr "Tapis mengikut peranan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:343
+#: lib/square_web/live/crm/enquiry_live.ex:390
 #, elixir-autogen, elixir-format
 msgid "Filter by stage"
 msgstr "Tapis mengikut peringkat"
@@ -4043,17 +4033,17 @@ msgstr "Tapis komisen"
 msgid "Filter outbox"
 msgstr "Tapis peti keluar"
 
-#: lib/square_web/live/crm/owner_live.ex:44
+#: lib/square_web/live/crm/owner_live.ex:48
 #, elixir-autogen, elixir-format
 msgid "Filter owner stage"
 msgstr "Tapis peringkat pemilik"
 
-#: lib/square_web/live/crm/enquiry_live.ex:413
+#: lib/square_web/live/crm/enquiry_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Find matches"
 msgstr "Cari padanan"
 
-#: lib/square_web/live/search_live.ex:12
+#: lib/square_web/live/search_live.ex:13
 #, elixir-autogen, elixir-format
 msgid "Find opportunities"
 msgstr "Cari peluang"
@@ -4079,7 +4069,7 @@ msgstr "Hari pertama cuti"
 msgid "First invoice on %{date}. Stop renewal at any time."
 msgstr "Invois pertama pada %{date}. Anda boleh menghentikan pembaharuan pada bila-bila masa."
 
-#: lib/square_web/live/rentals/rental_live.ex:708
+#: lib/square_web/live/rentals/rental_live.ex:721
 #, elixir-autogen, elixir-format
 msgid "First late notice (days)"
 msgstr "Notis lewat pertama (hari)"
@@ -4095,8 +4085,8 @@ msgid "Fixed amount"
 msgstr "Jumlah tetap"
 
 #: lib/square_web/live/crm/components.ex:41
-#: lib/square_web/live/crm/components.ex:132
-#: lib/square_web/live/crm/components.ex:136
+#: lib/square_web/live/crm/components.ex:150
+#: lib/square_web/live/crm/components.ex:154
 #: lib/square_web/live/crm/matching_components.ex:150
 #: lib/square_web/live/crm/matching_components.ex:237
 #, elixir-autogen, elixir-format
@@ -4113,7 +4103,7 @@ msgstr "Susulan"
 msgid "Follow up after viewing"
 msgstr "Buat susulan selepas lawatan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:602
+#: lib/square_web/live/viewings/calendar_live.ex:613
 #, elixir-autogen, elixir-format
 msgid "Follow up on %{date}"
 msgstr "Buat susulan pada %{date}"
@@ -4125,9 +4115,9 @@ msgid "Follow-up"
 msgstr "Susulan"
 
 #: lib/square_web/live/assistant/assistant_live.ex:514
-#: lib/square_web/live/crm/contact_live.ex:252
-#: lib/square_web/live/crm/enquiry_live.ex:534
-#: lib/square_web/live/viewings/calendar_live.ex:643
+#: lib/square_web/live/crm/contact_live.ex:281
+#: lib/square_web/live/crm/enquiry_live.ex:579
+#: lib/square_web/live/viewings/calendar_live.ex:654
 #, elixir-autogen, elixir-format
 msgid "Follow-up date"
 msgstr "Tarikh susulan"
@@ -4149,10 +4139,10 @@ msgstr "Selama 14 hari, sesiapa yang mempunyai pautan boleh membandingkan rumah,
 
 #: lib/square/activity.ex:397
 #: lib/square/crm/matching.ex:81
-#: lib/square/discovery/filter.ex:25
+#: lib/square/discovery/filter.ex:39
 #: lib/square_web/live/discovery/components.ex:134
 #: lib/square_web/live/inventory/listing_live.ex:820
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #: lib/square_web/live/stock/brochure_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "For rent"
@@ -4160,10 +4150,10 @@ msgstr "Untuk disewa"
 
 #: lib/square/activity.ex:397
 #: lib/square/crm/matching.ex:81
-#: lib/square/discovery/filter.ex:25
+#: lib/square/discovery/filter.ex:39
 #: lib/square_web/live/discovery/components.ex:132
 #: lib/square_web/live/inventory/listing_live.ex:820
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #: lib/square_web/live/stock/brochure_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "For sale"
@@ -4200,6 +4190,7 @@ msgid "Friday"
 msgstr "Jumaat"
 
 #: lib/square_web/live/portals/portal_live.ex:223
+#: lib/square_web/live/viewings/calendar_live.ex:519
 #, elixir-autogen, elixir-format
 msgid "From"
 msgstr "Dari"
@@ -4212,7 +4203,7 @@ msgstr "Dari"
 msgid "From %{date}"
 msgstr "Mulai %{date}"
 
-#: lib/square/discovery/filter.ex:20
+#: lib/square/discovery/filter.ex:34
 #, elixir-autogen, elixir-format
 msgid "From RM%{amount}"
 msgstr "Dari RM%{amount}"
@@ -4222,14 +4213,14 @@ msgstr "Dari RM%{amount}"
 msgid "From month"
 msgstr "Bulan mula"
 
-#: lib/square_web/live/crm/contact_live.ex:337
+#: lib/square_web/live/crm/contact_live.ex:360
 #: lib/square_web/live/team_live.ex:140
 #: lib/square_web/live/team_live.ex:197
 #, elixir-autogen, elixir-format
 msgid "Full name"
 msgstr "Nama penuh"
 
-#: lib/square_web/live/rentals/rental_live.ex:1145
+#: lib/square_web/live/rentals/rental_live.ex:1169
 #, elixir-autogen, elixir-format
 msgid "Full rent applies to each calendar month, including partial months. Billing dates move to the last day of shorter months."
 msgstr "Setiap bulan kalendar dikenakan sewa penuh, termasuk bulan tidak lengkap. Bagi bulan yang lebih pendek, tarikh bil beralih ke hari terakhir bulan itu."
@@ -4250,7 +4241,7 @@ msgstr "Berperabot lengkap"
 msgid "Furnishing"
 msgstr "Kelengkapan perabot"
 
-#: lib/square_web/live/rentals/rental_live.ex:807
+#: lib/square_web/live/rentals/rental_live.ex:820
 #, elixir-autogen, elixir-format
 msgid "Future"
 msgstr "Akan datang"
@@ -4260,7 +4251,7 @@ msgstr "Akan datang"
 msgid "Future invoices stopped."
 msgstr "Invois baharu tidak akan dikeluarkan lagi."
 
-#: lib/square_web/live/rentals/rental_live.ex:758
+#: lib/square_web/live/rentals/rental_live.ex:771
 #, elixir-autogen, elixir-format
 msgid "Future rent"
 msgstr "Sewa akan datang"
@@ -4285,12 +4276,12 @@ msgstr "Dapatkan sebut harga"
 msgid "Get owner link"
 msgstr "Dapatkan pautan pemilik"
 
-#: lib/square/crm.ex:612
+#: lib/square/crm.ex:618
 #, elixir-autogen, elixir-format
 msgid "Give a reason for closing this enquiry."
 msgstr "Berikan sebab untuk menutup pertanyaan ini."
 
-#: lib/square/rentals/ledger.ex:174
+#: lib/square/rentals/ledger.ex:176
 #, elixir-autogen, elixir-format
 msgid "Give a reason for the reversal."
 msgstr "Nyatakan sebab pembatalan bayaran."
@@ -4321,7 +4312,7 @@ msgstr "Dibenarkan"
 msgid "Guest favourite"
 msgstr "Kegemaran pelawat"
 
-#: lib/square_web/live/viewings/calendar_live.ex:480
+#: lib/square_web/live/viewings/calendar_live.ex:493
 #, elixir-autogen, elixir-format
 msgid "Guest requested %{date} MYT."
 msgstr "Pelawat meminta lawatan pada %{date} MYT."
@@ -4332,7 +4323,7 @@ msgid "Handle assigned enquiries, listings, contacts, viewings and rent. Team ac
 msgstr "Urus pertanyaan, iklan, kenalan, lawatan dan sewa yang ditugaskan. Hanya pengurus boleh mengurus akses pasukan dan melihat sejarah agensi."
 
 #: lib/square_web/live/assistant/assistant_live.ex:11
-#: lib/square_web/live/crm/enquiry_live.ex:419
+#: lib/square_web/live/crm/enquiry_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Handover"
 msgstr "Serah tugas"
@@ -4347,19 +4338,19 @@ msgstr "Serahan dikemas kini."
 msgid "Have you sent this message yourself?"
 msgstr "Adakah anda sudah menghantar sendiri mesej ini?"
 
-#: lib/square_web/live/inventory/public_live.ex:472
+#: lib/square_web/live/inventory/public_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Highest price"
 msgstr "Harga tertinggi"
 
-#: lib/square_web/live/crm/components.ex:97
+#: lib/square_web/live/crm/components.ex:115
 #: lib/square_web/live/maintenance/maintenance_live.ex:330
 #: lib/square_web/live/passport/passport_live.ex:290
 #, elixir-autogen, elixir-format
 msgid "History"
 msgstr "Sejarah"
 
-#: lib/square_web/live/search_live.ex:14
+#: lib/square_web/live/search_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "History, documents and inspections"
 msgstr "Sejarah, dokumen dan pemeriksaan"
@@ -4369,17 +4360,17 @@ msgstr "Sejarah, dokumen dan pemeriksaan"
 msgid "Home"
 msgstr "Kediaman"
 
-#: lib/square_web/live/inventory/public_live.ex:118
+#: lib/square_web/live/inventory/public_live.ex:119
 #, elixir-autogen, elixir-format
 msgid "Homes in %{market}"
 msgstr "Rumah di %{market}"
 
-#: lib/square_web/live/appointments/visit_live.ex:258
+#: lib/square_web/live/appointments/visit_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "How can the agent reach you? Enter a phone number or email."
 msgstr "Bagaimana ejen boleh menghubungi anda? Masukkan nombor telefon atau e-mel."
 
-#: lib/square_web/live/crm/contact_live.ex:364
+#: lib/square_web/live/crm/contact_live.ex:403
 #, elixir-autogen, elixir-format
 msgid "I checked the matching details and this is a different person."
 msgstr "Saya sudah menyemak butiran yang sepadan dan mengesahkan ini orang yang berbeza."
@@ -4389,7 +4380,7 @@ msgstr "Saya sudah menyemak butiran yang sepadan dan mengesahkan ini orang yang 
 msgid "I sent it"
 msgstr "Saya sudah hantar"
 
-#: lib/square_web/live/rentals/rental_live.ex:738
+#: lib/square_web/live/rentals/rental_live.ex:751
 #, elixir-autogen, elixir-format
 msgid "If unpaid on %{date}, pause and assign a review."
 msgstr "Jika belum dibayar pada %{date}, jeda peringatan dan tugaskan semakan."
@@ -4419,7 +4410,7 @@ msgstr "Import iklan"
 msgid "Import my viewings once, or subscribe to a private link that shows busy times only. Calendar apps must be able to reach this server."
 msgstr "Import lawatan saya sekali atau langgan pautan peribadi yang hanya menunjukkan waktu sibuk. Aplikasi kalendar mesti dapat mengakses pelayan ini."
 
-#: lib/square_web/live/search_live.ex:23
+#: lib/square_web/live/search_live.ex:24
 #, elixir-autogen, elixir-format
 msgid "Import or export"
 msgstr "Import atau eksport"
@@ -4441,7 +4432,7 @@ msgstr "Peti masuk"
 msgid "Inbox views"
 msgstr "Paparan peti masuk"
 
-#: lib/square_web/live/search_live.ex:12
+#: lib/square_web/live/search_live.ex:13
 #, elixir-autogen, elixir-format
 msgid "Inbox, mentions and suggested follow-ups"
 msgstr "Peti masuk, sebutan dan cadangan susulan"
@@ -4487,7 +4478,7 @@ msgid "Inspection"
 msgstr "Pemeriksaan"
 
 #: lib/square_web/live/passport/passport_live.ex:288
-#: lib/square_web/live/rentals/rental_live.ex:423
+#: lib/square_web/live/rentals/rental_live.ex:436
 #, elixir-autogen, elixir-format
 msgid "Inspections"
 msgstr "Pemeriksaan"
@@ -4504,8 +4495,8 @@ msgstr "Pasang Agency Square"
 
 #: lib/square/activity.ex:38
 #: lib/square_web/live/crm/components.ex:20
-#: lib/square_web/live/rentals/rental_live.ex:314
-#: lib/square_web/live/rentals/rental_live.ex:598
+#: lib/square_web/live/rentals/rental_live.ex:326
+#: lib/square_web/live/rentals/rental_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Interested"
 msgstr "Berminat"
@@ -4525,7 +4516,7 @@ msgstr "Serah tugas dalaman · mungkin mengandungi nota peribadi"
 msgid "Invalid or expired code. Ask your manager for a new setup code."
 msgstr "Kod tidak sah atau telah tamat tempoh. Minta kod persediaan baharu daripada pengurus anda."
 
-#: lib/square_web/live/today_live.ex:197
+#: lib/square_web/live/today_live.ex:204
 #: lib/square_web/live/tools/coverage_live.ex:115
 #, elixir-autogen, elixir-format
 msgid "Invite a colleague"
@@ -4536,7 +4527,7 @@ msgstr "Jemput rakan sekerja"
 msgid "Invite a team member"
 msgstr "Jemput ahli pasukan"
 
-#: lib/square_web/live/search_live.ex:21
+#: lib/square_web/live/search_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Invite a teammate"
 msgstr "Jemput ahli pasukan"
@@ -4586,7 +4577,7 @@ msgstr "Invois dibuka semula. Anda kini boleh memasukkan bayaran yang betul."
 msgid "Invoices"
 msgstr "Invois"
 
-#: lib/square_web/live/crm/components.ex:68
+#: lib/square_web/live/crm/components.ex:86
 #, elixir-autogen, elixir-format
 msgid "It may have been reassigned or removed."
 msgstr "Rekod ini mungkin telah ditugaskan semula atau dipadamkan."
@@ -4626,12 +4617,12 @@ msgstr "Jun"
 msgid "Keep a local record of your agency's service fees. No money is collected here."
 msgstr "Rekodkan yuran perkhidmatan agensi anda di sini. Tiada bayaran dikutip."
 
-#: lib/square_web/live/appointments/visit_live.ex:291
+#: lib/square_web/live/appointments/visit_live.ex:294
 #, elixir-autogen, elixir-format
 msgid "Keep current time"
 msgstr "Kekalkan waktu asal"
 
-#: lib/square/crm.ex:987
+#: lib/square/crm.ex:993
 #, elixir-autogen, elixir-format
 msgid "Keep each entry within %{limit} characters."
 msgstr "Hadkan setiap entri kepada %{limit} aksara."
@@ -4651,12 +4642,12 @@ msgstr "Kekalkan foto"
 msgid "Keep photo %{number}"
 msgstr "Kekalkan foto %{number}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:499
+#: lib/square_web/live/crm/enquiry_live.ex:544
 #, elixir-autogen, elixir-format
 msgid "Keep separate"
 msgstr "Simpan berasingan"
 
-#: lib/square_web/live/appointments/visit_live.ex:313
+#: lib/square_web/live/appointments/visit_live.ex:316
 #, elixir-autogen, elixir-format
 msgid "Keep this link private. Anyone with it can change your viewing."
 msgstr "Rahsiakan pautan ini. Sesiapa yang memilikinya boleh mengubah waktu lawatan anda."
@@ -4666,7 +4657,7 @@ msgstr "Rahsiakan pautan ini. Sesiapa yang memilikinya boleh mengubah waktu lawa
 msgid "Keep this link private. It expires %{date} at %{time} MYT."
 msgstr "Rahsiakan pautan ini. Pautan tamat pada %{date}, pukul %{time} MYT."
 
-#: lib/square_web/live/rentals/rental_live.ex:439
+#: lib/square_web/live/rentals/rental_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Keys returned %{date}"
 msgstr "Kunci dipulangkan pada %{date}"
@@ -4702,7 +4693,7 @@ msgstr "Tarikh akhir (termasuk hari tersebut)"
 msgid "Last day away"
 msgstr "Hari terakhir cuti"
 
-#: lib/square_web/live/rentals/rental_live.ex:584
+#: lib/square_web/live/rentals/rental_live.ex:597
 #, elixir-autogen, elixir-format
 msgid "Last response · %{status}"
 msgstr "Jawapan terakhir · %{status}"
@@ -4742,7 +4733,7 @@ msgstr "Pegangan pajakan"
 msgid "Leave"
 msgstr "Cuti"
 
-#: lib/square_web/live/search_live.ex:22
+#: lib/square_web/live/search_live.ex:23
 #, elixir-autogen, elixir-format
 msgid "Leave and handover"
 msgstr "Cuti dan serah tugas"
@@ -4752,7 +4743,7 @@ msgstr "Cuti dan serah tugas"
 msgid "Leave blank to keep your current website address."
 msgstr "Biarkan kosong untuk mengekalkan alamat laman web semasa."
 
-#: lib/square_web/live/viewings/calendar_live.ex:647
+#: lib/square_web/live/viewings/calendar_live.ex:658
 #, elixir-autogen, elixir-format
 msgid "Leave blank to move a completed viewing to negotiation. A no-show needs a follow-up date."
 msgstr "Biarkan kosong untuk beralih ke rundingan selepas lawatan selesai. Jika pelanggan tidak hadir, pilih tarikh susulan."
@@ -4766,7 +4757,7 @@ msgstr "Biarkan kosong untuk beralih ke rundingan selepas lawatan selesai. Jika 
 msgid "Leave cover"
 msgstr "Pengganti semasa cuti"
 
-#: lib/square_web/live/inventory/public_live.ex:582
+#: lib/square_web/live/inventory/public_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Leave your name and either an email or phone number."
 msgstr "Berikan nama anda dan alamat e-mel atau nombor telefon."
@@ -4781,25 +4772,25 @@ msgstr "Cerah"
 msgid "Limit (RM)"
 msgstr "Had (RM)"
 
-#: lib/square_web/live/today_live.ex:191
+#: lib/square_web/live/today_live.ex:198
 #, elixir-autogen, elixir-format
 msgid "Link an owner, add the property details and photos, then preview the listing before it goes public."
 msgstr "Pilih pemilik, tambah maklumat dan foto hartanah, kemudian semak iklan sebelum diterbitkan."
 
-#: lib/square_web/live/inventory/public_live.ex:516
+#: lib/square_web/live/inventory/public_live.ex:518
 #, elixir-autogen, elixir-format
 msgid "Link copied"
 msgstr "Pautan disalin"
 
-#: lib/square_web/live/crm/enquiry_live.ex:492
+#: lib/square_web/live/crm/enquiry_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Link this enquiry to the selected contact?"
 msgstr "Pautkan pertanyaan ini kepada kenalan yang dipilih?"
 
 #: lib/square/activity.ex:172
 #: lib/square/insights/rules.ex:256
-#: lib/square_web/live/crm/contact_live.ex:274
-#: lib/square_web/live/crm/enquiry_live.ex:313
+#: lib/square_web/live/crm/contact_live.ex:303
+#: lib/square_web/live/crm/enquiry_live.ex:356
 #, elixir-autogen, elixir-format
 msgid "Listing"
 msgstr "Iklan"
@@ -4826,7 +4817,7 @@ msgid "Listing history"
 msgstr "Sejarah iklan"
 
 #: lib/square/communications.ex:44
-#: lib/square/viewings.ex:479
+#: lib/square/viewings.ex:488
 #, elixir-autogen, elixir-format
 msgid "Listing or enquiry is no longer available"
 msgstr "Iklan atau pertanyaan tidak lagi tersedia"
@@ -4903,7 +4894,7 @@ msgid "Longitude"
 msgstr "Longitud"
 
 #: lib/square_web/live/crm/matching_components.ex:134
-#: lib/square_web/live/inventory/public_live.ex:389
+#: lib/square_web/live/inventory/public_live.ex:391
 #, elixir-autogen, elixir-format
 msgid "Looking to"
 msgstr "Tujuan"
@@ -4919,7 +4910,7 @@ msgstr "Tidak berjaya"
 msgid "Lost the link? Replacing it disables the previous one."
 msgstr "Pautan hilang? Pautan lama akan dinyahaktifkan apabila diganti."
 
-#: lib/square_web/live/inventory/public_live.ex:471
+#: lib/square_web/live/inventory/public_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Lowest price"
 msgstr "Harga terendah"
@@ -4934,7 +4925,7 @@ msgstr "Harga terendah"
 msgid "Maintenance"
 msgstr "Penyelenggaraan"
 
-#: lib/square_web/live/search_live.ex:13
+#: lib/square_web/live/search_live.ex:14
 #, elixir-autogen, elixir-format
 msgid "Maintenance and expenses"
 msgstr "Penyelenggaraan dan perbelanjaan"
@@ -4970,12 +4961,12 @@ msgstr "Urus agensi"
 msgid "Manage permissions"
 msgstr "Urus kebenaran"
 
-#: lib/square_web/live/today_live.ex:273
+#: lib/square_web/live/today_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Manage task"
 msgstr "Urus tugas"
 
-#: lib/square_web/live/today_live.ex:272
+#: lib/square_web/live/today_live.ex:280
 #, elixir-autogen, elixir-format
 msgid "Manage task %{title}"
 msgstr "Urus tugas %{title}"
@@ -4990,12 +4981,12 @@ msgstr "Urus pasukan"
 msgid "Manage users and access, see agency records and history, reassign work and configure rent reminders."
 msgstr "Urus pengguna dan akses, lihat rekod dan sejarah agensi, agihkan semula kerja dan tetapkan peringatan sewa."
 
-#: lib/square_web/live/rentals/rental_live.ex:350
+#: lib/square_web/live/rentals/rental_live.ex:362
 #, elixir-autogen, elixir-format
 msgid "Managed by %{agent}"
 msgstr "Diurus oleh %{agent}"
 
-#: lib/square_web/components/layouts.ex:133
+#: lib/square_web/components/layouts.ex:135
 #: lib/square_web/live/account_live.ex:33
 #: lib/square_web/live/login_live.ex:103
 #: lib/square_web/live/team_live.ex:158
@@ -5016,13 +5007,13 @@ msgstr "Sila log masuk sebagai pengurus."
 msgid "Manual send recorded."
 msgstr "Penghantaran manual direkodkan."
 
-#: lib/square_web/live/inventory/public_live.ex:448
+#: lib/square_web/live/inventory/public_live.ex:450
 #, elixir-autogen, elixir-format
 msgid "Map"
 msgstr "Peta"
 
-#: lib/square_web/live/inventory/public_live.ex:442
-#: lib/square_web/live/inventory/public_live.ex:447
+#: lib/square_web/live/inventory/public_live.ex:444
+#: lib/square_web/live/inventory/public_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "Map & travel"
 msgstr "Peta dan perjalanan"
@@ -5037,7 +5028,7 @@ msgstr "Mac"
 msgid "March"
 msgstr "Mac"
 
-#: lib/square_web/live/rentals/rental_live.ex:643
+#: lib/square_web/live/rentals/rental_live.ex:656
 #, elixir-autogen, elixir-format
 msgid "Mark a rental enquiry as won to start a tenancy."
 msgstr "Tandakan pertanyaan sewa sebagai berjaya untuk memulakan sewaan."
@@ -5053,7 +5044,7 @@ msgstr "Tandakan tidak sesuai"
 msgid "Mark read"
 msgstr "Tandai dibaca"
 
-#: lib/square_web/live/inventory/public_live.ex:325
+#: lib/square_web/live/inventory/public_live.ex:327
 #, elixir-autogen, elixir-format
 msgid "Mark seen"
 msgstr "Tandakan sudah dilihat"
@@ -5111,7 +5102,7 @@ msgstr "Memenuhi kesemua %{total} pilihan."
 msgid "Matches for %{name}"
 msgstr "Padanan untuk %{name}"
 
-#: lib/square_web/live/inventory/public_live.ex:427
+#: lib/square_web/live/inventory/public_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "Max price (RM)"
 msgstr "Harga maks. (RM)"
@@ -5127,12 +5118,12 @@ msgstr "Mei"
 msgid "Meeting location"
 msgstr "Tempat pertemuan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:590
+#: lib/square_web/live/viewings/calendar_live.ex:601
 #, elixir-autogen, elixir-format
 msgid "Meeting point"
 msgstr "Tempat pertemuan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:514
+#: lib/square_web/live/viewings/calendar_live.ex:525
 #, elixir-autogen, elixir-format
 msgid "Meeting point shared with customer"
 msgstr "Tempat pertemuan yang dikongsi dengan pelanggan"
@@ -5147,7 +5138,7 @@ msgstr "Sebutan"
 msgid "Mention a colleague"
 msgstr "Sebut rakan sekerja"
 
-#: lib/square_web/components/layouts.ex:77
+#: lib/square_web/components/layouts.ex:78
 #, elixir-autogen, elixir-format
 msgid "Menu"
 msgstr "Menu"
@@ -5157,14 +5148,14 @@ msgstr "Menu"
 msgid "Merge fields"
 msgstr "Medan gabungan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:493
+#: lib/square_web/live/crm/enquiry_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Merge with %{name}"
 msgstr "Gabung dengan %{name}"
 
 #: lib/square_web/live/communications/message_live.ex:401
 #: lib/square_web/live/communications/message_live.ex:652
-#: lib/square_web/live/inventory/public_live.ex:623
+#: lib/square_web/live/inventory/public_live.ex:617
 #, elixir-autogen, elixir-format
 msgid "Message"
 msgstr "Mesej"
@@ -5187,22 +5178,17 @@ msgstr "Mesej dengan pautan berasingan"
 msgid "Messages"
 msgstr "Mesej"
 
-#: lib/square_web/live/rentals/rental_live.ex:851
+#: lib/square_web/live/rentals/rental_live.ex:875
 #, elixir-autogen, elixir-format
 msgid "Method"
 msgstr "Kaedah"
 
-#: lib/square_web/live/inventory/public_live.ex:418
+#: lib/square_web/live/inventory/public_live.ex:420
 #, elixir-autogen, elixir-format
 msgid "Min price (RM)"
 msgstr "Harga min. (RM)"
 
-#: lib/square_web/live/viewings/calendar_live.ex:496
-#, elixir-autogen, elixir-format
-msgid "Minutes"
-msgstr "Minit"
-
-#: lib/square_web/live/rentals/rental_live.ex:1037
+#: lib/square_web/live/rentals/rental_live.ex:1061
 #, elixir-autogen, elixir-format
 msgid "Missed promise"
 msgstr "Janji tidak ditepati"
@@ -5222,28 +5208,28 @@ msgstr "Isn"
 msgid "Monday"
 msgstr "Isnin"
 
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:788
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:801
 #, elixir-autogen, elixir-format
 msgid "Month"
 msgstr "Bulan"
 
-#: lib/square_web/live/rentals/rental_live.ex:774
+#: lib/square_web/live/rentals/rental_live.ex:787
 #, elixir-autogen, elixir-format
 msgid "Monthly charges"
 msgstr "Caj bulanan"
 
 #: lib/square_web/live/commissions/commission_live.ex:306
-#: lib/square_web/live/rentals/rental_live.ex:647
-#: lib/square_web/live/rentals/rental_live.ex:673
-#: lib/square_web/live/rentals/rental_live.ex:1137
+#: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:686
+#: lib/square_web/live/rentals/rental_live.ex:1161
 #, elixir-autogen, elixir-format
 msgid "Monthly rent"
 msgstr "Sewa bulanan"
 
 #: lib/square_web/live/assistant/assistant_live.ex:465
 #: lib/square_web/live/conversion_live.ex:178
-#: lib/square_web/live/rentals/rental_live.ex:619
+#: lib/square_web/live/rentals/rental_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Monthly rent (RM)"
 msgstr "Sewa bulanan (RM)"
@@ -5290,8 +5276,8 @@ msgstr "Alih foto %{number} ke belakang"
 msgid "Move-in"
 msgstr "Masuk"
 
-#: lib/square_web/live/crm/components.ex:139
-#: lib/square_web/live/inventory/public_live.ex:614
+#: lib/square_web/live/crm/components.ex:157
+#: lib/square_web/live/inventory/public_live.ex:631
 #, elixir-autogen, elixir-format
 msgid "Move-in date"
 msgstr "Tarikh masuk"
@@ -5302,7 +5288,7 @@ msgstr "Tarikh masuk"
 msgid "Move-out"
 msgstr "Keluar"
 
-#: lib/square_web/live/rentals/rental_live.ex:439
+#: lib/square_web/live/rentals/rental_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Moved in %{date}"
 msgstr "Masuk pada %{date}"
@@ -5312,14 +5298,14 @@ msgstr "Masuk pada %{date}"
 msgid "Moved out %{date}"
 msgstr "Keluar pada %{date}"
 
-#: lib/square_web/components/layouts.ex:130
+#: lib/square_web/components/layouts.ex:132
 #: lib/square_web/live/account_live.ex:9
 #: lib/square_web/live/account_live.ex:21
 #, elixir-autogen, elixir-format
 msgid "My account"
 msgstr "Akaun saya"
 
-#: lib/square_web/live/search_live.ex:18
+#: lib/square_web/live/search_live.ex:19
 #, elixir-autogen, elixir-format
 msgid "My account and sign out"
 msgstr "Akaun saya dan log keluar"
@@ -5344,7 +5330,7 @@ msgstr "Namakan bilik ini supaya mudah dibezakan daripada ruang lain."
 msgid "Names, email addresses, phones and roles."
 msgstr "Nama, alamat e-mel, nombor telefon dan peranan."
 
-#: lib/square/discovery/filter.ex:22
+#: lib/square/discovery/filter.ex:36
 #, elixir-autogen, elixir-format
 msgid "Near %{area}"
 msgstr "Berdekatan %{area}"
@@ -5387,16 +5373,22 @@ msgstr "Terimaan bersih"
 msgid "New"
 msgstr "Baharu"
 
-#: lib/square_web/live/crm/contact_live.ex:135
+#: lib/square_web/live/crm/contact_live.ex:33
+#: lib/square_web/live/crm/contact_live.ex:167
+#: lib/square_web/live/crm/enquiry_live.ex:330
+#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "New contact"
 msgstr "Kenalan baharu"
 
 #: lib/square_web/controllers/install_controller.ex:16
-#: lib/square_web/live/crm/contact_live.ex:213
-#: lib/square_web/live/crm/enquiry_live.ex:279
-#: lib/square_web/live/crm/enquiry_live.ex:285
-#: lib/square_web/live/today_live.ex:231
+#: lib/square_web/live/crm/contact_live.ex:242
+#: lib/square_web/live/crm/enquiry_live.ex:299
+#: lib/square_web/live/crm/enquiry_live.ex:305
+#: lib/square_web/live/search_live.ex:92
+#: lib/square_web/live/today_live.ex:239
+#: lib/square_web/live/viewings/calendar_live.ex:454
 #, elixir-autogen, elixir-format
 msgid "New enquiry"
 msgstr "Pertanyaan baharu"
@@ -5412,7 +5404,7 @@ msgstr "Iklan baharu"
 msgid "New match"
 msgstr "Padanan baharu"
 
-#: lib/square_web/live/inventory/public_live.ex:323
+#: lib/square_web/live/inventory/public_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "New matches"
 msgstr "Padanan baharu"
@@ -5428,7 +5420,7 @@ msgstr "Nombor baharu · Perlu kebenaran"
 msgid "New password · 12 or more characters"
 msgstr "Kata laluan baharu · sekurang-kurangnya 12 aksara"
 
-#: lib/square_web/live/search_live.ex:9
+#: lib/square_web/live/search_live.ex:10
 #, elixir-autogen, elixir-format
 msgid "New property for rent or sale"
 msgstr "Hartanah baharu untuk disewa atau dijual"
@@ -5449,8 +5441,8 @@ msgid "Next"
 msgstr "Seterusnya"
 
 #: lib/square_web/live/assistant/assistant_live.ex:507
-#: lib/square_web/live/crm/contact_live.ex:254
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/crm/contact_live.ex:283
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Next action"
 msgstr "Tindakan seterusnya"
@@ -5460,7 +5452,7 @@ msgstr "Tindakan seterusnya"
 msgid "Next day"
 msgstr "Hari berikutnya"
 
-#: lib/square_web/live/viewings/calendar_live.ex:527
+#: lib/square_web/live/viewings/calendar_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Next free slots"
 msgstr "Slot kosong seterusnya"
@@ -5470,7 +5462,7 @@ msgstr "Slot kosong seterusnya"
 msgid "Next invoice on %{date}"
 msgstr "Invois seterusnya pada %{date}"
 
-#: lib/square_web/live/rentals/rental_live.ex:605
+#: lib/square_web/live/rentals/rental_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "Next term begins %{date}. The parties, space, deposit and billing day stay the same."
 msgstr "Tempoh seterusnya bermula pada %{date}. Pihak terlibat, ruang, deposit dan hari bil kekal sama."
@@ -5490,12 +5482,12 @@ msgstr "Minggu hadapan"
 msgid "No"
 msgstr "Tidak"
 
-#: lib/square_web/live/crm/enquiry_live.ex:368
+#: lib/square_web/live/crm/enquiry_live.ex:415
 #, elixir-autogen, elixir-format
 msgid "No action due"
 msgstr "Tiada tindakan diperlukan"
 
-#: lib/square_web/live/crm/components.ex:98
+#: lib/square_web/live/crm/components.ex:116
 #, elixir-autogen, elixir-format
 msgid "No activity recorded."
 msgstr "Tiada aktiviti direkodkan."
@@ -5530,7 +5522,7 @@ msgstr "Perubahan tidak disimpan. %{reason}"
 msgid "No contacts in this segment."
 msgstr "Tiada kenalan dalam kumpulan ini."
 
-#: lib/square_web/live/crm/contact_live.ex:167
+#: lib/square_web/live/crm/contact_live.ex:191
 #, elixir-autogen, elixir-format
 msgid "No contacts with this role."
 msgstr "Tiada kenalan dengan peranan ini."
@@ -5550,27 +5542,27 @@ msgstr "Tiada urus niaga dalam paparan ini."
 msgid "No dismissed items still apply."
 msgstr "Tiada perkara yang diketepikan masih berkaitan."
 
-#: lib/square_web/live/crm/enquiry_live.ex:357
+#: lib/square_web/live/crm/enquiry_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "No enquiries at this stage."
 msgstr "Tiada pertanyaan pada peringkat ini."
 
-#: lib/square_web/live/inventory/public_live.ex:551
+#: lib/square_web/live/inventory/public_live.ex:556
 #, elixir-autogen, elixir-format
 msgid "No enquiry has been recorded."
 msgstr "Tiada pertanyaan direkodkan."
 
-#: lib/square_web/live/appointments/visit_live.ex:236
+#: lib/square_web/live/appointments/visit_live.ex:237
 #, elixir-autogen, elixir-format
 msgid "No free times that day. Try another date."
 msgstr "Tiada slot kosong pada hari itu. Cuba tarikh lain."
 
-#: lib/square_web/live/inventory/public_live.ex:492
+#: lib/square_web/live/inventory/public_live.ex:494
 #, elixir-autogen, elixir-format
 msgid "No homes are available in %{market} right now."
 msgstr "Buat masa ini tiada rumah tersedia di %{market}."
 
-#: lib/square_web/live/inventory/public_live.ex:494
+#: lib/square_web/live/inventory/public_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "No homes match these filters."
 msgstr "Tiada rumah yang sepadan dengan tapisan ini."
@@ -5595,7 +5587,7 @@ msgstr "Belum ada iklan ditugaskan. Buat draf untuk bermula."
 msgid "No map locations for these filters."
 msgstr "Tiada lokasi pada peta yang sepadan dengan tapisan ini."
 
-#: lib/square_web/live/search_live.ex:91
+#: lib/square_web/live/search_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "No matches."
 msgstr "Tiada padanan."
@@ -5615,7 +5607,7 @@ msgstr "Belum ada rekod yang sepadan."
 msgid "No messages here yet."
 msgstr "Belum ada mesej di sini."
 
-#: lib/square_web/live/viewings/calendar_live.ex:663
+#: lib/square_web/live/viewings/calendar_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "No notices were scheduled."
 msgstr "Tiada notis dijadualkan."
@@ -5635,7 +5627,7 @@ msgstr "Tiada pertanyaan terbuka untuk diagihkan."
 msgid "No owner conversation logged for %{days} days. Share a property update."
 msgstr "Tiada perbualan dengan pemilik direkodkan selama %{days} hari. Kongsi perkembangan hartanah."
 
-#: lib/square_web/live/crm/owner_live.ex:53
+#: lib/square_web/live/crm/owner_live.ex:57
 #, elixir-autogen, elixir-format
 msgid "No owners at this stage."
 msgstr "Tiada pemilik pada peringkat ini."
@@ -5650,7 +5642,7 @@ msgstr "Belum log masuk dengan kata laluan"
 msgid "No payments recorded yet."
 msgstr "Belum ada bayaran direkodkan."
 
-#: lib/square_web/live/rentals/rental_live.ex:891
+#: lib/square_web/live/rentals/rental_live.ex:915
 #, elixir-autogen, elixir-format
 msgid "No payments recorded."
 msgstr "Belum ada rekod bayaran."
@@ -5741,15 +5733,15 @@ msgstr "Tiada lawatan pada %{date}."
 msgid "No viewings this week. Start from an open enquiry to book one."
 msgstr "Tiada lawatan minggu ini. Tempah lawatan daripada pertanyaan yang masih dibuka."
 
-#: lib/square_web/live/today_live.ex:313
+#: lib/square_web/live/today_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "No work matches these filters."
 msgstr "Tiada tugas yang sepadan dengan penapis ini."
 
 #: lib/square/activity.ex:61
-#: lib/square/viewings.ex:506
+#: lib/square/viewings.ex:515
 #: lib/square_web/live/crm/components.ex:9
-#: lib/square_web/live/viewings/calendar_live.ex:631
+#: lib/square_web/live/viewings/calendar_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "No-show"
 msgstr "Tidak hadir"
@@ -5841,7 +5833,7 @@ msgstr "Okt"
 msgid "October"
 msgstr "Oktober"
 
-#: lib/square_web/live/crm/enquiry_live.ex:458
+#: lib/square_web/live/crm/enquiry_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "Off market"
 msgstr "Tidak dipasarkan"
@@ -5867,7 +5859,7 @@ msgstr "Tawarkan hartanah lain"
 msgid "Offer another viewing"
 msgstr "Cadangkan lawatan lain"
 
-#: lib/square_web/live/rentals/rental_live.ex:561
+#: lib/square_web/live/rentals/rental_live.ex:574
 #, elixir-autogen, elixir-format
 msgid "Offer closed. New terms need a new tenancy."
 msgstr "Tawaran ditutup. Syarat baharu memerlukan sewaan baharu."
@@ -5882,7 +5874,7 @@ msgstr "Pejabat"
 msgid "Old split voided. Change the amounts and save the new split."
 msgstr "Pembahagian lama dibatalkan. Ubah jumlah dan simpan pembahagian baharu."
 
-#: lib/square_web/live/rentals/rental_live.ex:564
+#: lib/square_web/live/rentals/rental_live.ex:577
 #, elixir-autogen, elixir-format
 msgid "Once signed, activate to reserve the space and carry over the deposit. Billing starts with the first unbilled month."
 msgstr "Selepas ditandatangani, aktifkan untuk menempah ruang dan membawa deposit ke tempoh baharu. Bil bermula pada bulan pertama yang belum dibilkan."
@@ -5892,7 +5884,7 @@ msgstr "Selepas ditandatangani, aktifkan untuk menempah ruang dan membawa deposi
 msgid "Only %{amount} remains due for this recipient."
 msgstr "Baki yang perlu dibayar kepada penerima ini hanya %{amount}."
 
-#: lib/square/rentals/ledger.ex:130
+#: lib/square/rentals/ledger.ex:132
 #, elixir-autogen, elixir-format
 msgid "Only %{amount} remains outstanding. Excess payments cannot be recorded."
 msgstr "Baki belum dibayar hanya %{amount}. Bayaran berlebihan tidak boleh direkodkan."
@@ -5929,7 +5921,7 @@ msgstr "Buka"
 msgid "Open %{name}’s enquiry in a new tab"
 msgstr "Buka pertanyaan %{name} dalam tab baharu"
 
-#: lib/square_web/live/search_live.ex:14
+#: lib/square_web/live/search_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "Open a property"
 msgstr "Buka hartanah"
@@ -5939,12 +5931,12 @@ msgstr "Buka hartanah"
 msgid "Open a record and choose Team notes to start a conversation."
 msgstr "Buka rekod dan pilih Nota pasukan untuk memulakan perbualan."
 
-#: lib/square_web/live/search_live.ex:15
+#: lib/square_web/live/search_live.ex:16
 #, elixir-autogen, elixir-format
 msgid "Open a tenancy"
 msgstr "Buka sewaan"
 
-#: lib/square_web/live/search_live.ex:17
+#: lib/square_web/live/search_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Open an owner or tenant contact"
 msgstr "Buka kenalan pemilik atau penyewa"
@@ -5977,12 +5969,12 @@ msgstr "Buka pertanyaan"
 
 #: lib/square_web/live/commissions/commission_live.ex:298
 #: lib/square_web/live/insights/inbox_live.ex:96
-#: lib/square_web/live/viewings/calendar_live.ex:610
+#: lib/square_web/live/viewings/calendar_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "Open enquiry"
 msgstr "Buka pertanyaan"
 
-#: lib/square_web/live/today_live.ex:322
+#: lib/square_web/live/today_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Open inbox →"
 msgstr "Buka peti masuk →"
@@ -5998,12 +5990,12 @@ msgid "Open listing"
 msgstr "Buka iklan"
 
 #: lib/square_web/live/assistant/assistant_live.ex:611
-#: lib/square_web/live/crm/enquiry_live.ex:289
+#: lib/square_web/live/crm/enquiry_live.ex:312
 #, elixir-autogen, elixir-format
 msgid "Open listings"
 msgstr "Buka iklan"
 
-#: lib/square_web/live/rentals/rental_live.ex:550
+#: lib/square_web/live/rentals/rental_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Open next term"
 msgstr "Buka tempoh seterusnya"
@@ -6029,7 +6021,7 @@ msgstr "Buka sewaan"
 msgid "Open setup using the server address."
 msgstr "Buka halaman persediaan menggunakan alamat pelayan."
 
-#: lib/square_web/live/crm/enquiry_live.ex:449
+#: lib/square_web/live/crm/enquiry_live.ex:496
 #: lib/square_web/live/insights/inbox_live.ex:101
 #, elixir-autogen, elixir-format
 msgid "Open tenancy"
@@ -6041,7 +6033,8 @@ msgid "Open the renewed term to record a move-out."
 msgstr "Buka sewaan yang diperbaharui untuk merekodkan tarikh keluar."
 
 #: lib/square/assistant.ex:155
-#: lib/square_web/live/crm/enquiry_live.ex:438
+#: lib/square_web/live/crm/enquiry_live.ex:485
+#: lib/square_web/live/viewings/calendar_live.ex:469
 #, elixir-autogen, elixir-format
 msgid "Open viewing"
 msgstr "Buka lawatan"
@@ -6066,7 +6059,7 @@ msgstr "Atau kongsi pautan setiap iklan"
 msgid "Original enquiry"
 msgstr "Pertanyaan asal"
 
-#: lib/square_web/live/rentals/rental_live.ex:310
+#: lib/square_web/live/rentals/rental_live.ex:322
 #, elixir-autogen, elixir-format
 msgid "Other"
 msgstr "Lain-lain"
@@ -6077,12 +6070,12 @@ msgid "Other fees (RM)"
 msgstr "Caj lain (RM)"
 
 #: lib/square_web/live/communications/message_live.ex:7
-#: lib/square_web/live/crm/contact_live.ex:306
+#: lib/square_web/live/crm/contact_live.ex:335
 #, elixir-autogen, elixir-format
 msgid "Outbox"
 msgstr "Peti keluar"
 
-#: lib/square_web/live/viewings/calendar_live.ex:629
+#: lib/square_web/live/viewings/calendar_live.ex:640
 #, elixir-autogen, elixir-format
 msgid "Outcome"
 msgstr "Keputusan"
@@ -6108,9 +6101,9 @@ msgstr "Melebihi bajet"
 
 #: lib/square_web/live/portals/portal_live.ex:112
 #: lib/square_web/live/portals/portal_live.ex:310
-#: lib/square_web/live/rentals/rental_live.ex:647
-#: lib/square_web/live/rentals/rental_live.ex:676
-#: lib/square_web/live/rentals/rental_live.ex:756
+#: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:689
+#: lib/square_web/live/rentals/rental_live.ex:769
 #, elixir-autogen, elixir-format
 msgid "Overdue"
 msgstr "Tertunggak"
@@ -6134,7 +6127,7 @@ msgstr "Gambaran keseluruhan"
 #: lib/square_web/live/maintenance/maintenance_live.ex:208
 #: lib/square_web/live/passport/passport_components.ex:112
 #: lib/square_web/live/passport/passport_live.ex:301
-#: lib/square_web/live/rentals/rental_live.ex:1123
+#: lib/square_web/live/rentals/rental_live.ex:1147
 #: lib/square_web/live/tools/transfer_live.ex:243
 #, elixir-autogen, elixir-format
 msgid "Owner"
@@ -6151,7 +6144,7 @@ msgstr "Pemilik dan penyewa"
 msgid "Owner approved quote"
 msgstr "Pemilik meluluskan sebut harga"
 
-#: lib/square_web/live/crm/contact_live.ex:236
+#: lib/square_web/live/crm/contact_live.ex:265
 #, elixir-autogen, elixir-format
 msgid "Owner conversation"
 msgstr "Perbualan dengan pemilik"
@@ -6172,7 +6165,7 @@ msgstr "Bakal pemilik"
 msgid "Owner pipeline"
 msgstr "Susulan pemilik"
 
-#: lib/square_web/live/crm/contact_live.ex:117
+#: lib/square_web/live/crm/contact_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "Owner pipeline updated"
 msgstr "Susulan pemilik dikemas kini"
@@ -6189,7 +6182,7 @@ msgstr "Portal pemilik"
 msgid "Owner record"
 msgstr "Rekod pemilik"
 
-#: lib/square_web/live/crm/contact_live.ex:249
+#: lib/square_web/live/crm/contact_live.ex:278
 #, elixir-autogen, elixir-format
 msgid "Owner stage"
 msgstr "Peringkat pemilik"
@@ -6292,7 +6285,7 @@ msgstr "Tampal syarat sewaan atau muat naik fail"
 msgid "Paste this private link into your calendar app. Shown once."
 msgstr "Tampal pautan peribadi ini dalam aplikasi kalendar anda. Pautan ini hanya dipaparkan sekali."
 
-#: lib/square_web/live/rentals/rental_live.ex:969
+#: lib/square_web/live/rentals/rental_live.ex:993
 #, elixir-autogen, elixir-format
 msgid "Pause and assign a review on %{date} if unpaid."
 msgstr "Jika belum dibayar pada %{date}, jeda peringatan dan tugaskan semakan."
@@ -6302,7 +6295,7 @@ msgstr "Jika belum dibayar pada %{date}, jeda peringatan dan tugaskan semakan."
 msgid "Pause checks"
 msgstr "Jeda semakan"
 
-#: lib/square_web/live/rentals/rental_live.ex:988
+#: lib/square_web/live/rentals/rental_live.ex:1012
 #, elixir-autogen, elixir-format
 msgid "Pause reminders"
 msgstr "Jeda peringatan"
@@ -6317,31 +6310,30 @@ msgstr "Dijeda · %{reason}"
 msgid "Paused · staff access changed"
 msgstr "Dijeda · akses kakitangan berubah"
 
-#: lib/square_web/live/rentals/rental_live.ex:847
+#: lib/square_web/live/rentals/rental_live.ex:871
 #, elixir-autogen, elixir-format
 msgid "Payment date"
 msgstr "Tarikh bayaran"
 
 #: lib/square_web/live/commissions/commission_live.ex:338
-#: lib/square_web/live/rentals/rental_live.ex:890
+#: lib/square_web/live/rentals/rental_live.ex:914
 #, elixir-autogen, elixir-format
 msgid "Payment history"
 msgstr "Sejarah bayaran"
 
 #: lib/square/activity.ex:111
-#: lib/square_web/live/rentals/rental_live.ex:1038
+#: lib/square_web/live/rentals/rental_live.ex:1062
 #, elixir-autogen, elixir-format
 msgid "Payment promised"
 msgstr "Bayaran dijanjikan"
 
-#: lib/square_web/live/rentals/rental_live.ex:956
+#: lib/square_web/live/rentals/rental_live.ex:980
 #, elixir-autogen, elixir-format
 msgid "Payment promised for %{date}."
 msgstr "Bayaran dijanjikan pada %{date}."
 
 #: lib/square_web/live/brand/agency_live.ex:152
 #: lib/square_web/live/commissions/commission_live.ex:134
-#: lib/square_web/live/rentals/rental_live.ex:220
 #, elixir-autogen, elixir-format
 msgid "Payment recorded."
 msgstr "Bayaran direkodkan."
@@ -6357,7 +6349,7 @@ msgstr "Rujukan bayaran"
 msgid "Payment reversed."
 msgstr "Rekod bayaran dibatalkan."
 
-#: lib/square_web/live/rentals/rental_live.ex:232
+#: lib/square_web/live/rentals/rental_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Payment reversed. The allocations have been restored."
 msgstr "Bayaran dibatalkan. Agihan telah dikembalikan kepada baki asal."
@@ -6392,9 +6384,10 @@ msgstr "Kebenaran direkodkan. Mesej berjadual akan disemak semula sebelum dihant
 msgid "Permissions"
 msgstr "Kebenaran"
 
-#: lib/square_web/live/appointments/visit_live.ex:262
-#: lib/square_web/live/crm/contact_live.ex:345
-#: lib/square_web/live/inventory/public_live.ex:600
+#: lib/square_web/live/appointments/visit_live.ex:265
+#: lib/square_web/live/crm/contact_live.ex:370
+#: lib/square_web/live/crm/enquiry_live.ex:337
+#: lib/square_web/live/inventory/public_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Phone"
 msgstr "Telefon"
@@ -6436,12 +6429,12 @@ msgstr "Rancang %{date}"
 msgid "Plan day"
 msgstr "Rancang hari"
 
-#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:9
 #, elixir-autogen, elixir-format
 msgid "Plan visits"
 msgstr "Rancang lawatan"
 
-#: lib/square_web/live/crm/contact_live.ex:228
+#: lib/square_web/live/crm/contact_live.ex:257
 #: lib/square_web/live/passport/passport_components.ex:142
 #: lib/square_web/live/portals/portal_access_live.ex:6
 #: lib/square_web/live/portals/portal_access_live.ex:63
@@ -6459,12 +6452,12 @@ msgstr "Akses portal ditarik balik."
 msgid "Portal unavailable"
 msgstr "Portal tidak tersedia"
 
-#: lib/square_web/components/layouts.ex:84
+#: lib/square_web/components/layouts.ex:85
 #, elixir-autogen, elixir-format
 msgid "Portfolio"
 msgstr "Portfolio"
 
-#: lib/square_web/live/crm/enquiry_live.ex:476
+#: lib/square_web/live/crm/enquiry_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "Possible duplicate"
 msgstr "Mungkin pendua"
@@ -6479,9 +6472,9 @@ msgstr "Hantar nota"
 msgid "Posting…"
 msgstr "Menghantar…"
 
-#: lib/square_web/live/crm/components.ex:81
-#: lib/square_web/live/crm/components.ex:136
-#: lib/square_web/live/inventory/public_live.ex:618
+#: lib/square_web/live/crm/components.ex:99
+#: lib/square_web/live/crm/components.ex:154
+#: lib/square_web/live/inventory/public_live.ex:635
 #, elixir-autogen, elixir-format
 msgid "Preferred areas"
 msgstr "Kawasan pilihan"
@@ -6491,7 +6484,7 @@ msgstr "Kawasan pilihan"
 msgid "Preview"
 msgstr "Pratonton"
 
-#: lib/square_web/live/rentals/rental_live.ex:732
+#: lib/square_web/live/rentals/rental_live.ex:745
 #, elixir-autogen, elixir-format
 msgid "Preview for rent due %{date}"
 msgstr "Pratonton bagi sewa yang perlu dibayar pada %{date}"
@@ -6526,7 +6519,7 @@ msgstr "Hari sebelumnya"
 msgid "Previous proposal withdrawn. Save new terms or update the tenant response."
 msgstr "Cadangan terdahulu ditarik balik. Simpan syarat baharu atau kemas kini jawapan penyewa."
 
-#: lib/square_web/live/rentals/rental_live.ex:431
+#: lib/square_web/live/rentals/rental_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "Previous term"
 msgstr "Tempoh terdahulu"
@@ -6558,7 +6551,7 @@ msgstr "Cetak atau simpan PDF"
 msgid "Print statement"
 msgstr "Cetak penyata"
 
-#: lib/square_web/live/today_live.ex:217
+#: lib/square_web/live/today_live.ex:225
 #, elixir-autogen, elixir-format
 msgid "Priority queue"
 msgstr "Tugas utama"
@@ -6580,12 +6573,12 @@ msgstr "Pautan peribadi"
 
 #: lib/square_web/live/inventory/listing_live.ex:869
 #: lib/square_web/live/viewings/calendar_live.ex:281
-#: lib/square_web/live/viewings/calendar_live.ex:598
+#: lib/square_web/live/viewings/calendar_live.ex:609
 #, elixir-autogen, elixir-format
 msgid "Private notes"
 msgstr "Nota dalaman"
 
-#: lib/square_web/live/viewings/calendar_live.ex:522
+#: lib/square_web/live/viewings/calendar_live.ex:533
 #, elixir-autogen, elixir-format
 msgid "Private notes for staff"
 msgstr "Nota dalaman untuk kakitangan"
@@ -6601,7 +6594,7 @@ msgstr "Portal peribadi"
 msgid "Private street address and unit"
 msgstr "Alamat jalan dan nombor unit untuk staf"
 
-#: lib/square_web/live/appointments/visit_live.ex:318
+#: lib/square_web/live/appointments/visit_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "Private viewing link"
 msgstr "Pautan peribadi lawatan"
@@ -6621,7 +6614,7 @@ msgstr "Memproses…"
 msgid "Promised on %{date}"
 msgstr "Janji bayar pada %{date}"
 
-#: lib/square_web/live/rentals/rental_live.ex:1068
+#: lib/square_web/live/rentals/rental_live.ex:1092
 #, elixir-autogen, elixir-format
 msgid "Promised payment date"
 msgstr "Tarikh bayaran yang dijanjikan"
@@ -6635,7 +6628,7 @@ msgstr "Tarikh bayaran yang dijanjikan"
 msgid "Properties"
 msgstr "Hartanah"
 
-#: lib/square_web/live/crm/contact_live.ex:266
+#: lib/square_web/live/crm/contact_live.ex:295
 #, elixir-autogen, elixir-format
 msgid "Properties and tenancies"
 msgstr "Hartanah dan sewaan"
@@ -6644,19 +6637,19 @@ msgstr "Hartanah dan sewaan"
 #: lib/square/passport.ex:53
 #: lib/square_web/live/maintenance/maintenance_live.ex:155
 #: lib/square_web/live/passport/passport_live.ex:220
-#: lib/square_web/live/rentals/rental_live.ex:422
+#: lib/square_web/live/rentals/rental_live.ex:435
 #: lib/square_web/live/statement_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Property"
 msgstr "Hartanah"
 
 #: lib/square/communications.ex:46
-#: lib/square/viewings.ex:485
+#: lib/square/viewings.ex:494
 #, elixir-autogen, elixir-format
 msgid "Property access has changed since the viewing was confirmed"
 msgstr "Waktu akses hartanah berubah selepas lawatan disahkan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:485
+#: lib/square_web/live/viewings/calendar_live.ex:498
 #, elixir-autogen, elixir-format
 msgid "Property access · MYT"
 msgstr "Waktu akses hartanah · MYT"
@@ -6676,7 +6669,7 @@ msgstr "Hartanah dan bulan sewa"
 msgid "Property and space"
 msgstr "Hartanah dan ruang"
 
-#: lib/square_web/live/rentals/rental_live.ex:647
+#: lib/square_web/live/rentals/rental_live.ex:660
 #, elixir-autogen, elixir-format
 msgid "Property and tenant"
 msgstr "Hartanah dan penyewa"
@@ -6686,7 +6679,7 @@ msgstr "Hartanah dan penyewa"
 msgid "Property comparison"
 msgstr "Perbandingan hartanah"
 
-#: lib/square_web/live/inventory/public_live.ex:572
+#: lib/square_web/live/inventory/public_live.ex:581
 #, elixir-autogen, elixir-format
 msgid "Property enquiry"
 msgstr "Pertanyaan hartanah"
@@ -6713,7 +6706,7 @@ msgid "Property owner"
 msgstr "Pemilik hartanah"
 
 #: lib/square_web/live/inventory/listing_live.ex:765
-#: lib/square_web/live/inventory/public_live.ex:408
+#: lib/square_web/live/inventory/public_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Property type"
 msgstr "Jenis hartanah"
@@ -6733,15 +6726,15 @@ msgstr "Hartanah tidak tersedia."
 msgid "Propose terms"
 msgstr "Cadangkan syarat"
 
-#: lib/square_web/live/viewings/calendar_live.ex:541
+#: lib/square_web/live/viewings/calendar_live.ex:552
 #, elixir-autogen, elixir-format
 msgid "Propose viewing"
 msgstr "Cadangkan lawatan"
 
 #: lib/square/activity.ex:56
-#: lib/square/viewings.ex:507
+#: lib/square/viewings.ex:516
 #: lib/square_web/live/crm/components.ex:22
-#: lib/square_web/live/rentals/rental_live.ex:316
+#: lib/square_web/live/rentals/rental_live.ex:328
 #, elixir-autogen, elixir-format
 msgid "Proposed"
 msgstr "Dicadangkan"
@@ -6751,7 +6744,7 @@ msgstr "Dicadangkan"
 msgid "Proposed term saved."
 msgstr "Cadangan tempoh sewaan disimpan."
 
-#: lib/square_web/live/rentals/rental_live.ex:555
+#: lib/square_web/live/rentals/rental_live.ex:568
 #, elixir-autogen, elixir-format
 msgid "Proposed · %{start} to %{end} · %{rent} per month"
 msgstr "Cadangan · %{start} hingga %{end} · %{rent} sebulan"
@@ -6789,7 +6782,7 @@ msgstr "Penerangan umum (bahasa Inggeris)"
 msgid "Public features, separated by commas"
 msgstr "Ciri untuk paparan umum, pisahkan dengan koma"
 
-#: lib/square_web/live/inventory/public_live.ex:519
+#: lib/square_web/live/inventory/public_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "Public link"
 msgstr "Pautan awam"
@@ -6799,7 +6792,7 @@ msgstr "Pautan awam"
 msgid "Public link ↗"
 msgstr "Pautan awam ↗"
 
-#: lib/square_web/live/crm/enquiry_live.ex:457
+#: lib/square_web/live/crm/enquiry_live.ex:504
 #, elixir-autogen, elixir-format
 msgid "Public listing"
 msgstr "Iklan awam"
@@ -6834,7 +6827,7 @@ msgstr "Iklan awam ↗"
 msgid "Public profile updated."
 msgstr "Profil awam dikemas kini."
 
-#: lib/square_web/components/layouts.ex:125
+#: lib/square_web/components/layouts.ex:127
 #, elixir-autogen, elixir-format
 msgid "Public site"
 msgstr "Laman awam"
@@ -6850,7 +6843,7 @@ msgstr "Tajuk untuk paparan umum"
 msgid "Publish"
 msgstr "Terbitkan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:288
+#: lib/square_web/live/crm/enquiry_live.ex:311
 #, elixir-autogen, elixir-format
 msgid "Publish a listing before adding an enquiry."
 msgstr "Terbitkan iklan sebelum menambah pertanyaan."
@@ -6931,7 +6924,7 @@ msgstr "Sedang membaca…"
 msgid "Ready-to-copy message"
 msgstr "Mesej sedia disalin"
 
-#: lib/square_web/live/rentals/rental_live.ex:987
+#: lib/square_web/live/rentals/rental_live.ex:1011
 #, elixir-autogen, elixir-format
 msgid "Reason for change"
 msgstr "Sebab perubahan"
@@ -6941,7 +6934,7 @@ msgstr "Sebab perubahan"
 msgid "Reason for correction"
 msgstr "Sebab pembetulan"
 
-#: lib/square_web/live/rentals/rental_live.ex:917
+#: lib/square_web/live/rentals/rental_live.ex:941
 #, elixir-autogen, elixir-format
 msgid "Reason for reversal"
 msgstr "Sebab pembatalan"
@@ -6951,14 +6944,14 @@ msgstr "Sebab pembatalan"
 msgid "Reason for the owner"
 msgstr "Sebab untuk pemilik"
 
-#: lib/square_web/live/rentals/rental_live.ex:493
+#: lib/square_web/live/rentals/rental_live.ex:506
 #, elixir-autogen, elixir-format
 msgid "Reason if keeping any deposit"
 msgstr "Sebab potongan deposit"
 
 #: lib/square_web/live/inventory/listing_live.ex:425
 #: lib/square_web/live/maintenance/maintenance_live.ex:230
-#: lib/square_web/live/today_live.ex:299
+#: lib/square_web/live/today_live.ex:307
 #, elixir-autogen, elixir-format
 msgid "Reassign"
 msgstr "Tugaskan semula"
@@ -6983,7 +6976,7 @@ msgstr "Agihkan semula pilihan"
 msgid "Reassigned repair"
 msgstr "Pembaikan ditugaskan semula"
 
-#: lib/square_web/live/rentals/rental_live.ex:858
+#: lib/square_web/live/rentals/rental_live.ex:882
 #, elixir-autogen, elixir-format
 msgid "Receipt or transfer ID"
 msgstr "Nombor resit atau ID pindahan"
@@ -7009,7 +7002,7 @@ msgstr "Diterima"
 msgid "Received %{amount}"
 msgstr "Diterima %{amount}"
 
-#: lib/square_web/live/search_live.ex:82
+#: lib/square_web/live/search_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "Recently opened"
 msgstr "Baru dibuka"
@@ -7044,7 +7037,7 @@ msgstr "Rekod bayaran yang dibuat di luar sistem"
 msgid "Record a reason for this change."
 msgstr "Nyatakan sebab perubahan ini."
 
-#: lib/square_web/live/search_live.ex:13
+#: lib/square_web/live/search_live.ex:14
 #, elixir-autogen, elixir-format
 msgid "Record a repair"
 msgstr "Rekod pembaikan"
@@ -7055,30 +7048,30 @@ msgstr "Rekod pembaikan"
 msgid "Record completion"
 msgstr "Rekodkan kerja siap"
 
-#: lib/square_web/live/crm/owner_live.ex:66
+#: lib/square_web/live/crm/owner_live.ex:70
 #, elixir-autogen, elixir-format
 msgid "Record conversation"
 msgstr "Rekod perbualan"
 
-#: lib/square_web/live/rentals/rental_live.ex:401
+#: lib/square_web/live/rentals/rental_live.ex:414
 #, elixir-autogen, elixir-format
 msgid "Record move-in"
 msgstr "Rekod masuk"
 
-#: lib/square_web/live/rentals/rental_live.ex:399
+#: lib/square_web/live/rentals/rental_live.ex:412
 #, elixir-autogen, elixir-format
 msgid "Record move-out"
 msgstr "Rekod keluar"
 
 #: lib/square/insights/rules.ex:94
-#: lib/square/viewings.ex:179
+#: lib/square/viewings.ex:188
 #, elixir-autogen, elixir-format
 msgid "Record outcome"
 msgstr "Rekod hasil"
 
 #: lib/square_web/live/commissions/commission_live.ex:547
-#: lib/square_web/live/rentals/rental_live.ex:355
-#: lib/square_web/live/rentals/rental_live.ex:834
+#: lib/square_web/live/rentals/rental_live.ex:367
+#: lib/square_web/live/rentals/rental_live.ex:849
 #, elixir-autogen, elixir-format
 msgid "Record payment"
 msgstr "Rekod bayaran"
@@ -7093,7 +7086,7 @@ msgstr "Rekodkan balasan"
 msgid "Record the invoice here on or after the repair date."
 msgstr "Rekodkan invois di sini pada atau selepas tarikh pembaikan."
 
-#: lib/square_web/live/rentals/rental_live.ex:458
+#: lib/square_web/live/rentals/rental_live.ex:471
 #, elixir-autogen, elixir-format
 msgid "Record the refund after returning the money. This does not change the rent balance."
 msgstr "Rekod bayaran balik selepas wang dipulangkan. Baki sewa tidak berubah."
@@ -7103,7 +7096,7 @@ msgstr "Rekod bayaran balik selepas wang dipulangkan. Baki sewa tidak berubah."
 msgid "Record the tenant's interest before proposing a term."
 msgstr "Catat minat penyewa sebelum mencadangkan tempoh sewaan."
 
-#: lib/square_web/live/crm/components.ex:67
+#: lib/square_web/live/crm/components.ex:85
 #, elixir-autogen, elixir-format
 msgid "Record unavailable"
 msgstr "Rekod tidak tersedia"
@@ -7123,13 +7116,13 @@ msgstr "Direkodkan oleh %{name}"
 msgid "Recorded reply"
 msgstr "Balasan direkodkan"
 
-#: lib/square_web/live/inventory/public_live.ex:631
-#: lib/square_web/live/rentals/rental_live.ex:879
+#: lib/square_web/live/inventory/public_live.ex:641
+#: lib/square_web/live/rentals/rental_live.ex:903
 #, elixir-autogen, elixir-format
 msgid "Recording…"
 msgstr "Merekod…"
 
-#: lib/square_web/live/rentals/rental_live.ex:856
+#: lib/square_web/live/rentals/rental_live.ex:880
 #, elixir-autogen, elixir-format
 msgid "Reference"
 msgstr "Rujukan"
@@ -7166,7 +7159,7 @@ msgstr "Jemput semula ahli"
 msgid "Related viewings and follow-ups move with the enquiry."
 msgstr "Lawatan dan tindakan susulan berkaitan turut dipindahkan bersama pertanyaan."
 
-#: lib/square_web/live/viewings/calendar_live.ex:665
+#: lib/square_web/live/viewings/calendar_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Reminder"
 msgstr "Peringatan"
@@ -7176,17 +7169,17 @@ msgstr "Peringatan"
 msgid "Reminder sequence changed"
 msgstr "Siri peringatan berubah"
 
-#: lib/square_web/live/rentals/rental_live.ex:639
+#: lib/square_web/live/rentals/rental_live.ex:652
 #, elixir-autogen, elixir-format
 msgid "Reminder settings"
 msgstr "Tetapan peringatan"
 
-#: lib/square_web/live/rentals/rental_live.ex:244
+#: lib/square_web/live/rentals/rental_live.ex:256
 #, elixir-autogen, elixir-format
 msgid "Reminder settings updated."
 msgstr "Tetapan peringatan dikemas kini."
 
-#: lib/square_web/live/rentals/rental_live.ex:955
+#: lib/square_web/live/rentals/rental_live.ex:979
 #, elixir-autogen, elixir-format
 msgid "Reminders paused until review."
 msgstr "Peringatan dijeda sehingga semakan dibuat."
@@ -7202,7 +7195,7 @@ msgid "Reminders simulated"
 msgstr "Peringatan disimulasikan"
 
 #: lib/square_web/live/assistant/assistant_live.ex:632
-#: lib/square_web/live/inventory/public_live.ex:319
+#: lib/square_web/live/inventory/public_live.ex:321
 #: lib/square_web/live/maintenance/components.ex:46
 #: lib/square_web/live/stock/stock_components.ex:238
 #: lib/square_web/live/tools/transfer_live.ex:309
@@ -7291,12 +7284,12 @@ msgid "Renewal interest recorded."
 msgstr "Minat untuk memperbaharui sewaan direkodkan."
 
 #: lib/square/activity.ex:101
-#: lib/square_web/live/rentals/rental_live.ex:668
+#: lib/square_web/live/rentals/rental_live.ex:681
 #, elixir-autogen, elixir-format
 msgid "Renewed"
 msgstr "Diperbaharui"
 
-#: lib/square_web/live/rentals/rental_live.ex:549
+#: lib/square_web/live/rentals/rental_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Renewed from %{date}"
 msgstr "Diperbaharui mulai %{date}"
@@ -7310,7 +7303,7 @@ msgstr "Diperbaharui mulai %{date}"
 msgid "Rent"
 msgstr "Sewa"
 
-#: lib/square_web/live/today_live.ex:343
+#: lib/square_web/live/today_live.ex:351
 #, elixir-autogen, elixir-format
 msgid "Rent and follow-ups through this date · Viewings from this date"
 msgstr "Sewa dan susulan hingga tarikh ini · Lawatan mulai tarikh ini"
@@ -7330,7 +7323,7 @@ msgstr "Bulan sewa"
 msgid "Rent notices"
 msgstr "Notis sewa"
 
-#: lib/square_web/live/search_live.ex:15
+#: lib/square_web/live/search_live.ex:16
 #, elixir-autogen, elixir-format
 msgid "Rent payments and renewals"
 msgstr "Bayaran sewa dan pembaharuan"
@@ -7346,6 +7339,7 @@ msgid "Rent permission withdrawn"
 msgstr "Kebenaran notis sewa ditarik balik"
 
 #: lib/square_web/live/portals/portal_live.ex:240
+#: lib/square_web/live/rentals/rental_live.ex:772
 #, elixir-autogen, elixir-format
 msgid "Rent received"
 msgstr "Sewa diterima"
@@ -7355,13 +7349,13 @@ msgstr "Sewa diterima"
 msgid "Rent reminder policy saved."
 msgstr "Dasar peringatan sewa disimpan."
 
-#: lib/square_web/live/rentals/rental_live.ex:685
+#: lib/square_web/live/rentals/rental_live.ex:698
 #, elixir-autogen, elixir-format
 msgid "Rent reminders"
 msgstr "Peringatan sewa"
 
 #: lib/square_web/live/rentals/rental_live.ex:89
-#: lib/square_web/live/rentals/rental_live.ex:384
+#: lib/square_web/live/rentals/rental_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Rent review"
 msgstr "Semakan sewa"
@@ -7389,7 +7383,7 @@ msgstr "Syarat sewaan"
 
 #: lib/square_web/components/layouts.ex:29
 #: lib/square_web/live/rentals/rental_live.ex:21
-#: lib/square_web/live/rentals/rental_live.ex:636
+#: lib/square_web/live/rentals/rental_live.ex:649
 #, elixir-autogen, elixir-format
 msgid "Rentals"
 msgstr "Sewaan"
@@ -7425,7 +7419,7 @@ msgstr "Pembaikan"
 msgid "Repairs at %{property}"
 msgstr "Pembaikan di %{property}"
 
-#: lib/square_web/live/rentals/rental_live.ex:716
+#: lib/square_web/live/rentals/rental_live.ex:729
 #, elixir-autogen, elixir-format
 msgid "Repeat every (days)"
 msgstr "Ulang setiap (hari)"
@@ -7487,7 +7481,7 @@ msgid "Replace this language’s public description?"
 msgstr "Gantikan penerangan iklan awam dalam bahasa ini?"
 
 #: lib/square/communications.ex:48
-#: lib/square/viewings.ex:492
+#: lib/square/viewings.ex:501
 #, elixir-autogen, elixir-format
 msgid "Replaced by the viewing reminder"
 msgstr "Digantikan dengan peringatan lawatan"
@@ -7534,7 +7528,8 @@ msgstr "Dilaporkan pada %{date}"
 msgid "Reported by"
 msgstr "Dilaporkan oleh"
 
-#: lib/square_web/live/appointments/visit_live.ex:175
+#: lib/square_web/live/appointments/visit_live.ex:176
+#: lib/square_web/live/inventory/public_live.ex:569
 #, elixir-autogen, elixir-format
 msgid "Request a viewing"
 msgstr "Mohon lawatan"
@@ -7544,7 +7539,7 @@ msgstr "Mohon lawatan"
 msgid "Request changes"
 msgstr "Minta perubahan"
 
-#: lib/square_web/live/appointments/visit_live.ex:290
+#: lib/square_web/live/appointments/visit_live.ex:293
 #, elixir-autogen, elixir-format
 msgid "Request new time"
 msgstr "Mohon waktu baharu"
@@ -7555,7 +7550,7 @@ msgstr "Mohon waktu baharu"
 msgid "Request unavailable"
 msgstr "Permintaan tidak tersedia"
 
-#: lib/square_web/live/appointments/visit_live.ex:290
+#: lib/square_web/live/appointments/visit_live.ex:293
 #: lib/square_web/live/collections/collection_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "Request viewing"
@@ -7566,12 +7561,12 @@ msgstr "Mohon lawatan"
 msgid "Request viewing for %{title}"
 msgstr "Mohon lawatan ke %{title}"
 
-#: lib/square_web/live/crm/enquiry_live.ex:464
+#: lib/square_web/live/crm/enquiry_live.ex:509
 #, elixir-autogen, elixir-format
 msgid "Requested viewing"
 msgstr "Lawatan diminta"
 
-#: lib/square_web/live/viewings/calendar_live.ex:576
+#: lib/square_web/live/viewings/calendar_live.ex:587
 #, elixir-autogen, elixir-format
 msgid "Reschedule"
 msgstr "Tukar waktu"
@@ -7581,13 +7576,13 @@ msgstr "Tukar waktu"
 msgid "Reschedule or cancel"
 msgstr "Jadualkan semula atau batalkan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:471
+#: lib/square_web/live/viewings/calendar_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Reschedule viewing"
 msgstr "Tukar waktu lawatan"
 
 #: lib/square/activity.ex:59
-#: lib/square/viewings.ex:510
+#: lib/square/viewings.ex:519
 #: lib/square_web/live/crm/components.ex:24
 #, elixir-autogen, elixir-format
 msgid "Rescheduled"
@@ -7623,7 +7618,7 @@ msgstr "Pulihkan akses"
 msgid "Restore text"
 msgstr "Pulihkan teks"
 
-#: lib/square_web/live/search_live.ex:83
+#: lib/square_web/live/search_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Results for “%{query}”"
 msgstr "Hasil untuk “%{query}”"
@@ -7633,7 +7628,7 @@ msgstr "Hasil untuk “%{query}”"
 msgid "Resume checks"
 msgstr "Sambung semakan"
 
-#: lib/square_web/live/rentals/rental_live.ex:988
+#: lib/square_web/live/rentals/rental_live.ex:1012
 #, elixir-autogen, elixir-format
 msgid "Resume reminders"
 msgstr "Sambung semula peringatan"
@@ -7643,12 +7638,12 @@ msgstr "Sambung semula peringatan"
 msgid "Retail space"
 msgstr "Ruang niaga"
 
-#: lib/square_web/live/rentals/rental_live.ex:499
+#: lib/square_web/live/rentals/rental_live.ex:512
 #, elixir-autogen, elixir-format
 msgid "Return %{amount}"
 msgstr "Pulangkan %{amount}"
 
-#: lib/square_web/live/crm/components.ex:69
+#: lib/square_web/live/crm/components.ex:87
 #, elixir-autogen, elixir-format
 msgid "Return to Today"
 msgstr "Kembali ke Hari ini"
@@ -7673,7 +7668,7 @@ msgstr "Kembali ke penyelenggaraan"
 msgid "Return to public listings"
 msgstr "Kembali ke iklan awam"
 
-#: lib/square_web/live/rentals/rental_live.ex:455
+#: lib/square_web/live/rentals/rental_live.ex:468
 #, elixir-autogen, elixir-format
 msgid "Returning keys leaves rent and the agreed end date unchanged."
 msgstr "Pemulangan kunci tidak mengubah sewa dan tarikh akhir yang dipersetujui."
@@ -7689,7 +7684,7 @@ msgstr "Muncul semula pada %{date}"
 msgid "Reversal"
 msgstr "Pembalikan bayaran"
 
-#: lib/square_web/live/rentals/rental_live.ex:923
+#: lib/square_web/live/rentals/rental_live.ex:947
 #, elixir-autogen, elixir-format
 msgid "Reverse %{amount} and restore the outstanding rent?"
 msgstr "Batalkan catatan %{amount} dan pulihkan baki sewa tertunggak?"
@@ -7709,18 +7704,18 @@ msgstr "Batalkan rekod bayaran"
 msgid "Reverse the payments before replacing this split."
 msgstr "Batalkan rekod bayaran dahulu sebelum menggantikan pembahagian ini."
 
-#: lib/square_web/live/rentals/rental_live.ex:905
+#: lib/square_web/live/rentals/rental_live.ex:929
 #, elixir-autogen, elixir-format
 msgid "Reverse this payment"
 msgstr "Batalkan catatan bayaran ini"
 
 #: lib/square_web/live/commissions/commission_live.ex:349
-#: lib/square_web/live/rentals/rental_live.ex:903
+#: lib/square_web/live/rentals/rental_live.ex:927
 #, elixir-autogen, elixir-format
 msgid "Reversed"
 msgstr "Dibatalkan"
 
-#: lib/square_web/live/rentals/rental_live.ex:902
+#: lib/square_web/live/rentals/rental_live.ex:926
 #, elixir-autogen, elixir-format
 msgid "Reverses #%{id}"
 msgstr "Membatalkan bayaran #%{id}"
@@ -7730,12 +7725,12 @@ msgstr "Membatalkan bayaran #%{id}"
 msgid "Review"
 msgstr "Semak"
 
-#: lib/square_web/live/rentals/rental_live.ex:1022
+#: lib/square_web/live/rentals/rental_live.ex:1046
 #, elixir-autogen, elixir-format
 msgid "Review %{amount} overdue"
 msgstr "Semak tunggakan %{amount}"
 
-#: lib/square_web/live/rentals/rental_live.ex:1038
+#: lib/square_web/live/rentals/rental_live.ex:1062
 #, elixir-autogen, elixir-format
 msgid "Review %{date}"
 msgstr "Semak pada %{date}"
@@ -7745,7 +7740,7 @@ msgstr "Semak pada %{date}"
 msgid "Review %{name}’s shortlist"
 msgstr "Semak senarai pilihan %{name}"
 
-#: lib/square_web/live/search_live.ex:16
+#: lib/square_web/live/search_live.ex:17
 #, elixir-autogen, elixir-format
 msgid "Review commissions"
 msgstr "Semak komisen"
@@ -7755,7 +7750,7 @@ msgstr "Semak komisen"
 msgid "Review contact"
 msgstr "Semak kenalan"
 
-#: lib/square/viewings.ex:85
+#: lib/square/viewings.ex:94
 #, elixir-autogen, elixir-format
 msgid "Review contact match in the enquiry before booking."
 msgstr "Semak padanan kenalan dalam pertanyaan sebelum membuat tempahan."
@@ -7770,12 +7765,12 @@ msgstr "Semak kenalan"
 msgid "Review cover"
 msgstr "Semak pengganti"
 
-#: lib/square_web/live/today_live.ex:226
+#: lib/square_web/live/today_live.ex:234
 #, elixir-autogen, elixir-format
 msgid "Review draft"
 msgstr "Semak draf"
 
-#: lib/square_web/live/rentals/rental_live.ex:644
+#: lib/square_web/live/rentals/rental_live.ex:657
 #: lib/square_web/live/tools/transfer_live.ex:457
 #, elixir-autogen, elixir-format
 msgid "Review enquiries"
@@ -7796,8 +7791,8 @@ msgstr "Semak iklan"
 msgid "Review listings"
 msgstr "Semak iklan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:365
-#: lib/square_web/live/crm/enquiry_live.ex:392
+#: lib/square_web/live/crm/enquiry_live.ex:412
+#: lib/square_web/live/crm/enquiry_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Review match"
 msgstr "Semak padanan"
@@ -7812,7 +7807,7 @@ msgstr "Semak padanan"
 msgid "Review on Today"
 msgstr "Semak di Hari ini"
 
-#: lib/square_web/live/rentals/rental_live.ex:1106
+#: lib/square_web/live/rentals/rental_live.ex:1130
 #, elixir-autogen, elixir-format
 msgid "Review outcome"
 msgstr "Hasil semakan"
@@ -7822,8 +7817,8 @@ msgstr "Hasil semakan"
 msgid "Review payment history"
 msgstr "Semak sejarah bayaran"
 
-#: lib/square_web/live/rentals/rental_live.ex:270
-#: lib/square_web/live/rentals/rental_live.ex:272
+#: lib/square_web/live/rentals/rental_live.ex:282
+#: lib/square_web/live/rentals/rental_live.ex:284
 #, elixir-autogen, elixir-format
 msgid "Review recorded."
 msgstr "Semakan direkodkan."
@@ -7849,12 +7844,12 @@ msgstr "Semak sewa · %{home}"
 msgid "Review repairs"
 msgstr "Semak pembaikan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:430
+#: lib/square_web/live/crm/enquiry_live.ex:477
 #, elixir-autogen, elixir-format
 msgid "Review requested time"
 msgstr "Semak masa yang diminta"
 
-#: lib/square_web/live/viewings/calendar_live.ex:673
+#: lib/square_web/live/viewings/calendar_live.ex:684
 #, elixir-autogen, elixir-format
 msgid "Review scheduled notices"
 msgstr "Semak notis berjadual"
@@ -7862,17 +7857,17 @@ msgstr "Semak notis berjadual"
 #: lib/square_web/live/commissions/commission_live.ex:318
 #: lib/square_web/live/conversion_live.ex:48
 #: lib/square_web/live/conversion_live.ex:129
-#: lib/square_web/live/crm/enquiry_live.ex:444
+#: lib/square_web/live/crm/enquiry_live.ex:491
 #, elixir-autogen, elixir-format
 msgid "Review tenancy"
 msgstr "Semak sewaan"
 
-#: lib/square/crm.ex:601
+#: lib/square/crm.ex:607
 #, elixir-autogen, elixir-format
 msgid "Review the contact match first."
 msgstr "Semak padanan kenalan dahulu."
 
-#: lib/square_web/live/rentals/rental_live.ex:1074
+#: lib/square_web/live/rentals/rental_live.ex:1098
 #, elixir-autogen, elixir-format
 msgid "Review the day after"
 msgstr "Semak pada hari berikutnya"
@@ -7887,7 +7882,7 @@ msgstr "Semak petikan dengan merujuk perbualan asal sebelum berkongsi."
 msgid "Review time"
 msgstr "Semak masa"
 
-#: lib/square_web/live/rentals/rental_live.ex:573
+#: lib/square_web/live/rentals/rental_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Revise proposal"
 msgstr "Ubah cadangan"
@@ -7929,20 +7924,20 @@ msgstr "Batalkan pautan ini serta-merta?"
 msgid "Role"
 msgstr "Peranan"
 
-#: lib/square_web/live/crm/contact_live.ex:349
+#: lib/square_web/live/crm/contact_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Roles"
 msgstr "Peranan"
 
 #: lib/square/activity.ex:402
 #: lib/square/crm/matching.ex:122
-#: lib/square/discovery/filter.ex:26
+#: lib/square/discovery/filter.ex:40
 #: lib/square/inventory.ex:306
 #: lib/square_web/live/crm/matching_components.ex:142
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/home_components.ex:49
 #: lib/square_web/live/inventory/listing_live.ex:774
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #: lib/square_web/live/passport/passport_live.ex:355
 #: lib/square_web/live/stock/brochure_live.ex:97
 #, elixir-autogen, elixir-format
@@ -8014,12 +8009,12 @@ msgstr "Simpan perubahan"
 msgid "Save commission"
 msgstr "Simpan komisen"
 
-#: lib/square_web/live/crm/contact_live.ex:370
+#: lib/square_web/live/crm/contact_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Save contact"
 msgstr "Simpan kenalan"
 
-#: lib/square_web/live/crm/contact_live.ex:262
+#: lib/square_web/live/crm/contact_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Save conversation"
 msgstr "Simpan perbualan"
@@ -8039,12 +8034,12 @@ msgstr "Simpan dokumen"
 msgid "Save home"
 msgstr "Simpan rumah"
 
-#: lib/square_web/live/viewings/calendar_live.ex:540
+#: lib/square_web/live/viewings/calendar_live.ex:551
 #, elixir-autogen, elixir-format
 msgid "Save new time"
 msgstr "Simpan waktu baharu"
 
-#: lib/square_web/live/viewings/calendar_live.ex:650
+#: lib/square_web/live/viewings/calendar_live.ex:661
 #, elixir-autogen, elixir-format
 msgid "Save outcome"
 msgstr "Simpan keputusan"
@@ -8055,7 +8050,7 @@ msgid "Save password"
 msgstr "Simpan kata laluan"
 
 #: lib/square_web/live/commissions/commission_live.ex:589
-#: lib/square_web/live/rentals/rental_live.ex:879
+#: lib/square_web/live/rentals/rental_live.ex:903
 #, elixir-autogen, elixir-format
 msgid "Save payment"
 msgstr "Simpan bayaran"
@@ -8065,7 +8060,7 @@ msgstr "Simpan bayaran"
 msgid "Save private draft"
 msgstr "Simpan draf peribadi"
 
-#: lib/square_web/live/rentals/rental_live.ex:625
+#: lib/square_web/live/rentals/rental_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "Save proposed term"
 msgstr "Simpan cadangan tempoh"
@@ -8075,7 +8070,7 @@ msgstr "Simpan cadangan tempoh"
 msgid "Save quote for review"
 msgstr "Simpan sebut harga untuk semakan"
 
-#: lib/square_web/live/rentals/rental_live.ex:601
+#: lib/square_web/live/rentals/rental_live.ex:614
 #, elixir-autogen, elixir-format
 msgid "Save response"
 msgstr "Simpan jawapan"
@@ -8090,12 +8085,12 @@ msgstr "Simpan peranan"
 msgid "Save room photo"
 msgstr "Simpan foto bilik"
 
-#: lib/square_web/live/inventory/public_live.ex:456
+#: lib/square_web/live/inventory/public_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "Save search"
 msgstr "Simpan carian"
 
-#: lib/square_web/live/rentals/rental_live.ex:744
+#: lib/square_web/live/rentals/rental_live.ex:757
 #, elixir-autogen, elixir-format
 msgid "Save sequence"
 msgstr "Simpan urutan"
@@ -8120,7 +8115,7 @@ msgstr "Simpan profil ini? Perubahan e-mel memerlukan kata laluan baharu."
 msgid "Save website"
 msgstr "Simpan laman web"
 
-#: lib/square_web/live/inventory/public_live.ex:274
+#: lib/square_web/live/inventory/public_live.ex:276
 #, elixir-autogen, elixir-format
 msgid "Saved"
 msgstr "Disimpan"
@@ -8140,19 +8135,19 @@ msgstr "Disimpan untuk persediaan. Minta penyedia hos anda menyambungkan %{domai
 msgid "Saved for staff. Change access to share it."
 msgstr "Disimpan untuk kakitangan sahaja. Ubah akses untuk berkongsi."
 
-#: lib/square_web/live/inventory/public_live.ex:124
-#: lib/square_web/live/inventory/public_live.ex:500
+#: lib/square_web/live/inventory/public_live.ex:125
+#: lib/square_web/live/inventory/public_live.ex:502
 #, elixir-autogen, elixir-format
 msgid "Saved homes"
 msgstr "Rumah disimpan"
 
 #: lib/square/operations.ex:48
-#: lib/square_web/live/inventory/public_live.ex:297
+#: lib/square_web/live/inventory/public_live.ex:299
 #, elixir-autogen, elixir-format
 msgid "Saved searches"
 msgstr "Carian disimpan"
 
-#: lib/square_web/live/inventory/public_live.ex:462
+#: lib/square_web/live/inventory/public_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Saved · Manage alerts"
 msgstr "Disimpan · Urus pemberitahuan"
@@ -8170,15 +8165,17 @@ msgstr "Selepas disimpan, anda akan dilog keluar pada semua peranti."
 #: lib/square_web/live/commissions/commission_live.ex:492
 #: lib/square_web/live/commissions/commission_live.ex:589
 #: lib/square_web/live/commissions/commission_live.ex:608
-#: lib/square_web/live/crm/enquiry_live.ex:563
+#: lib/square_web/live/crm/contact_live.ex:406
+#: lib/square_web/live/crm/enquiry_live.ex:384
+#: lib/square_web/live/crm/enquiry_live.ex:608
 #: lib/square_web/live/inventory/listing_live.ex:876
 #: lib/square_web/live/maintenance/maintenance_live.ex:171
 #: lib/square_web/live/maintenance/maintenance_live.ex:292
 #: lib/square_web/live/maintenance/maintenance_live.ex:374
 #: lib/square_web/live/passport/passport_components.ex:143
 #: lib/square_web/live/passport/passport_live.ex:400
-#: lib/square_web/live/rentals/rental_live.ex:507
-#: lib/square_web/live/rentals/rental_live.ex:625
+#: lib/square_web/live/rentals/rental_live.ex:520
+#: lib/square_web/live/rentals/rental_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "Saving…"
 msgstr "Menyimpan…"
@@ -8207,8 +8204,8 @@ msgstr "Jadualkan pembaikan"
 #: lib/square_web/live/communications/message_live.ex:301
 #: lib/square_web/live/crm/components.ex:29
 #: lib/square_web/live/maintenance/components.ex:26
-#: lib/square_web/live/rentals/rental_live.ex:317
-#: lib/square_web/live/viewings/calendar_live.ex:549
+#: lib/square_web/live/rentals/rental_live.ex:329
+#: lib/square_web/live/viewings/calendar_live.ex:560
 #, elixir-autogen, elixir-format
 msgid "Scheduled"
 msgstr "Dijadualkan"
@@ -8242,28 +8239,28 @@ msgstr "Menjadualkan…"
 msgid "School, park, bus stop"
 msgstr "Sekolah, taman, perhentian bas"
 
-#: lib/square_web/live/search_live.ex:29
+#: lib/square_web/live/search_live.ex:30
 #, elixir-autogen, elixir-format
 msgid "Search"
 msgstr "Cari"
 
-#: lib/square_web/live/inventory/public_live.ex:379
+#: lib/square_web/live/inventory/public_live.ex:381
 #, elixir-autogen, elixir-format
 msgid "Search listings"
 msgstr "Cari iklan"
 
-#: lib/square_web/components/layouts.ex:113
 #: lib/square_web/components/layouts.ex:114
+#: lib/square_web/components/layouts.ex:115
 #, elixir-autogen, elixir-format
 msgid "Search or show recent records"
 msgstr "Cari atau lihat rekod terkini"
 
-#: lib/square_web/components/layouts.ex:120
+#: lib/square_web/components/layouts.ex:122
 #, elixir-autogen, elixir-format
 msgid "Search workspace"
 msgstr "Cari dalam ruang kerja"
 
-#: lib/square_web/components/layouts.ex:118
+#: lib/square_web/components/layouts.ex:119
 #, elixir-autogen, elixir-format
 msgid "Search…"
 msgstr "Cari…"
@@ -8273,7 +8270,7 @@ msgstr "Cari…"
 msgid "Security deposit (RM)"
 msgstr "Deposit cagaran (RM)"
 
-#: lib/square_web/live/inventory/public_live.ex:552
+#: lib/square_web/live/inventory/public_live.ex:557
 #, elixir-autogen, elixir-format
 msgid "See available homes"
 msgstr "Lihat rumah yang tersedia"
@@ -8288,7 +8285,7 @@ msgstr "Pilih %{title}"
 msgid "Select a 2:1 panorama from your photos or link an existing tour."
 msgstr "Pilih foto panorama 2:1 atau masukkan pautan lawatan maya yang sedia ada."
 
-#: lib/square_web/live/rentals/rental_live.ex:597
+#: lib/square_web/live/rentals/rental_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Select a response"
 msgstr "Pilih jawapan"
@@ -8338,13 +8335,13 @@ msgstr "Dipilih · Salin secara manual"
 msgid "Semi-detached"
 msgstr "Rumah berkembar"
 
-#: lib/square_web/live/inventory/public_live.ex:632
+#: lib/square_web/live/inventory/public_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Send enquiry"
 msgstr "Hantar pertanyaan"
 
 #: lib/square_web/live/crm/components.ex:31
-#: lib/square_web/live/viewings/calendar_live.ex:550
+#: lib/square_web/live/viewings/calendar_live.ex:561
 #, elixir-autogen, elixir-format
 msgid "Sent"
 msgstr "Dihantar"
@@ -8369,7 +8366,7 @@ msgstr "Deposit berasingan (RM)"
 msgid "September"
 msgstr "September"
 
-#: lib/square_web/live/rentals/rental_live.ex:942
+#: lib/square_web/live/rentals/rental_live.ex:966
 #, elixir-autogen, elixir-format
 msgid "Sequence enabled"
 msgstr "Urutan peringatan aktif"
@@ -8429,7 +8426,7 @@ msgstr "Sediakan agensi anda"
 msgid "Set your password"
 msgstr "Tetapkan kata laluan anda"
 
-#: lib/square_web/live/rentals/rental_live.ex:398
+#: lib/square_web/live/rentals/rental_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "Settle deposit"
 msgstr "Selesaikan deposit"
@@ -8437,8 +8434,7 @@ msgstr "Selesaikan deposit"
 #: lib/square_web/live/commissions/commission_live.ex:210
 #: lib/square_web/live/commissions/commission_live.ex:256
 #: lib/square_web/live/commissions/commission_live.ex:505
-#: lib/square_web/live/rentals/rental_live.ex:759
-#: lib/square_web/live/rentals/rental_live.ex:810
+#: lib/square_web/live/rentals/rental_live.ex:823
 #, elixir-autogen, elixir-format
 msgid "Settled"
 msgstr "Selesai dibayar"
@@ -8453,7 +8449,7 @@ msgstr "Kod persediaan"
 msgid "Setup code for %{email}"
 msgstr "Kod persediaan untuk %{email}"
 
-#: lib/square_web/live/search_live.ex:17
+#: lib/square_web/live/search_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Share a portal"
 msgstr "Kongsi portal"
@@ -8494,7 +8490,7 @@ msgstr "Berikan kod ini kepada ahli tersebut secara peribadi. Tiada e-mel dihant
 msgid "Shared files"
 msgstr "Fail dikongsi"
 
-#: lib/square_web/live/crm/enquiry_live.ex:413
+#: lib/square_web/live/crm/enquiry_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Shared shortlist"
 msgstr "Senarai pendek dikongsi"
@@ -8504,7 +8500,7 @@ msgstr "Senarai pendek dikongsi"
 msgid "Shared until %{date} · Shortlist changes appear automatically."
 msgstr "Dikongsi hingga %{date} · Perubahan senarai dipaparkan secara automatik."
 
-#: lib/square_web/live/crm/enquiry_live.ex:186
+#: lib/square_web/live/crm/enquiry_live.ex:190
 #, elixir-autogen, elixir-format
 msgid "Sharing stopped. The old link no longer works."
 msgstr "Perkongsian dihentikan. Pautan lama tidak lagi berfungsi."
@@ -8559,7 +8555,7 @@ msgstr "Senarai pendek berubah"
 msgid "Show all"
 msgstr "Tunjukkan semua"
 
-#: lib/square_web/live/inventory/public_live.ex:495
+#: lib/square_web/live/inventory/public_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Show all listings"
 msgstr "Lihat semua iklan"
@@ -8569,12 +8565,12 @@ msgstr "Lihat semua iklan"
 msgid "Show all messages"
 msgstr "Tunjukkan semua mesej"
 
-#: lib/square_web/live/today_live.ex:220
+#: lib/square_web/live/today_live.ex:228
 #, elixir-autogen, elixir-format
 msgid "Show all work"
 msgstr "Lihat semua tugas"
 
-#: lib/square_web/live/viewings/calendar_live.ex:560
+#: lib/square_web/live/viewings/calendar_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Show on calendar"
 msgstr "Lihat dalam kalendar"
@@ -8610,7 +8606,7 @@ msgstr "Log keluar"
 msgid "Signed agreement"
 msgstr "Perjanjian yang ditandatangani"
 
-#: lib/square_web/live/inventory/public_live.ex:637
+#: lib/square_web/live/inventory/public_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "Similar homes"
 msgstr "Rumah yang serupa"
@@ -8620,7 +8616,7 @@ msgstr "Rumah yang serupa"
 msgid "Simulate failure"
 msgstr "Simulasikan kegagalan"
 
-#: lib/square_web/live/rentals/rental_live.ex:734
+#: lib/square_web/live/rentals/rental_live.ex:747
 #, elixir-autogen, elixir-format
 msgid "Simulate reminders on %{dates}."
 msgstr "Simulasikan peringatan pada %{dates}."
@@ -8630,17 +8626,17 @@ msgstr "Simulasikan peringatan pada %{dates}."
 msgid "Simulate reply"
 msgstr "Simulasikan balasan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:659
+#: lib/square_web/live/viewings/calendar_live.ex:670
 #, elixir-autogen, elixir-format
 msgid "Simulated WhatsApp"
 msgstr "Simulasi WhatsApp"
 
-#: lib/square_web/live/rentals/rental_live.ex:939
+#: lib/square_web/live/rentals/rental_live.ex:963
 #, elixir-autogen, elixir-format
 msgid "Simulated WhatsApp reminders"
 msgstr "Peringatan WhatsApp simulasi"
 
-#: lib/square_web/live/rentals/rental_live.ex:1044
+#: lib/square_web/live/rentals/rental_live.ex:1068
 #, elixir-autogen, elixir-format
 msgid "Simulated contact history"
 msgstr "Sejarah komunikasi simulasi"
@@ -8650,7 +8646,7 @@ msgstr "Sejarah komunikasi simulasi"
 msgid "Simulated delivery only"
 msgstr "Penghantaran simulasi sahaja"
 
-#: lib/square_web/live/crm/contact_live.ex:305
+#: lib/square_web/live/crm/contact_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Simulated messages"
 msgstr "Mesej simulasi"
@@ -8672,19 +8668,19 @@ msgstr "Notis sewa simulasi ditujukan kepada %{name} selaku penyewa utama."
 
 #: lib/square_web/live/communications/message_live.ex:550
 #: lib/square_web/live/communications/message_live.ex:564
-#: lib/square_web/live/crm/contact_live.ex:315
+#: lib/square_web/live/crm/contact_live.ex:344
 #, elixir-autogen, elixir-format
 msgid "Simulated reply"
 msgstr "Balasan simulasi"
 
-#: lib/square_web/live/rentals/rental_live.ex:1010
+#: lib/square_web/live/rentals/rental_live.ex:1034
 #, elixir-autogen, elixir-format
 msgid "Simulated reply · %{reply}"
 msgstr "Balasan simulasi · %{reply}"
 
 #: lib/square_web/live/communications/message_live.ex:299
 #: lib/square_web/live/crm/components.ex:30
-#: lib/square_web/live/rentals/rental_live.ex:1001
+#: lib/square_web/live/rentals/rental_live.ex:1025
 #, elixir-autogen, elixir-format
 msgid "Simulated sent"
 msgstr "Penghantaran simulasi"
@@ -8705,15 +8701,15 @@ msgstr "Hasil simulasi direkodkan."
 msgid "Size (sq ft)"
 msgstr "Keluasan (kaki persegi)"
 
-#: lib/square_web/components/layouts.ex:65
+#: lib/square_web/components/layouts.ex:66
 #, elixir-autogen, elixir-format
 msgid "Skip to content"
 msgstr "Langkau ke kandungan"
 
 #: lib/square_web/live/communications/message_live.ex:300
 #: lib/square_web/live/crm/components.ex:32
-#: lib/square_web/live/rentals/rental_live.ex:318
-#: lib/square_web/live/viewings/calendar_live.ex:552
+#: lib/square_web/live/rentals/rental_live.ex:330
+#: lib/square_web/live/viewings/calendar_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Skipped"
 msgstr "Dilangkau"
@@ -8723,7 +8719,7 @@ msgstr "Dilangkau"
 msgid "Snooze 1 day"
 msgstr "Tangguh 1 hari"
 
-#: lib/square_web/live/today_live.ex:284
+#: lib/square_web/live/today_live.ex:292
 #, elixir-autogen, elixir-format
 msgid "Snooze one day"
 msgstr "Tangguh sehari"
@@ -8749,22 +8745,22 @@ msgstr "Sudah dijual"
 msgid "Sold and archived listings are read-only."
 msgstr "Iklan hartanah terjual dan iklan yang diarkibkan hanya boleh dibaca."
 
-#: lib/square_web/components/layouts.ex:189
+#: lib/square_web/components/layouts.ex:191
 #, elixir-autogen, elixir-format
 msgid "Something went wrong!"
 msgstr "Berlaku ralat."
 
-#: lib/square_web/live/inventory/public_live.ex:470
+#: lib/square_web/live/inventory/public_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "Sort by"
 msgstr "Susun"
 
-#: lib/square_web/live/inventory/public_live.ex:468
+#: lib/square_web/live/inventory/public_live.ex:470
 #, elixir-autogen, elixir-format
 msgid "Sort listings"
 msgstr "Susun iklan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:321
+#: lib/square_web/live/crm/enquiry_live.ex:364
 #, elixir-autogen, elixir-format
 msgid "Source"
 msgstr "Sumber"
@@ -8774,12 +8770,12 @@ msgstr "Sumber"
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/listing_live.ex:647
 #: lib/square_web/live/inventory/listing_live.ex:725
-#: lib/square_web/live/inventory/public_live.ex:402
+#: lib/square_web/live/inventory/public_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "Space"
 msgstr "Ruang"
 
-#: lib/square_web/live/search_live.ex:23
+#: lib/square_web/live/search_live.ex:24
 #, elixir-autogen, elixir-format
 msgid "Spreadsheet CSV and bulk changes"
 msgstr "Hamparan CSV dan perubahan pukal"
@@ -8790,7 +8786,7 @@ msgstr "Hamparan CSV dan perubahan pukal"
 msgid "Staff"
 msgstr "Kakitangan"
 
-#: lib/square_web/live/inventory/public_live.ex:279
+#: lib/square_web/live/inventory/public_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Staff access"
 msgstr "Akses staf"
@@ -8828,7 +8824,7 @@ msgstr "Kakitangan melaporkan kerosakan"
 msgid "Staff sign in"
 msgstr "Log masuk kakitangan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:520
+#: lib/square_web/live/crm/enquiry_live.ex:565
 #, elixir-autogen, elixir-format
 msgid "Stage"
 msgstr "Peringkat"
@@ -8853,12 +8849,12 @@ msgstr "Mula rekod bulanan"
 msgid "Start time"
 msgstr "Waktu mula"
 
-#: lib/square_web/live/viewings/calendar_live.ex:493
+#: lib/square_web/live/viewings/calendar_live.ex:506
 #, elixir-autogen, elixir-format
 msgid "Start time (MYT)"
 msgstr "Waktu mula (MYT)"
 
-#: lib/square_web/live/appointments/visit_live.ex:243
+#: lib/square_web/live/appointments/visit_live.ex:246
 #, elixir-autogen, elixir-format
 msgid "Start time in Malaysia"
 msgstr "Waktu mula di Malaysia"
@@ -8868,8 +8864,8 @@ msgstr "Waktu mula di Malaysia"
 msgid "Statement unavailable"
 msgstr "Penyata tidak tersedia"
 
-#: lib/square_web/live/rentals/rental_live.ex:782
-#: lib/square_web/live/rentals/rental_live.ex:797
+#: lib/square_web/live/rentals/rental_live.ex:795
+#: lib/square_web/live/rentals/rental_live.ex:810
 #, elixir-autogen, elixir-format
 msgid "Status"
 msgstr "Status"
@@ -8975,12 +8971,12 @@ msgstr "Sistem"
 msgid "Take photo"
 msgstr "Ambil foto"
 
-#: lib/square_web/live/inventory/public_live.ex:332
+#: lib/square_web/live/inventory/public_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Tap a heart to keep a home on this browser. Only available homes appear here."
 msgstr "Tekan ikon hati untuk menyimpan rumah di pelayar ini. Hanya rumah yang masih tersedia dipaparkan di sini."
 
-#: lib/square_web/live/crm/contact_live.ex:296
+#: lib/square_web/live/crm/contact_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "Tasks"
 msgstr "Tugas"
@@ -9010,22 +9006,22 @@ msgstr "Ahli pasukan"
 msgid "Team member unavailable."
 msgstr "Ahli pasukan tidak tersedia."
 
-#: lib/square_web/live/crm/enquiry_live.ex:555
+#: lib/square_web/live/crm/enquiry_live.ex:600
 #: lib/square_web/live/insights/inbox_live.ex:130
 #, elixir-autogen, elixir-format
 msgid "Team note"
 msgstr "Nota pasukan"
 
-#: lib/square_web/live/crm/contact_live.ex:229
-#: lib/square_web/live/crm/enquiry_live.ex:404
-#: lib/square_web/live/crm/enquiry_live.ex:506
+#: lib/square_web/live/crm/contact_live.ex:258
+#: lib/square_web/live/crm/enquiry_live.ex:451
+#: lib/square_web/live/crm/enquiry_live.ex:551
 #: lib/square_web/live/insights/inbox_live.ex:7
 #: lib/square_web/live/insights/inbox_live.ex:38
 #: lib/square_web/live/insights/inbox_live.ex:116
 #: lib/square_web/live/inventory/listing_live.ex:661
 #: lib/square_web/live/passport/passport_live.ex:214
-#: lib/square_web/live/rentals/rental_live.ex:430
-#: lib/square_web/live/viewings/calendar_live.ex:605
+#: lib/square_web/live/rentals/rental_live.ex:443
+#: lib/square_web/live/viewings/calendar_live.ex:616
 #, elixir-autogen, elixir-format
 msgid "Team notes"
 msgstr "Nota pasukan"
@@ -9037,7 +9033,7 @@ msgstr "Nota pasukan"
 msgid "Team tools"
 msgstr "Alat pasukan"
 
-#: lib/square_web/live/search_live.ex:21
+#: lib/square_web/live/search_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Team, access and roles"
 msgstr "Pasukan, akses dan peranan"
@@ -9062,13 +9058,13 @@ msgstr "Templat"
 msgid "Tenancies"
 msgstr "Sewaan"
 
-#: lib/square_web/live/rentals/rental_live.ex:637
+#: lib/square_web/live/rentals/rental_live.ex:650
 #, elixir-autogen, elixir-format
 msgid "Tenancies by expiry date · %{date}"
 msgstr "Sewaan mengikut tarikh tamat · %{date}"
 
 #: lib/square/activity.ex:180
-#: lib/square_web/live/crm/contact_live.ex:277
+#: lib/square_web/live/crm/contact_live.ex:306
 #, elixir-autogen, elixir-format
 msgid "Tenancy"
 msgstr "Sewaan"
@@ -9094,17 +9090,17 @@ msgstr "Sewaan tidak aktif"
 msgid "Tenancy or recipient changed"
 msgstr "Sewaan atau penerima berubah"
 
-#: lib/square_web/live/rentals/rental_live.ex:941
+#: lib/square_web/live/rentals/rental_live.ex:965
 #, elixir-autogen, elixir-format
 msgid "Tenancy paused"
 msgstr "Peringatan sewaan dijeda"
 
-#: lib/square_web/live/rentals/rental_live.ex:538
+#: lib/square_web/live/rentals/rental_live.ex:551
 #, elixir-autogen, elixir-format
 msgid "Tenancy renewal"
 msgstr "Pembaharuan sewaan"
 
-#: lib/square_web/live/rentals/rental_live.ex:1120
+#: lib/square_web/live/rentals/rental_live.ex:1144
 #, elixir-autogen, elixir-format
 msgid "Tenancy terms"
 msgstr "Syarat sewaan"
@@ -9129,13 +9125,13 @@ msgstr "Portal penyewa"
 msgid "Tenant reported repair"
 msgstr "Penyewa melaporkan kerosakan"
 
-#: lib/square_web/live/rentals/rental_live.ex:596
+#: lib/square_web/live/rentals/rental_live.ex:609
 #, elixir-autogen, elixir-format
 msgid "Tenant response"
 msgstr "Jawapan penyewa"
 
 #: lib/square_web/live/passport/passport_components.ex:114
-#: lib/square_web/live/rentals/rental_live.ex:1126
+#: lib/square_web/live/rentals/rental_live.ex:1150
 #, elixir-autogen, elixir-format
 msgid "Tenants"
 msgstr "Penyewa"
@@ -9146,13 +9142,13 @@ msgstr "Penyewa"
 msgid "Tenure"
 msgstr "Tempoh pegangan"
 
-#: lib/square_web/live/rentals/rental_live.ex:1129
+#: lib/square_web/live/rentals/rental_live.ex:1153
 #, elixir-autogen, elixir-format
 msgid "Term"
 msgstr "Tempoh"
 
-#: lib/square_web/live/rentals/rental_live.ex:647
 #: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:673
 #, elixir-autogen, elixir-format
 msgid "Term ends"
 msgstr "Tamat sewaan"
@@ -9177,7 +9173,7 @@ msgstr "PDF teks (lima halaman pertama), TXT, JPEG atau PNG · maksimum 5 MB"
 msgid "Text saved automatically. Reattach new photos if you leave."
 msgstr "Teks disimpan secara automatik. Jika keluar, tambah semula foto baharu."
 
-#: lib/square_web/live/today_live.ex:115
+#: lib/square_web/live/today_live.ex:122
 #, elixir-autogen, elixir-format
 msgid "That action is unavailable. Check the assignment and try again."
 msgstr "Tindakan ini tidak tersedia. Semak penugasan dan cuba lagi."
@@ -9222,7 +9218,7 @@ msgstr "Bilik ini sudah wujud. Pilih daripada senarai ruang."
 msgid "That saved search is no longer available."
 msgstr "Carian yang disimpan itu tidak lagi tersedia."
 
-#: lib/square_web/live/appointments/visit_live.ex:69
+#: lib/square_web/live/appointments/visit_live.ex:70
 #, elixir-autogen, elixir-format
 msgid "That time is no longer available. Choose another."
 msgstr "Waktu ini tidak lagi tersedia. Pilih waktu lain."
@@ -9252,12 +9248,12 @@ msgstr "Ejen dan pemilik boleh melihat laporan dan foto ini. Jangan sertakan mak
 msgid "The agent can now see your question."
 msgstr "Ejen kini boleh melihat soalan anda."
 
-#: lib/square_web/live/appointments/visit_live.ex:295
+#: lib/square_web/live/appointments/visit_live.ex:298
 #, elixir-autogen, elixir-format
 msgid "The agent confirms your time after you request it."
 msgstr "Ejen akan mengesahkan waktu selepas anda menghantar permintaan."
 
-#: lib/square_web/live/appointments/visit_live.ex:299
+#: lib/square_web/live/appointments/visit_live.ex:302
 #, elixir-autogen, elixir-format
 msgid "The agent needs to confirm your request. Check this page for updates."
 msgstr "Permintaan anda menunggu pengesahan ejen. Semak halaman ini untuk perkembangan terkini."
@@ -9282,7 +9278,7 @@ msgstr "Urus niaga berubah. Muat semula untuk menyemak syarat baharu."
 msgid "The enquiry or listing changed. Review it before continuing."
 msgstr "Pertanyaan atau iklan telah berubah. Semak dahulu sebelum meneruskan."
 
-#: lib/square_web/live/rentals/rental_live.ex:1148
+#: lib/square_web/live/rentals/rental_live.ex:1172
 #, elixir-autogen, elixir-format
 msgid "The first month was billed under the previous term."
 msgstr "Bulan pertama sudah dibilkan dalam tempoh terdahulu."
@@ -9307,7 +9303,7 @@ msgstr "Tarikh masuk mesti dalam tempoh sewaan."
 msgid "The new term must end on or after %{date}."
 msgstr "Tempoh baharu mesti berakhir pada atau selepas %{date}."
 
-#: lib/square/crm.ex:624
+#: lib/square/crm.ex:630
 #, elixir-autogen, elixir-format
 msgid "The original listing is no longer available. Offer another property."
 msgstr "Iklan asal tidak lagi tersedia. Tawarkan hartanah lain."
@@ -9362,7 +9358,7 @@ msgstr "Cadangan telah berubah. Semak syarat baharu dahulu."
 msgid "The proposed start date has passed. Review this tenancy before proceeding."
 msgstr "Tarikh mula yang dicadangkan telah berlalu. Semak sewaan ini dahulu."
 
-#: lib/square/viewings.ex:418
+#: lib/square/viewings.ex:427
 #, elixir-autogen, elixir-format
 msgid "The receiving agent has a conflict. Reschedule the viewing first."
 msgstr "Jadual ejen yang mengambil alih bertindih. Tukar waktu lawatan dahulu."
@@ -9447,7 +9443,7 @@ msgstr "Agensi ini sudah memulakan percubaan atau langganan."
 msgid "This agency is already set up."
 msgstr "Agensi ini sudah disediakan."
 
-#: lib/square/viewings.ex:347
+#: lib/square/viewings.ex:356
 #, elixir-autogen, elixir-format
 msgid "This appointment has changed. Check the latest details first."
 msgstr "Janji temu ini telah berubah. Semak butiran terkini dahulu."
@@ -9487,13 +9483,13 @@ msgstr "Draf ini tidak lagi tersedia."
 msgid "This enquiry already has a tenancy. Return to the enquiry to open it."
 msgstr "Pertanyaan ini sudah ada sewaan. Kembali ke pertanyaan untuk membukanya."
 
-#: lib/square/crm.ex:600
-#: lib/square/viewings.ex:88
+#: lib/square/crm.ex:606
+#: lib/square/viewings.ex:97
 #, elixir-autogen, elixir-format
 msgid "This enquiry is closed."
 msgstr "Pertanyaan ini telah ditutup."
 
-#: lib/square/rentals/ledger.ex:171
+#: lib/square/rentals/ledger.ex:173
 #, elixir-autogen, elixir-format
 msgid "This entry cannot be reversed again."
 msgstr "Catatan ini tidak boleh dibatalkan lagi."
@@ -9523,12 +9519,12 @@ msgstr "Pautan ini tidak tersedia"
 msgid "This link is unavailable. Check the contact's current assignment."
 msgstr "Pautan ini tidak tersedia. Semak siapa yang mengurus kenalan ini."
 
-#: lib/square/viewings.ex:93
+#: lib/square/viewings.ex:102
 #, elixir-autogen, elixir-format
 msgid "This listing has been withdrawn. Offer another property."
 msgstr "Iklan ini telah ditarik balik. Cadangkan hartanah lain."
 
-#: lib/square_web/live/inventory/public_live.ex:550
+#: lib/square_web/live/inventory/public_live.ex:555
 #: lib/square_web/live/stock/brochure_live.ex:63
 #, elixir-autogen, elixir-format
 msgid "This listing is no longer available."
@@ -9564,7 +9560,7 @@ msgstr "Nota ini telah dihantar."
 msgid "This owner statement is unavailable."
 msgstr "Penyata pemilik ini tidak tersedia."
 
-#: lib/square/rentals/ledger.ex:96
+#: lib/square/rentals/ledger.ex:98
 #, elixir-autogen, elixir-format
 msgid "This payment has already been submitted."
 msgstr "Bayaran ini sudah dihantar."
@@ -9585,7 +9581,7 @@ msgid "This payment was already submitted. Refresh the ledger to see the latest 
 msgstr "Bayaran ini sudah dihantar. Muat semula lejar untuk melihat catatan terkini."
 
 #: lib/square/crm.ex:407
-#: lib/square_web/live/crm/contact_live.ex:103
+#: lib/square_web/live/crm/contact_live.ex:117
 #, elixir-autogen, elixir-format
 msgid "This phone or email already appears on another record."
 msgstr "Telefon atau e-mel ini sudah ada dalam rekod lain."
@@ -9671,7 +9667,7 @@ msgstr "Langkah ini telah direkodkan atau tidak mengikut urutan."
 msgid "This template name already exists. Choose a new name."
 msgstr "Nama templat ini sudah digunakan. Pilih nama baharu."
 
-#: lib/square_web/live/appointments/visit_live.ex:191
+#: lib/square_web/live/appointments/visit_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "This viewing is unavailable"
 msgstr "Lawatan ini tidak tersedia"
@@ -9718,8 +9714,8 @@ msgstr "Belum ditetapkan"
 
 #: lib/square_web/components/layouts.ex:15
 #: lib/square_web/live/today_live.ex:18
-#: lib/square_web/live/today_live.ex:143
-#: lib/square_web/live/today_live.ex:154
+#: lib/square_web/live/today_live.ex:150
+#: lib/square_web/live/today_live.ex:161
 #, elixir-autogen, elixir-format
 msgid "Today"
 msgstr "Hari ini"
@@ -9796,7 +9792,7 @@ msgstr "Pindahkan pertanyaan ini berserta lawatan berkaitan kepada %{agent}?"
 msgid "Transfer work to"
 msgstr "Pindahkan kerja kepada"
 
-#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:9
 #, elixir-autogen, elixir-format
 msgid "Travel and calendar export"
 msgstr "Perjalanan dan eksport kalendar"
@@ -9821,12 +9817,12 @@ msgstr "Percubaan berlangsung hingga %{date}."
 msgid "Trial started."
 msgstr "Percubaan dimulakan."
 
-#: lib/square_web/live/search_live.ex:91
+#: lib/square_web/live/search_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "Try a name, property or action like “book” in the search bar."
 msgstr "Cari nama, hartanah atau tindakan seperti “tempah” dalam bar carian."
 
-#: lib/square_web/live/inventory/public_live.ex:380
+#: lib/square_web/live/inventory/public_live.ex:382
 #, elixir-autogen, elixir-format
 msgid "Try “2 bed condo under RM3,000”"
 msgstr "Cuba “kondo 2 bilik bawah RM3,000”"
@@ -9841,17 +9837,17 @@ msgstr "Sel"
 msgid "Tuesday"
 msgstr "Selasa"
 
-#: lib/square_web/live/inventory/public_live.ex:312
+#: lib/square_web/live/inventory/public_live.ex:314
 #, elixir-autogen, elixir-format
 msgid "Turn off alerts"
 msgstr "Matikan pemberitahuan"
 
-#: lib/square_web/live/inventory/public_live.ex:312
+#: lib/square_web/live/inventory/public_live.ex:314
 #, elixir-autogen, elixir-format
 msgid "Turn on alerts"
 msgstr "Hidupkan pemberitahuan"
 
-#: lib/square_web/live/inventory/public_live.ex:298
+#: lib/square_web/live/inventory/public_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "Turn on alerts for new matches here on this browser."
 msgstr "Hidupkan pemberitahuan di pelayar ini apabila ada rumah baharu yang sepadan."
@@ -9871,17 +9867,12 @@ msgstr "Akses kalendar tidak dapat diubah."
 msgid "Unable to save this note."
 msgstr "Nota ini gagal disimpan."
 
-#: lib/square_web/live/today_live.ex:9
-#, elixir-autogen, elixir-format
-msgid "Unanswered"
-msgstr "Belum dibalas"
-
 #: lib/square_web/live/crm/components.ex:6
 #, elixir-autogen, elixir-format
 msgid "Unassigned"
 msgstr "Belum ditugaskan"
 
-#: lib/square_web/live/inventory/public_live.ex:88
+#: lib/square_web/live/inventory/public_live.ex:89
 #, elixir-autogen, elixir-format
 msgid "Unavailable"
 msgstr "Tidak tersedia"
@@ -9922,7 +9913,7 @@ msgstr "Nyahsemat"
 msgid "Unprocessable Entity"
 msgstr "Data tidak dapat diproses"
 
-#: lib/square_web/components/layouts.ex:101
+#: lib/square_web/components/layouts.ex:102
 #, elixir-autogen, elixir-format
 msgid "Unread mentions"
 msgstr "Sebutan belum dibaca"
@@ -9942,7 +9933,7 @@ msgstr "Sehingga %{minutes} minit"
 msgid "Up to 8 MB"
 msgstr "Sehingga 8 MB"
 
-#: lib/square/discovery/filter.ex:21
+#: lib/square/discovery/filter.ex:35
 #, elixir-autogen, elixir-format
 msgid "Up to RM%{amount}"
 msgstr "Sehingga RM%{amount}"
@@ -9954,7 +9945,7 @@ msgid "Upcoming"
 msgstr "Akan datang"
 
 #: lib/square/portals.ex:246
-#: lib/square_web/live/rentals/rental_live.ex:328
+#: lib/square_web/live/rentals/rental_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Upcoming tenancy"
 msgstr "Sewaan akan datang"
@@ -10015,7 +10006,7 @@ msgstr "Gunakan domain seperti homes.example.com tanpa laluan atau port."
 msgid "Use a new description of up to 3,000 characters."
 msgstr "Masukkan penerangan baharu sehingga 3,000 aksara."
 
-#: lib/square/rentals/ledger.ex:107
+#: lib/square/rentals/ledger.ex:109
 #, elixir-autogen, elixir-format
 msgid "Use a payment date no later than today."
 msgstr "Tarikh bayaran tidak boleh selepas hari ini."
@@ -10110,7 +10101,7 @@ msgstr "Pautan video"
 msgid "View %{title}"
 msgstr "Lihat %{title}"
 
-#: lib/square/viewings.ex:180
+#: lib/square/viewings.ex:189
 #, elixir-autogen, elixir-format
 msgid "View appointment"
 msgstr "Lihat janji temu"
@@ -10120,7 +10111,7 @@ msgstr "Lihat janji temu"
 msgid "View assigned listings"
 msgstr "Lihat iklan yang ditugaskan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:585
+#: lib/square_web/live/crm/enquiry_live.ex:630
 #, elixir-autogen, elixir-format
 msgid "View commission"
 msgstr "Lihat komisen"
@@ -10171,7 +10162,7 @@ msgstr "Lihat foto atau tempah lawatan"
 msgid "View properties, rent statements and shared files. Review repair quotes."
 msgstr "Lihat hartanah, penyata sewa dan fail yang dikongsi. Semak sebut harga pembaikan."
 
-#: lib/square_web/live/crm/contact_live.ex:271
+#: lib/square_web/live/crm/contact_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "View rent statement →"
 msgstr "Lihat penyata sewa →"
@@ -10198,46 +10189,46 @@ msgstr "Lihat laman web"
 #: lib/square_web/live/appointments/visit_live.ex:18
 #: lib/square_web/live/discovery/components.ex:58
 #: lib/square_web/live/viewings/calendar_live.ex:282
-#: lib/square_web/live/viewings/calendar_live.ex:559
+#: lib/square_web/live/viewings/calendar_live.ex:570
 #, elixir-autogen, elixir-format
 msgid "Viewing"
 msgstr "Lawatan"
 
 #: lib/square/activity.ex:64
 #: lib/square/communications.ex:49
-#: lib/square/viewings.ex:356
-#: lib/square_web/live/appointments/visit_live.ex:178
+#: lib/square/viewings.ex:365
+#: lib/square_web/live/appointments/visit_live.ex:179
 #, elixir-autogen, elixir-format
 msgid "Viewing cancelled"
 msgstr "Lawatan dibatalkan"
 
 #: lib/square/activity.ex:66
 #: lib/square/communications.ex:50
-#: lib/square/viewings.ex:353
+#: lib/square/viewings.ex:362
 #, elixir-autogen, elixir-format
 msgid "Viewing completed"
 msgstr "Lawatan selesai"
 
 #: lib/square/activity.ex:63
 #: lib/square/communications.ex:51
-#: lib/square/viewings.ex:355
-#: lib/square_web/live/appointments/visit_live.ex:177
+#: lib/square/viewings.ex:364
+#: lib/square_web/live/appointments/visit_live.ex:178
 #, elixir-autogen, elixir-format
 msgid "Viewing confirmed"
 msgstr "Lawatan disahkan"
 
-#: lib/square_web/live/viewings/calendar_live.ex:492
+#: lib/square_web/live/viewings/calendar_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "Viewing date"
 msgstr "Tarikh lawatan"
 
 #: lib/square/communications.ex:45
-#: lib/square/viewings.ex:482
+#: lib/square/viewings.ex:491
 #, elixir-autogen, elixir-format
 msgid "Viewing has already started"
 msgstr "Lawatan telah bermula"
 
-#: lib/square_web/live/viewings/calendar_live.ex:653
+#: lib/square_web/live/viewings/calendar_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Viewing history"
 msgstr "Sejarah lawatan"
@@ -10248,7 +10239,7 @@ msgid "Viewing hours start at 9 am and end at 6 pm. Change them when editing a d
 msgstr "Waktu lawatan ialah 9 pagi hingga 6 petang. Anda boleh mengubahnya semasa menyunting draf."
 
 #: lib/square/communications.ex:53
-#: lib/square/viewings.ex:354
+#: lib/square/viewings.ex:363
 #, elixir-autogen, elixir-format
 msgid "Viewing no-show"
 msgstr "Pelanggan tidak hadir"
@@ -10263,7 +10254,7 @@ msgstr "Notis lawatan"
 msgid "Viewing on %{date} ended without a recorded outcome."
 msgstr "Lawatan pada %{date} telah tamat tetapi hasilnya belum direkodkan."
 
-#: lib/square_web/live/today_live.ex:331
+#: lib/square_web/live/today_live.ex:339
 #, elixir-autogen, elixir-format
 msgid "Viewing outcomes"
 msgstr "Hasil lawatan"
@@ -10279,29 +10270,29 @@ msgstr "Kebenaran notis lawatan ditarik balik"
 msgid "Viewing proposed"
 msgstr "Lawatan dicadangkan"
 
-#: lib/square_web/live/appointments/visit_live.ex:176
+#: lib/square_web/live/appointments/visit_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "Viewing requested"
 msgstr "Permintaan lawatan diterima"
 
 #: lib/square/activity.ex:65
 #: lib/square/communications.ex:52
-#: lib/square/viewings.ex:352
+#: lib/square/viewings.ex:361
 #, elixir-autogen, elixir-format
 msgid "Viewing rescheduled"
 msgstr "Lawatan dijadualkan semula"
 
-#: lib/square_web/live/appointments/visit_live.ex:179
+#: lib/square_web/live/appointments/visit_live.ex:180
 #, elixir-autogen, elixir-format
 msgid "Viewing time has passed"
 msgstr "Waktu lawatan telah berlalu"
 
-#: lib/square_web/live/appointments/visit_live.ex:83
+#: lib/square_web/live/appointments/visit_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Viewing · %{title}"
 msgstr "Lawatan · %{title}"
 
-#: lib/square_web/live/crm/components.ex:115
+#: lib/square_web/live/crm/components.ex:133
 #: lib/square_web/live/today_live.ex:10
 #: lib/square_web/live/viewings/calendar_live.ex:11
 #, elixir-autogen, elixir-format
@@ -10368,12 +10359,12 @@ msgstr "Gudang"
 msgid "Watch video"
 msgstr "Tonton video"
 
-#: lib/square_web/components/layouts.ex:174
+#: lib/square_web/components/layouts.ex:176
 #, elixir-autogen, elixir-format
 msgid "We can't find the internet"
 msgstr "Sambungan terputus"
 
-#: lib/square_web/live/appointments/visit_live.ex:169
+#: lib/square_web/live/appointments/visit_live.ex:170
 #, elixir-autogen, elixir-format
 msgid "We couldn't save this request. Please choose another time."
 msgstr "Permintaan ini tidak dapat disimpan. Sila pilih waktu lain."
@@ -10426,13 +10417,13 @@ msgstr "Apa yang perlu diisi dalam setiap lajur?"
 msgid "What needs fixing?"
 msgstr "Apa yang perlu dibaiki?"
 
-#: lib/square_web/live/crm/enquiry_live.ex:556
+#: lib/square_web/live/crm/enquiry_live.ex:601
 #: lib/square_web/live/insights/inbox_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "What should a colleague know?"
 msgstr "Apa yang rakan sekerja perlu tahu?"
 
-#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:11
 #, elixir-autogen, elixir-format
 msgid "WhatsApp campaigns and permissions"
 msgstr "Kempen dan kebenaran WhatsApp"
@@ -10457,7 +10448,7 @@ msgstr "Nombor WhatsApp tiada atau tidak sah"
 msgid "WhatsApp permissions"
 msgstr "Kebenaran WhatsApp"
 
-#: lib/square_web/live/inventory/public_live.ex:624
+#: lib/square_web/live/inventory/public_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "When could I view this property?"
 msgstr "Bilakah saya boleh melawat hartanah ini?"
@@ -10472,10 +10463,10 @@ msgstr "Siapa yang bercuti?"
 msgid "Who's covering?"
 msgstr "Siapa yang menggantikan?"
 
-#: lib/square/discovery/filter.ex:26
+#: lib/square/discovery/filter.ex:40
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/home_components.ex:50
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Whole home"
 msgstr "Seluruh rumah"
@@ -10514,7 +10505,7 @@ msgstr "Tarik balik"
 msgid "Withdraw the existing public listing for this space and transaction first."
 msgstr "Tarik balik iklan awam sedia ada bagi ruang dan urus niaga ini dahulu."
 
-#: lib/square_web/live/rentals/rental_live.ex:572
+#: lib/square_web/live/rentals/rental_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Withdraw this unsigned offer to revise the terms?"
 msgstr "Tarik balik tawaran yang belum ditandatangani untuk menyemak semula syarat?"
@@ -10560,7 +10551,7 @@ msgstr "Kerja siap pada %{date}"
 msgid "Work included"
 msgstr "Skop kerja"
 
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Work item"
 msgstr "Tugas"
@@ -10570,28 +10561,28 @@ msgstr "Tugas"
 msgid "Work stays with the colleague after leave."
 msgstr "Rakan sekerja itu akan terus mengendalikan kerja ini selepas cuti."
 
-#: lib/square_web/live/today_live.ex:154
+#: lib/square_web/live/today_live.ex:161
 #, elixir-autogen, elixir-format
 msgid "Workload"
 msgstr "Beban kerja"
 
-#: lib/square_web/live/today_live.ex:181
+#: lib/square_web/live/today_live.ex:188
 #, elixir-autogen, elixir-format
 msgid "Workload date"
 msgstr "Tarikh tugasan"
 
-#: lib/square_web/components/layouts.ex:80
-#: lib/square_web/components/layouts.ex:83
+#: lib/square_web/components/layouts.ex:81
+#: lib/square_web/components/layouts.ex:84
 #, elixir-autogen, elixir-format
 msgid "Workspace"
 msgstr "Ruang kerja"
 
-#: lib/square_web/live/today_live.ex:322
+#: lib/square_web/live/today_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Worth a look"
 msgstr "Untuk perhatian"
 
-#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:11
 #, elixir-autogen, elixir-format
 msgid "Write a message"
 msgstr "Tulis mesej"
@@ -10660,8 +10651,8 @@ msgid "Your manager has not set the commission yet."
 msgstr "Pengurus anda belum menetapkan komisen."
 
 #: lib/square_web/controllers/role_html.ex:33
-#: lib/square_web/live/appointments/visit_live.ex:252
-#: lib/square_web/live/inventory/public_live.ex:586
+#: lib/square_web/live/appointments/visit_live.ex:255
+#: lib/square_web/live/inventory/public_live.ex:596
 #, elixir-autogen, elixir-format
 msgid "Your name"
 msgstr "Nama anda"
@@ -10677,7 +10668,7 @@ msgstr "Soalan anda untuk ejen"
 msgid "Your shortlist"
 msgstr "Senarai pendek anda"
 
-#: lib/square_web/live/appointments/visit_live.ex:166
+#: lib/square_web/live/appointments/visit_live.ex:167
 #, elixir-autogen, elixir-format
 msgid "Your viewing changed. Check the current time before trying again."
 msgstr "Waktu lawatan anda telah berubah. Semak waktu terkini sebelum mencuba lagi."
@@ -10687,7 +10678,7 @@ msgstr "Waktu lawatan anda telah berubah. Semak waktu terkini sebelum mencuba la
 msgid "You’ll be the first manager. You can invite your team next."
 msgstr "Anda akan menjadi pengurus pertama. Selepas ini, anda boleh menjemput pasukan anda."
 
-#: lib/square_web/live/today_live.ex:316
+#: lib/square_web/live/today_live.ex:324
 #, elixir-autogen, elixir-format
 msgid "You’re caught up."
 msgstr "Semua tugas selesai."
@@ -10748,12 +10739,12 @@ msgstr "minggu"
 msgid "year"
 msgstr "tahun"
 
-#: lib/square_web/live/today_live.ex:309
+#: lib/square_web/live/today_live.ex:317
 #, elixir-autogen, elixir-format
 msgid "“%{title}” is a draft. Publish it to start receiving enquiries."
 msgstr "“%{title}” masih draf. Terbitkan untuk menerima pertanyaan."
 
-#: lib/square_web/live/rentals/rental_live.ex:342
+#: lib/square_web/live/rentals/rental_live.ex:354
 #, elixir-autogen, elixir-format
 msgid "← All rentals"
 msgstr "← Semua sewaan"
@@ -10778,13 +10769,13 @@ msgstr "%{amount} sebulan mulai %{date}"
 msgid "%{amount} paid in full"
 msgstr "%{amount} dibayar sepenuhnya"
 
-#: lib/square_web/live/rentals/rental_live.ex:801
+#: lib/square_web/live/rentals/rental_live.ex:814
 #, elixir-autogen, elixir-format
 msgid "%{count} day late"
 msgid_plural "%{count} days late"
 msgstr[0] "Lewat %{count} hari"
 
-#: lib/square_web/live/rentals/rental_live.ex:661
+#: lib/square_web/live/rentals/rental_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "%{days}-day renewal · %{count} day left"
 msgid_plural "%{days}-day renewal · %{count} days left"
@@ -10820,7 +10811,7 @@ msgstr "Akses selama 7 hari"
 msgid "Activated"
 msgstr "Diaktifkan"
 
-#: lib/square_web/live/rentals/rental_live.ex:313
+#: lib/square_web/live/rentals/rental_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "Active tenancy"
 msgstr "Sewaan aktif"
@@ -11296,7 +11287,7 @@ msgstr "Pautan senarai pendek diganti"
 msgid "Restored demo access"
 msgstr "Akses percubaan dipulihkan"
 
-#: lib/square_web/live/rentals/rental_live.ex:1079
+#: lib/square_web/live/rentals/rental_live.ex:1103
 #, elixir-autogen, elixir-format
 msgid "Resume after %{count} day if unpaid. Any tenancy pause still applies."
 msgid_plural "Resume after %{count} days if unpaid. Any tenancy pause still applies."
@@ -11327,7 +11318,7 @@ msgstr "Semak selepas %{date}"
 msgid "Review complete"
 msgstr "Semakan selesai"
 
-#: lib/square_web/live/rentals/rental_live.ex:960
+#: lib/square_web/live/rentals/rental_live.ex:984
 #, elixir-autogen, elixir-format
 msgid "Review completed %{date}. Reminders repeat every %{count} day."
 msgid_plural "Review completed %{date}. Reminders repeat every %{count} days."
@@ -11419,7 +11410,7 @@ msgstr "Sewaan diaktifkan"
 msgid "Tenant added"
 msgstr "Penyewa ditambah"
 
-#: lib/square_web/live/rentals/rental_live.ex:820
+#: lib/square_web/live/rentals/rental_live.ex:833
 #, elixir-autogen, elixir-format
 msgid "The next charge opens %{count} day before its due date, through %{date}."
 msgid_plural "The next charge opens %{count} days before its due date, through %{date}."
@@ -11685,7 +11676,7 @@ msgstr "Alihkan pin ke %{name}"
 msgid "Add a town, state or postcode to narrow the match, or place the pin on the map."
 msgstr "Masukkan bandar, negeri atau poskod untuk memperincikan carian, atau letakkan pin pada peta."
 
-#: lib/square_web/components/layouts.ex:148
+#: lib/square_web/components/layouts.ex:150
 #, elixir-autogen, elixir-format
 msgid "Malaysia"
 msgstr "Malaysia"
@@ -11715,7 +11706,7 @@ msgstr "Kembali ke kenalan"
 msgid "Copy reply"
 msgstr "Salin balasan"
 
-#: lib/square_web/live/crm/enquiry_live.ex:472
+#: lib/square_web/live/crm/enquiry_live.ex:517
 #, elixir-autogen, elixir-format
 msgid "Copy the reply and send it from your own app."
 msgstr "Salin balasan dan hantar melalui aplikasi anda."
@@ -11725,7 +11716,7 @@ msgstr "Salin balasan dan hantar melalui aplikasi anda."
 msgid "Copy this reply into WhatsApp or email and send it there. Saving a draft keeps it private."
 msgstr "Salin balasan ini ke WhatsApp atau e-mel dan hantar dari sana. Hanya anda boleh melihat draf yang disimpan."
 
-#: lib/square_web/live/crm/contact_live.ex:212
+#: lib/square_web/live/crm/contact_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "Create marketing message"
 msgstr "Tulis mesej pemasaran"
@@ -11735,7 +11726,7 @@ msgstr "Tulis mesej pemasaran"
 msgid "Customer preferences updated"
 msgstr "Keutamaan pelanggan dikemas kini"
 
-#: lib/square_web/live/crm/enquiry_live.ex:237
+#: lib/square_web/live/crm/enquiry_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "Enquiry saved. No message sent."
 msgstr "Pertanyaan disimpan. Tiada mesej dihantar."
@@ -11746,7 +11737,7 @@ msgid "Have you sent the reply yourself? This will mark the enquiry as Contacted
 msgstr "Sudahkah anda menghantar balasan sendiri? Pertanyaan ini akan ditandakan sebagai Telah dihubungi."
 
 #: lib/square/activity.ex:10
-#: lib/square_web/live/crm/enquiry_live.ex:504
+#: lib/square_web/live/crm/enquiry_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Internal update"
 msgstr "Kemas kini dalaman"
@@ -11756,7 +11747,7 @@ msgstr "Kemas kini dalaman"
 msgid "Mark as replied"
 msgstr "Tandakan sudah dibalas"
 
-#: lib/square_web/live/crm/enquiry_live.ex:533
+#: lib/square_web/live/crm/enquiry_live.ex:578
 #, elixir-autogen, elixir-format
 msgid "Next task"
 msgstr "Tugas seterusnya"
@@ -11766,12 +11757,12 @@ msgstr "Tugas seterusnya"
 msgid "Next task updated"
 msgstr "Tugas seterusnya dikemas kini"
 
-#: lib/square_web/live/crm/enquiry_live.ex:236
+#: lib/square_web/live/crm/enquiry_live.ex:240
 #, elixir-autogen, elixir-format
 msgid "No changes to save."
 msgstr "Tiada perubahan untuk disimpan."
 
-#: lib/square_web/live/crm/enquiry_live.ex:566
+#: lib/square_web/live/crm/enquiry_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Only your team can see these changes."
 msgstr "Hanya pasukan anda boleh melihat perubahan ini."
@@ -11786,17 +11777,102 @@ msgstr "Balasan direkodkan secara manual"
 msgid "Reply recorded. Enquiry moved to Contacted."
 msgstr "Balasan direkodkan. Status pertanyaan kini Telah dihubungi."
 
-#: lib/square_web/live/crm/enquiry_live.ex:563
+#: lib/square_web/live/crm/enquiry_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "Save internal update"
 msgstr "Simpan kemas kini dalaman"
 
-#: lib/square_web/live/crm/enquiry_live.ex:235
+#: lib/square_web/live/crm/enquiry_live.ex:239
 #, elixir-autogen, elixir-format
 msgid "Team note saved. No message sent."
 msgstr "Nota pasukan disimpan. Tiada mesej dihantar."
 
-#: lib/square/crm.ex:604
+#: lib/square/crm.ex:610
 #, elixir-autogen, elixir-format
 msgid "This enquiry has already moved on."
 msgstr "Peringkat pertanyaan ini telah berubah."
+
+#: lib/square_web/live/rentals/rental_live.ex:227
+#, elixir-autogen, elixir-format
+msgid "%{paid} recorded. %{due} still due."
+msgstr "%{paid} direkodkan. Baki perlu dibayar %{due}."
+
+#: lib/square_web/live/rentals/rental_live.ex:226
+#, elixir-autogen, elixir-format
+msgid "%{paid} recorded. No rent due now."
+msgstr "%{paid} direkodkan. Tiada baki sewa perlu dibayar sekarang."
+
+#: lib/square_web/live/today_live.ex:139
+#, elixir-autogen, elixir-format
+msgid "Charges due"
+msgstr "Bil sewa perlu dibayar"
+
+#: lib/square_web/live/today_live.ex:7
+#, elixir-autogen, elixir-format
+msgid "Charges due today"
+msgstr "Bil sewa hari ini"
+
+#: lib/square_web/live/today_live.ex:322
+#, elixir-autogen, elixir-format
+msgid "Clear filters"
+msgstr "Kosongkan penapis"
+
+#: lib/square_web/live/search_live.ex:86
+#, elixir-autogen, elixir-format
+msgid "Clear search"
+msgstr "Kosongkan carian"
+
+#: lib/square_web/live/viewings/calendar_live.ex:517
+#, elixir-autogen, elixir-format
+msgid "Customer availability"
+msgstr "Waktu lapang pelanggan"
+
+#: lib/square_web/live/viewings/calendar_live.ex:509
+#, elixir-autogen, elixir-format
+msgid "Duration (min)"
+msgstr "Tempoh (min)"
+
+#: lib/square_web/live/viewings/calendar_live.ex:130
+#, elixir-autogen, elixir-format
+msgid "Main entrance"
+msgstr "Pintu masuk utama"
+
+#: lib/square_web/live/crm/enquiry_live.ex:336
+#, elixir-autogen, elixir-format
+msgid "Name"
+msgstr "Nama"
+
+#: lib/square_web/live/crm/enquiry_live.ex:385
+#, elixir-autogen, elixir-format
+msgid "Save enquiry and choose time"
+msgstr "Simpan pertanyaan dan pilih waktu"
+
+#: lib/square_web/live/today_live.ex:109
+#, elixir-autogen, elixir-format
+msgid "Snoozed until %{date}."
+msgstr "Ditunda hingga %{date}."
+
+#: lib/square_web/live/today_live.ex:110
+#, elixir-autogen, elixir-format
+msgid "Task assigned to %{name}."
+msgstr "Tugas diberikan kepada %{name}."
+
+#: lib/square_web/live/today_live.ex:108
+#, elixir-autogen, elixir-format
+msgid "Task completed."
+msgstr "Tugas selesai."
+
+#: lib/square_web/live/today_live.ex:9
+#, elixir-autogen, elixir-format
+msgid "Unanswered enquiries"
+msgstr "Pertanyaan belum dijawab"
+
+#: lib/square_web/live/viewings/calendar_live.ex:520
+#, elixir-autogen, elixir-format
+msgid "Until"
+msgstr "Hingga"
+
+#: lib/square_web/live/rentals/rental_live.ex:857
+#, elixir-autogen, elixir-format
+msgid "Use %{amount} due"
+msgstr "Isikan baki %{amount}"

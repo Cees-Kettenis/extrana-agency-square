@@ -14,6 +14,20 @@ defmodule Square.Discovery.Filter do
     |> then(fn f -> if f["near"], do: f, else: Map.delete(f, "minutes") end)
   end
 
+  # Carry only public navigation state through viewing requests.
+  def return_query(%{"from" => "saved"}), do: %{"from" => "saved"}
+
+  def return_query(params) do
+    filters = criteria(params)
+
+    if params["map"] == "1" or Map.has_key?(filters, "near") do
+      query = Map.put(filters, "map", "1")
+      if id = Square.Dashboard.id(params["at"]), do: Map.put(query, "at", id), else: query
+    else
+      filters
+    end
+  end
+
   def label(criteria) do
     for key <- @fields, value = criteria[key], key != "sort" do
       case key do

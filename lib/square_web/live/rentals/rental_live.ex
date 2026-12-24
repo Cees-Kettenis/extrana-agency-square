@@ -217,8 +217,20 @@ defmodule SquareWeb.RentalLive do
       end
 
     case result do
-      {:ok, _} -> respond(assign(socket, :payment, nil), result, t("Payment recorded."))
-      _ -> respond(socket, result, "")
+      {:ok, payment} ->
+        socket = socket |> assign(:payment, nil) |> clear_flash() |> refresh()
+        paid = Money.format(payment.amount)
+
+        message =
+          case Ledger.due_now(socket.assigns.ledger.totals) do
+            0 -> t("%{paid} recorded. No rent due now.", paid: paid)
+            due -> t("%{paid} recorded. %{due} still due.", paid: paid, due: Money.format(due))
+          end
+
+        {:noreply, put_flash(socket, :info, message)}
+
+      _ ->
+        respond(socket, result, "")
     end
   end
 
@@ -374,6 +386,7 @@ defmodule SquareWeb.RentalLive do
             <.payment_form
               :if={@outstanding != []}
               outstanding={@outstanding}
+              due_now={Ledger.due_now(@ledger.totals)}
               payment={@payment}
               today={@today}
             />
@@ -756,7 +769,7 @@ defmodule SquareWeb.RentalLive do
           overdue: t("Overdue"),
           due: t("Due today"),
           future: t("Future rent"),
-          settled: t("Settled")
+          settled: t("Rent received")
         ]
       }>
         <dt>{label}</dt>
@@ -831,8 +844,19 @@ defmodule SquareWeb.RentalLive do
   defp payment_form(assigns) do
     ~H"""
     <section class="panel stack" id={"rent-form-#{@payment[:request_id].value}"}>
-      <h2>{t("Record payment")}</h2>
       <.form for={@payment} id="rent-payment" phx-submit="pay" class="stack">
+        <div class="page-head">
+          <h2>{t("Record payment")}</h2>
+          <button
+            :if={@due_now > 0}
+            id="use-rent-due"
+            type="button"
+            data-amount={Money.input(@due_now)}
+            phx-click={JS.dispatch("square:fill-rent")}
+          >
+            {t("Use %{amount} due", amount: Money.format(@due_now))}
+          </button>
+        </div>
         <.input field={@payment[:request_id]} type="hidden" />
         <div class="grid rent-fields">
           <.input

@@ -109,6 +109,18 @@ defmodule Square.DiscoveryTest do
     assert {:error, _} = Filter.apply_to(all, %{"min" => "1200", "max" => "500"})
   end
 
+  test "a viewing request keeps the route back to saved homes or filtered listings", %{conn: conn} do
+    {:ok, home, _} = live(conn, "/homes/401?from=saved")
+    assert has_element?(home, "#book-visit[href='/visit/401?from=saved']")
+    {:ok, visit, _} = live(conn, "/visit/401?from=saved")
+    assert has_element?(visit, ".visit-home a[href='/homes/401?from=saved']")
+    {:ok, filtered, _} = live(conn, "/visit/401?transaction=rent&token=ignore")
+    assert has_element?(filtered, ".visit-home a[href='/homes/401?transaction=rent']")
+
+    assert Filter.return_query(%{"at" => "401", "map" => "1", "receipt" => "ignore"}) ==
+             %{"at" => 401, "map" => "1"}
+  end
+
   test "costs recalculate exactly, only on monthly rentals and never modify the enquiry", %{
     conn: conn
   } do

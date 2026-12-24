@@ -36,14 +36,17 @@ defmodule Square.Scenarios.WorkspaceTest do
     task = Tasks.lookup(s, "owner:102")
     {:ok, view, _} = live(conn, "/today?kind=follow_up")
     view |> form("#assign-#{task.id}", %{agent_id: "3"}) |> render_submit()
+    assert has_element?(view, "#flash-info", "Mei Wong")
     assert CRM.assigned_contact(Scope.demo(3), 102).agent_id == 3
     refute CRM.assigned_contact(Scope.demo(2), 102)
     assert {:error, _} = Tasks.change(Scope.demo(3), task.id, {:assign, 2})
     view |> element("#task-#{task.id} [phx-value-action=snooze]") |> render_click()
+    assert has_element?(view, "#flash-info", "05 May 2027")
     assert CRM.contact(s, 102).follow_up == ~D[2027-05-05]
     refute has_element?(view, "#task-#{task.id}")
     assert {:ok, _} = Demo.advance(s, 1)
     view |> element("#task-#{task.id} [phx-value-action=complete]") |> render_click()
+    assert has_element?(view, "#flash-info", "Task completed")
     assert Tasks.lookup(s, task.key).status == "done"
     refute CRM.contact(s, 102).follow_up
   end

@@ -15,12 +15,25 @@ defmodule SquareWeb.ContactLive do
 
   def refresh(%{assigns: %{live_action: :index, current_scope: s, params: p}} = socket) do
     socket = assign(socket, :agents, agents(s))
-    role = p["role"] || "all"
+    role = if p["role"] in CRM.roles(), do: p["role"], else: "all"
+    locked_roles = if p["from"] in ["owners", "listing"], do: ["owner"], else: []
     people = CRM.directory(s) |> Enum.filter(&(role == "all" or role in &1.roles))
-    data = %{"agent_id" => s.actor_id, "roles" => [role]}
+    selected = Enum.filter(CRM.roles(), &(&1 == role or &1 in locked_roles))
+    data = %{"agent_id" => s.actor_id, "roles" => selected}
 
     socket
-    |> assign(person: nil, filter: role, form: to_form(data, as: :contact))
+    |> assign(
+      person: nil,
+      filter: role,
+      locked_roles: locked_roles,
+      page_title:
+        cond do
+          !p["new"] -> t("Contacts")
+          locked_roles != [] -> t("Add property owner")
+          true -> t("New contact")
+        end,
+      form: to_form(data, as: :contact)
+    )
     |> stream(:people, people, reset: true)
   end
 
@@ -29,7 +42,7 @@ defmodule SquareWeb.ContactLive do
 
     case CRM.assigned_contact(s, p["id"]) do
       nil ->
-        assign(socket, person: nil)
+        assign(socket, person: nil, locked_roles: [])
 
       c ->
         can_edit = Scope.allowed?(s, c.agent_id)
@@ -50,6 +63,7 @@ defmodule SquareWeb.ContactLive do
 
         assign(socket,
           person: c,
+          locked_roles: c.roles,
           can_edit: can_edit,
           page_title: c.name,
           form: to_form(data, as: :contact),
@@ -66,8 +80,8 @@ defmodule SquareWeb.ContactLive do
   end
 
   def handle_event("save", %{"contact" => attrs}, socket) do
-    %{current_scope: s, params: p} = socket.assigns
-    roles = Enum.filter(CRM.roles(), &(attrs["role_" <> &1] == "true"))
+    %{current_scope: s, params: p, locked_roles: locked_roles} = socket.assigns
+    roles = Enum.filter(CRM.roles(), &(&1 in locked_roles or attrs["role_" <> &1] == "true"))
     attrs = Map.put(attrs, "roles", roles)
 
     result =
@@ -124,6 +138,12 @@ defmodule SquareWeb.ContactLive do
     end
   end
 
+  defp cancel_path(%{"from" => "enquiry"}, _), do: "/enquiries?new=1"
+  defp cancel_path(%{"from" => "listing"}, _), do: "/listings/new"
+  defp cancel_path(%{"from" => "owners", "stage" => stage}, _), do: ~p"/owners?stage=#{stage}"
+  defp cancel_path(_, "all"), do: "/contacts"
+  defp cancel_path(_, role), do: ~p"/contacts?role=#{role}"
+
   def render(assigns) do
     ~H"""
     <Layouts.app flash={@flash} current_scope={@current_scope} active="contacts">
@@ -131,10 +151,20 @@ defmodule SquareWeb.ContactLive do
         <%= cond do %>
           <% @live_action == :index -> %>
             <div class="page-head">
-              <h1>{t("Contacts")}</h1>
-              <.link :if={!@params["new"]} class="button primary" patch="/contacts?new=1">{t(
-                "New contact"
+              <h1>{@page_title}</h1>
+              <.link :if={@params["new"]} id="cancel-contact" navigate={cancel_path(@params, @filter)}>{t(
+                "Cancel"
               )}</.link>
+              <.link
+                :if={!@params["new"]}
+                id="new-contact"
+                class="button primary"
+                patch={
+                  if @filter == "all",
+                    do: "/contacts?new=1",
+                    else: ~p"/contacts?new=1&role=#{@filter}"
+                }
+              >{t("New contact")}</.link>
             </div>
             <.editor
               :if={@params["new"]}
@@ -142,13 +172,7 @@ defmodule SquareWeb.ContactLive do
               scope={@current_scope}
               agents={@agents}
               origin={@params["from"]}
-              cancel={
-                Map.get(
-                  %{"enquiry" => "/enquiries?new=1", "listing" => "/listings/new"},
-                  @params["from"],
-                  "/contacts"
-                )
-              }
+              locked_roles={@locked_roles}
             />
             <div :if={!@params["new"]} class="crm-tabs" aria-label={t("Filter by role")}>
               <.link
@@ -173,20 +197,27 @@ defmodule SquareWeb.ContactLive do
               >
                 <strong>{c.name}</strong>
                 <div><span :for={role <- c.roles} class="badge">{label(role)}</span></div>
-                <span>{agent(@agents, c.agent_id)}</span>
-                <div>{c.phone}<small>{c.email}</small></div>
+                <span class="contact-agent">{t("Assigned to %{agent}",
+                  agent: agent(@agents, c.agent_id)
+                )}</span>
+                <div class="contact-address">
+                  <span :if={c.phone}>{c.phone}</span><small :if={c.email}>{c.email}</small>
+                </div>
               </.link>
             </div>
           <% !@person -> %>
             <.not_available />
           <% @params["edit"] && @can_edit -> %>
-            <h1>{@person.name}</h1>
+            <div class="page-head">
+              <h1>{t("Edit contact")}</h1>
+              <.link id="cancel-contact" patch={"/contacts/#{@person.id}"}>{t("Cancel")}</.link>
+            </div>
             <.editor
               form={@form}
               scope={@current_scope}
               agents={@agents}
               origin={nil}
-              cancel={"/contacts/#{@person.id}"}
+              locked_roles={@locked_roles}
             />
           <% true -> %>
             <div class="page-head">
@@ -194,10 +225,8 @@ defmodule SquareWeb.ContactLive do
                 <.link class="eyebrow" navigate="/contacts">{t("Contacts")}</.link>
                 <h1>{@person.name}</h1>
                 <div class="row">
-                  <span :for={role <- @person.roles} class="badge">{label(role)}</span>{agent(
-                    @agents,
-                    @person.agent_id
-                  )}
+                  <span :for={role <- @person.roles} class="badge">{label(role)}</span>
+                  {t("Assigned to %{agent}", agent: agent(@agents, @person.agent_id))}
                 </div>
               </div>
               <div class="actions">
@@ -218,7 +247,7 @@ defmodule SquareWeb.ContactLive do
             <div class="crm-detail">
               <div class="stack">
                 <section class="panel stack">
-                  <div class="row"><span>{@person.phone}</span><span>{@person.email}</span></div>
+                  <.contact_links contact={@person} />
                   <div :if={@can_edit} class="row">
                     <.link
                       :if={Enum.any?(@person.roles, &(&1 in ["owner", "tenant"]))}
@@ -326,52 +355,61 @@ defmodule SquareWeb.ContactLive do
 
   defp editor(assigns) do
     ~H"""
-    <section class="panel">
-      <div class="page-head">
-        <h2>{if @origin == "listing", do: t("Add property owner"), else: t("Contact details")}</h2><.link navigate={
-          @cancel
-        }>{t("Cancel")}</.link>
-      </div>
-      <.form for={@form} id="contact-editor" phx-submit="save" class="stack">
-        <div class="crm-fields">
-          <.input field={@form[:name]} label={t("Full name")} maxlength="100" required />
-          <.input
-            :if={Scope.manager?(@scope)}
-            field={@form[:agent_id]}
-            type="select"
-            label={t("Assigned to")}
-            options={@agents}
-          />
-          <.input field={@form[:phone]} label={t("Phone")} type="tel" maxlength="40" />
-          <.input field={@form[:email]} label={t("Email")} type="email" maxlength="180" />
-        </div>
-        <fieldset class="crm-roles">
-          <legend>{t("Roles")}</legend>
-          <.input
-            :for={role <- CRM.roles()}
-            type="checkbox"
-            name={"contact[role_#{role}]"}
-            id={"role-#{role}"}
-            label={label(role)}
-            value={role}
-            checked={role in (@form[:roles].value || [])}
-          />
-        </fieldset>
+    <.form for={@form} id="contact-editor" phx-submit="save" class="panel stack">
+      <div class="crm-fields">
+        <.input field={@form[:name]} label={t("Full name")} maxlength="100" required />
         <.input
-          :if={@form[:conflict].value}
-          type="checkbox"
-          field={@form[:distinct]}
-          label={t("I checked the matching details and this is a different person.")}
+          :if={Scope.manager?(@scope)}
+          field={@form[:agent_id]}
+          type="select"
+          label={t("Assigned to")}
+          options={@agents}
         />
-        <div>
-          <button class="primary">{Map.get(
-            %{"enquiry" => t("Continue to enquiry"), "listing" => t("Continue to listing")},
-            @origin,
-            t("Save contact")
-          )}</button>
-        </div>
-      </.form>
-    </section>
+        <.input
+          field={@form[:phone]}
+          label={t("Phone")}
+          type="tel"
+          maxlength="40"
+          aria-describedby="contact-method-help"
+        />
+        <.input
+          field={@form[:email]}
+          label={t("Email")}
+          type="email"
+          maxlength="180"
+          aria-describedby="contact-method-help"
+        />
+      </div>
+      <small id="contact-method-help">{t("Enter a phone number or email address.")}</small>
+      <fieldset class="crm-roles">
+        <legend>
+          {if @locked_roles == [], do: t("Choose at least one role."), else: t("Roles")}
+        </legend>
+        <.input
+          :for={role <- CRM.roles()}
+          type="checkbox"
+          name={"contact[role_#{role}]"}
+          id={"role-#{role}"}
+          label={label(role)}
+          value={role}
+          checked={role in (@form[:roles].value || [])}
+          disabled={role in @locked_roles}
+        />
+      </fieldset>
+      <.input
+        :if={@form[:conflict].value}
+        type="checkbox"
+        field={@form[:distinct]}
+        label={t("I checked the matching details and this is a different person.")}
+      />
+      <div>
+        <button id="save-contact" class="primary" phx-disable-with={t("Saving…")}>{Map.get(
+          %{"enquiry" => t("Continue to enquiry"), "listing" => t("Continue to listing")},
+          @origin,
+          t("Save contact")
+        )}</button>
+      </div>
+    </.form>
     """
   end
 end

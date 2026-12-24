@@ -5,6 +5,7 @@ defmodule SquareWeb.SearchLive do
   @actions [
     {t_mark("Add an enquiry"), t_mark("Lead, buyer or renter"), "/enquiries?new=1"},
     {t_mark("Book a viewing"), t_mark("Calendar appointments"), "/calendar/new"},
+    {t_mark("New contact"), t_mark("Contacts"), "/contacts?new=1"},
     {t_mark("Plan visits"), t_mark("Travel and calendar export"), "/planner"},
     {t_mark("Create a listing"), t_mark("New property for rent or sale"), "/listings/new"},
     {t_mark("Write a message"), t_mark("WhatsApp campaigns and permissions"), "/messages"},
@@ -74,7 +75,7 @@ defmodule SquareWeb.SearchLive do
 
   def render(assigns) do
     ~H"""
-    <Layouts.app flash={@flash} current_scope={@current_scope}>
+    <Layouts.app flash={@flash} current_scope={@current_scope} search_query={@query}>
       <div class="stack">
         <div class="page-head">
           <h1>
@@ -82,9 +83,16 @@ defmodule SquareWeb.SearchLive do
               do: t("Recently opened"),
               else: t("Results for “%{query}”", query: @query)}
           </h1>
+          <a :if={@query != ""} id="clear-search" href="/search">{t("Clear search")}</a>
           <button :if={@query == "" and !@empty} id="clear-recent" phx-click="clear">{t(
             "Clear history"
           )}</button>
+        </div>
+        <div :if={@query == "" or @empty} id="search-actions" class="actions">
+          <.link class="button" navigate="/enquiries?new=1">{t("New enquiry")}</.link>
+          <.link class="button" navigate="/calendar/new">{t("Book a viewing")}</.link>
+          <.link class="button" navigate="/contacts?new=1">{t("New contact")}</.link>
+          <.link class="button" navigate="/listings/new">{t("Create a listing")}</.link>
         </div>
         <section class="panel">
           <p :if={@empty} class="empty">

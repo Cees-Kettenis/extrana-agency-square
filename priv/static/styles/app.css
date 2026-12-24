@@ -50,6 +50,13 @@ label input,label textarea,label select{font-size:14px;font-weight:400}
 .fieldset:has(input[type=checkbox]) .label{display:flex;align-items:center;gap:6px}
 .fieldset+.fieldset{margin-top:13px}
 :is(.grid,.row,.stack,.actions)>.fieldset{margin-top:0}
+/* A translated label can wrap while the neighbouring label fits on one line. */
+:is(.grid,.crm-fields,.vw-fields,.sq-filters,.sq-pair,.ds-map-fields,.pass-fields,.commission-inputs):not(:has(> .fieldset textarea)) > .fieldset {
+  align-self:end;
+  margin-top:0;
+}
+.fieldset :is(input[type=date],input[type=time],input[type=datetime-local]){min-width:0;max-width:100%}
+.fieldset :is(select,input:not([type=checkbox],[type=radio],[type=file],[type=hidden],[type=range],[type=color])){height:calc(1.5em + 20px);padding-block:7px}
 fieldset{min-width:0;border:1px solid var(--line);border-radius:10px;padding:16px}
 button,.btn,.button{background:var(--paper);border:1px solid #c5ced7;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 14px;min-height:39px;cursor:pointer;font-weight:590;font-size:13px;line-height:1.35;text-align:center;box-shadow:var(--shadow);transition:background .15s,border-color .15s}
 button:hover,.button:hover,.btn:hover{border-color:var(--highlight);background:var(--hover);text-decoration:none}
@@ -151,7 +158,7 @@ input,select,textarea,label input,label select,label textarea{font-size:16px}
 .dashboard{gap:23px}
 #today-filters :is(select,input){width:auto;font-size:13px;max-width:195px;min-height:38px;padding:8px 10px}
 .overview{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
-.metric{border:1px solid var(--line);background:white;font-weight:530;box-shadow:var(--shadow);border-radius:13px;min-width:0;padding:16px 15px 14px;color:var(--ink);transition:box-shadow .15s,border-color .15s}
+.metric{display:flex;flex-direction:column;justify-content:space-between;overflow-wrap:anywhere;border:1px solid var(--line);background:white;font-weight:530;box-shadow:var(--shadow);border-radius:13px;min-width:0;padding:16px 15px 14px;color:var(--ink);transition:box-shadow .15s,border-color .15s}
 .metric:hover,.metric.selected{border-color:var(--accent);box-shadow:0 2px 4px #27272b12;text-decoration:none}
 .metric.selected{outline:1px solid var(--accent)}
 .overdue{--tone:#bd4530;--tint:#fff0eb}
@@ -196,7 +203,7 @@ input,select,textarea,label input,label select,label textarea{font-size:16px}
 .overview{gap:8px}.metric{padding:13px 11px}.metric-label{font-size:12px;gap:6px}.metric .symbol{width:25px;height:25px}
 }
 @media(max-width:1180px){
-.overview{grid-template-columns:repeat(3,minmax(0,1fr))}.metric{display:flex;align-items:center;justify-content:space-between;padding:15px;gap:5px}.metric strong{margin:0;font-size:22px}.work-grid{gap:11px;padding-inline:14px}
+.overview{grid-template-columns:repeat(3,minmax(0,1fr))}.metric{flex-direction:row;align-items:center;padding:15px;gap:5px}.metric strong{margin:0;font-size:22px}.work-grid{gap:11px;padding-inline:14px}
 }
 @media(max-width:950px){
 .metric{padding:11px}.metric strong{font-size:20px}
@@ -207,13 +214,13 @@ input,select,textarea,label input,label select,label textarea{font-size:16px}
 .q-title,.q-cta{grid-column:1/-1}.q-agent{grid-column:1}.q-due{text-align:right}.q-due small{display:inline;margin-left:6px}
 .q-cta{padding-left:0}.arrow{min-height:32px}
 .work-list>.page-head{padding:14px 16px}
-.metric{display:block}.metric strong{margin-top:7px;font-size:21px}
+.metric{flex-direction:column;align-items:stretch}.metric strong{margin-top:7px;font-size:21px}
 #today-filters{width:100%}
 #today-filters :is(select,input){flex:1;max-width:100%;min-width:110px;font-size:12px}
 .dashboard{gap:16px}
 }
 @media(max-width:510px){
-.metric{padding:10px 8px}.metric-label{display:flex;align-items:start;flex-direction:column;font-size:11.5px}.metric strong{font-size:20px}
+.overview{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{padding:10px 8px}.metric-label{font-size:12px}.metric strong{font-size:20px}
 .work-list h2{font-size:16px}.work-list .button{font-size:12px;padding:7px 9px}.work-list>.page-head{gap:4px;padding:12px}
 #today-filters{gap:5px}#today-filters :is(select,input){min-width:94px;padding:7px 3px}#today-filters input[type=date]{min-width:120px}
 }

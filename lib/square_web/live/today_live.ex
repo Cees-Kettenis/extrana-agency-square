@@ -4,9 +4,9 @@ defmodule SquareWeb.TodayLive do
 
   @metrics [
     {:overdue, t_mark("Overdue rent"), "M12 3a9 9 0 1 0 .01 0 M12 7v6 M12 17h.01"},
-    {:due, t_mark("Due today"),
+    {:due, t_mark("Charges due today"),
      "M4 4h14v4H4a2 2 0 0 1 0-4 M2 6v12a2 2 0 0 0 2 2h17V8h-3 M21 12h-6v4h6"},
-    {:unanswered, t_mark("Unanswered"), "M3 5h18v14H3z M3 6l9 7 9-7"},
+    {:unanswered, t_mark("Unanswered enquiries"), "M3 5h18v14H3z M3 6l9 7 9-7"},
     {:viewing, t_mark("Viewings"), "M4 5h16v16H4z M4 10h16 M8 3v4 M16 3v4 M9 15l2 2 4-4"},
     {:follow_up, t_mark("Follow-ups"), "M8 5H4v16h16V5h-4 M8 3h8v4H8z M8 14l3 3 5-6"},
     {:collection, t_mark("Escalations"), "M5 21V3 M5 4c6-5 9 5 15 0v11c-6 5-9-5-15 0"}
@@ -102,8 +102,15 @@ defmodule SquareWeb.TodayLive do
              Dashboard.id(params["id"] || params["task_id"]) || 0,
              action
            ) do
-        {:ok, _} ->
-          refresh(socket)
+        {:ok, updated} ->
+          message =
+            case action do
+              :complete -> t("Task completed.")
+              :snooze -> t("Snoozed until %{date}.", date: local_date(updated.due_on, "%d %b %Y"))
+              {:assign, id} -> t("Task assigned to %{name}.", name: socket.assigns.names[id])
+            end
+
+          socket |> clear_flash() |> put_flash(:info, message) |> refresh()
 
         {:error, msg} when is_binary(msg) ->
           put_flash(socket, :error, msg)
@@ -129,7 +136,7 @@ defmodule SquareWeb.TodayLive do
     if query == "", do: "/today", else: "/today?" <> query
   end
 
-  defp label(:due, date, today) when date != today, do: t("Due on date")
+  defp label(:due, date, today) when date != today, do: t("Charges due")
   defp label(key, _, _), do: category(key)
 
   defp category(key), do: List.keyfind(@metrics, key, 0) |> elem(1) |> ui_text()
@@ -201,6 +208,7 @@ defmodule SquareWeb.TodayLive do
           <.link
             :for={{kind, _label, icon} <- @categories}
             id={"metric-#{kind}"}
+            aria-current={@kind == kind && "true"}
             class={["metric", kind, @kind == kind && "selected"]}
             patch={filter_path(@params, if(@kind == kind, do: nil, else: kind))}
           >
@@ -311,7 +319,7 @@ defmodule SquareWeb.TodayLive do
                 )}
               <% map_size(@params) > 0 -> %>
                 {t("No work matches these filters.")}
-                <.link patch="/today">{t("Clear")} filters</.link>
+                <.link patch="/today">{t("Clear filters")}</.link>
               <% true -> %>
                 {t("You’re caught up.")}
             <% end %>

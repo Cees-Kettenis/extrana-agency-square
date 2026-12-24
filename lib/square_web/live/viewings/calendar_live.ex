@@ -127,7 +127,7 @@ defmodule SquareWeb.CalendarLive do
         "duration" => to_string(duration),
         "available_from" => time(available_from),
         "available_until" => time(available_until),
-        "meeting_location" => if(b, do: b.meeting_location, else: "Main entrance"),
+        "meeting_location" => if(b, do: b.meeting_location, else: t("Main entrance")),
         "private_notes" => if(b, do: b.private_notes, else: "")
       },
       as: :booking
@@ -448,19 +448,32 @@ defmodule SquareWeb.CalendarLive do
       <.link navigate="/calendar">{t("Back to calendar")}</.link>
     </div>
     <section class="panel stack">
-      <h2>{t("Choose an open enquiry")}</h2>
-      <.link
-        :for={choice <- @choices}
-        navigate={"/calendar/new?enquiry_id=#{choice.id}"}
-        class="page-head vw-choice"
-      >
-        <span><strong>{choice.customer}</strong> · {choice.property}</span>
-        <span>{t("Choose time →")}</span>
-      </.link>
-      <p :if={@choices == []} class="empty">
-        {t("Choose a listing and customer before booking.")}
-        <.link navigate="/enquiries?new=1">{t("Add an enquiry")}</.link>
-      </p>
+      <div class="page-head">
+        <h2 :if={@choices != []}>{t("Choose an open enquiry")}</h2>
+        <p :if={@choices == []}>{t("Choose a listing and customer before booking.")}</p>
+        <.link id="booking-new-enquiry" class="button" navigate="/enquiries?new=1&from=calendar">{t(
+          "New enquiry"
+        )}</.link>
+      </div>
+      <div :for={choice <- @choices} id={"booking-choice-#{choice.id}"} class="page-head vw-choice">
+        <div>
+          <strong>{choice.customer}</strong>
+          · {choice.property}
+          <p :if={choice.booking} class="muted">
+            {ui_text(Viewings.status(choice.booking.status))} · {Viewings.display_stamp(
+              choice.booking.starts_at
+            )} MYT
+          </p>
+        </div>
+        <div class="actions">
+          <.link :if={choice.booking} navigate={"/calendar/#{choice.booking.id}"} class="button">{t(
+            "Open viewing"
+          )}</.link>
+          <.link navigate={"/calendar/new?enquiry_id=#{choice.id}"} class="button">
+            {if choice.booking, do: t("Book another"), else: t("Choose time →")}
+          </.link>
+        </div>
+      </div>
     </section>
     """
   end
@@ -488,27 +501,25 @@ defmodule SquareWeb.CalendarLive do
         </div>
       </section>
       <.form for={@form} phx-submit="save" id="booking-form" class="panel stack">
-        <div class="vw-fields">
+        <div class="vw-fields vw-schedule">
           <.input field={@form[:date]} label={t("Viewing date")} type="date" min={@today} required />
           <.input field={@form[:time]} label={t("Start time (MYT)")} type="time" required />
           <.input
             field={@form[:duration]}
-            label={t("Minutes")}
+            label={t("Duration (min)")}
             type="number"
             min="15"
             max="180"
             required
           />
         </div>
-        <div class="vw-fields">
-          <.input
-            field={@form[:available_from]}
-            label={t("Customer available from")}
-            type="time"
-            required
-          />
-          <.input field={@form[:available_until]} label={t("Available until")} type="time" required />
-        </div>
+        <fieldset class="vw-availability">
+          <legend>{t("Customer availability")}</legend>
+          <div class="vw-fields">
+            <.input field={@form[:available_from]} label={t("From")} type="time" required />
+            <.input field={@form[:available_until]} label={t("Until")} type="time" required />
+          </div>
+        </fieldset>
         <.input
           field={@form[:meeting_location]}
           label={t("Meeting point shared with customer")}

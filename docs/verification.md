@@ -49,6 +49,7 @@ Stop the test server and restart it with `fixtures` in place of `workspace`. The
 ```sh
 export NODE_PATH="$PWD/tmp/browser/node_modules"
 node test/browser/languages.cjs
+node test/browser/form_layout.cjs 4000
 node test/browser/enquiry.cjs --confirm-reset
 node test/browser/listing_maps.cjs --confirm-reset
 node test/browser/expansion.cjs --confirm-reset

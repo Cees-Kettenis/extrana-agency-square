@@ -38,6 +38,7 @@ defmodule SquareWeb.VisitLive do
      socket
      |> assign(
        source: source,
+       return_query: Square.Discovery.Filter.return_query(params),
        request_key: Appointments.new_token(),
        choosing: socket.assigns.live_action == :new,
        day: Date.add(Appointments.today(), 1),
@@ -195,7 +196,7 @@ defmodule SquareWeb.VisitLive do
           <div class="visit-home">
             <img alt="" src={List.first(@visit.home.photos)} />
             <div>
-              <a href={"/homes/#{@visit.home.id}"} rel="noreferrer">{@visit.home.title}</a>
+              <a href={~p"/homes/#{@visit.home.id}?#{@return_query}"} rel="noreferrer">{@visit.home.title}</a>
               <p class="muted">
                 {@visit.home.area} · {t("%{minutes} minutes", minutes: @visit.duration)}
               </p>
@@ -234,7 +235,9 @@ defmodule SquareWeb.VisitLive do
                 <div>
                   <p :if={@times == []} class="muted">
                     {t("No free times that day. Try another date.")}
-                    <a href={"/homes/#{@visit.home.id}#public-enquiry"}>{t("Ask the agent")}</a>
+                    <a href={~p"/homes/#{@visit.home.id}?#{@return_query}" <> "#public-enquiry"}>{t(
+                      "Ask the agent"
+                    )}</a>
                   </p>
                   <.input
                     :if={@times != []}

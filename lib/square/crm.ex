@@ -525,7 +525,13 @@ defmodule Square.CRM do
         Inventory.public_listing(s.agency_id, record_id(attrs["listing_id"])) ||
           Repo.rollback(:unavailable)
 
-      c = assigned_contact(s, attrs["contact_id"]) || Repo.rollback(:not_found)
+      # A new customer uses the same identity, role and duplicate review as website intake.
+      c =
+        case attrs["contact_id"] do
+          "new" -> nil
+          id -> assigned_contact(s, id) || Repo.rollback(:not_found)
+        end
+
       agent_id = agent(s, attrs["agent_id"], s.actor_id)
       source = attrs["source"]
 

@@ -50,6 +50,24 @@ defmodule SquareWeb.CRMComponents do
   def message(error) when is_binary(error), do: error
   def message(_), do: t("Check your changes and try again.")
 
+  attr :contact, :map, required: true
+
+  def contact_links(assigns) do
+    ~H"""
+    <div class="row contact-links">
+      <a :if={@contact.phone} href={"tel:" <> String.replace(@contact.phone, ~r/[^+0-9]/, "")}>
+        {@contact.phone}
+      </a>
+      <a
+        :if={@contact.email}
+        href={"mailto:" <> URI.encode(@contact.email, &(URI.char_unreserved?(&1) or &1 == ?@))}
+      >
+        {@contact.email}
+      </a>
+    </div>
+    """
+  end
+
   attr :message, :string, required: true
 
   def customer_request(assigns) do

@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:506
+#: lib/square_web/live/rentals/rental_live.ex:519
 #, elixir-autogen, elixir-format
 msgid "%{action}? This entry is final."
 msgstr ""
@@ -27,7 +27,7 @@ msgstr ""
 msgid "%{amount} commission at %{rate}%"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:436
+#: lib/square_web/live/rentals/rental_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "%{amount} deposit"
 msgstr ""
@@ -37,7 +37,7 @@ msgstr ""
 msgid "%{amount} due"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:449
+#: lib/square_web/live/rentals/rental_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "%{amount} kept for %{reason}"
 msgstr ""
@@ -45,7 +45,7 @@ msgstr ""
 #: lib/square_web/live/brand/agency_live.ex:444
 #: lib/square_web/live/commissions/commission_live.ex:242
 #: lib/square_web/live/commissions/commission_live.ex:504
-#: lib/square_web/live/rentals/rental_live.ex:949
+#: lib/square_web/live/rentals/rental_live.ex:973
 #, elixir-autogen, elixir-format
 msgid "%{amount} outstanding"
 msgstr ""
@@ -67,7 +67,7 @@ msgstr ""
 msgid "%{amount} per month"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:445
+#: lib/square_web/live/rentals/rental_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "%{amount} returned on %{date}"
 msgstr ""
@@ -114,7 +114,7 @@ msgstr[1] ""
 msgid "%{count} excluded"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:275
+#: lib/square_web/live/inventory/public_live.ex:277
 #, elixir-autogen, elixir-format
 msgid "%{count} new"
 msgstr ""
@@ -133,7 +133,7 @@ msgstr[1] ""
 msgid "%{cover} covers %{agent}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:546
+#: lib/square_web/live/rentals/rental_live.ex:559
 #, elixir-autogen, elixir-format
 msgid "%{days}-day review"
 msgstr ""
@@ -149,7 +149,7 @@ msgstr ""
 msgid "%{method} (reversed)"
 msgstr ""
 
-#: lib/square/discovery/filter.ex:23
+#: lib/square/discovery/filter.ex:37
 #, elixir-autogen, elixir-format
 msgid "%{minutes} min"
 msgstr ""
@@ -159,7 +159,7 @@ msgstr ""
 msgid "%{minutes} min between visits"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:200
+#: lib/square_web/live/appointments/visit_live.ex:201
 #, elixir-autogen, elixir-format
 msgid "%{minutes} minutes"
 msgstr ""
@@ -184,7 +184,7 @@ msgstr ""
 msgid "%{paid} paid of %{total}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:899
+#: lib/square_web/live/rentals/rental_live.ex:923
 #, elixir-autogen, elixir-format
 msgid "%{period} rent %{amount}"
 msgstr ""
@@ -280,7 +280,7 @@ msgid "%{size} sq ft"
 msgstr ""
 
 #: lib/square_web/live/brand/agency_live.ex:476
-#: lib/square_web/live/rentals/rental_live.ex:1130
+#: lib/square_web/live/rentals/rental_live.ex:1154
 #, elixir-autogen, elixir-format
 msgid "%{start} to %{end}"
 msgstr ""
@@ -294,12 +294,12 @@ msgstr ""
 msgid "%{start} to %{finish}"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:574
+#: lib/square_web/live/crm/enquiry_live.ex:619
 #, elixir-autogen, elixir-format
 msgid "%{status} at %{price}"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:335
+#: lib/square_web/live/today_live.ex:343
 #, elixir-autogen, elixir-format
 msgid "%{status} by %{agent}"
 msgstr ""
@@ -354,14 +354,14 @@ msgid_plural "%{count} bedrooms"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/square_web/live/today_live.ex:260
+#: lib/square_web/live/today_live.ex:268
 #, elixir-autogen, elixir-format
 msgid "1 day late"
 msgid_plural "%{count} days late"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/square_web/live/inventory/public_live.ex:432
+#: lib/square_web/live/inventory/public_live.ex:434
 #, elixir-autogen, elixir-format
 msgid "1 listing"
 msgid_plural "%{count} listings"
@@ -454,7 +454,7 @@ msgid "Access updated."
 msgstr ""
 
 #: lib/square_web/live/inventory/listing_live.ex:486
-#: lib/square_web/live/search_live.ex:57
+#: lib/square_web/live/search_live.ex:58
 #, elixir-autogen, elixir-format
 msgid "Action"
 msgstr ""
@@ -464,7 +464,7 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:581
+#: lib/square_web/live/rentals/rental_live.ex:594
 #, elixir-autogen, elixir-format
 msgid "Activate signed renewal"
 msgstr ""
@@ -485,12 +485,12 @@ msgstr ""
 msgid "Activate the tenancy to calculate commission on the agreed rent."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:579
+#: lib/square_web/live/rentals/rental_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Activate this signed renewal and start billing?"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:580
+#: lib/square_web/live/rentals/rental_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Activating…"
 msgstr ""
@@ -517,7 +517,7 @@ msgstr ""
 msgid "Activity"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:345
+#: lib/square_web/live/today_live.ex:353
 #, elixir-autogen, elixir-format
 msgid "Activity summary →"
 msgstr ""
@@ -537,11 +537,6 @@ msgstr[1] ""
 #: lib/square_web/live/brand/agency_live.ex:380
 #, elixir-autogen, elixir-format
 msgid "Add REN"
-msgstr ""
-
-#: lib/square_web/live/crm/enquiry_live.ex:308
-#, elixir-autogen, elixir-format
-msgid "Add a contact"
 msgstr ""
 
 #: lib/square_web/live/inventory/listing_live.ex:733
@@ -575,7 +570,6 @@ msgid "Add a public title."
 msgstr ""
 
 #: lib/square_web/live/search_live.ex:6
-#: lib/square_web/live/viewings/calendar_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "Add an enquiry"
 msgstr ""
@@ -621,7 +615,7 @@ msgstr ""
 msgid "Add note"
 msgstr ""
 
-#: lib/square_web/live/crm/owner_live.ex:41
+#: lib/square_web/live/crm/owner_live.ex:45
 #: lib/square_web/live/tools/transfer_live.ex:286
 #, elixir-autogen, elixir-format
 msgid "Add owner"
@@ -649,7 +643,7 @@ msgstr ""
 msgid "Add property"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:331
+#: lib/square_web/live/crm/contact_live.ex:32
 #: lib/square_web/live/today_live.ex:71
 #, elixir-autogen, elixir-format
 msgid "Add property owner"
@@ -705,13 +699,13 @@ msgstr ""
 msgid "After 3 days · %{message}"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:626
+#: lib/square_web/live/viewings/calendar_live.ex:637
 #, elixir-autogen, elixir-format
 msgid "After the viewing"
 msgstr ""
 
 #: lib/square/activity.ex:164
-#: lib/square_web/components/layouts.ex:85
+#: lib/square_web/components/layouts.ex:86
 #: lib/square_web/live/brand/agency_live.ex:8
 #: lib/square_web/live/brand/agency_live.ex:215
 #: lib/square_web/live/brand/agency_live.ex:219
@@ -765,12 +759,12 @@ msgstr ""
 msgid "Agency templates"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:687
+#: lib/square_web/live/rentals/rental_live.ex:700
 #, elixir-autogen, elixir-format
 msgid "Agency-wide · Simulated WhatsApp only. You can pause a tenancy from its ledger."
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:134
+#: lib/square_web/components/layouts.ex:136
 #: lib/square_web/live/account_live.ex:34
 #: lib/square_web/live/commissions/commission_live.ex:212
 #: lib/square_web/live/inventory/listing_live.ex:645
@@ -779,18 +773,18 @@ msgstr ""
 #: lib/square_web/live/team_live.ex:227
 #: lib/square_web/live/team_live.ex:305
 #: lib/square_web/live/team_live.ex:329
-#: lib/square_web/live/viewings/calendar_live.ex:589
+#: lib/square_web/live/viewings/calendar_live.ex:600
 #, elixir-autogen, elixir-format
 msgid "Agent"
 msgstr ""
 
 #: lib/square/communications.ex:42
-#: lib/square/viewings.ex:424
+#: lib/square/viewings.ex:433
 #, elixir-autogen, elixir-format
 msgid "Agent changed"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:16
+#: lib/square_web/live/search_live.ex:17
 #, elixir-autogen, elixir-format
 msgid "Agent fees and splits"
 msgstr ""
@@ -820,12 +814,12 @@ msgstr ""
 msgid "Agreed price"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:545
+#: lib/square_web/live/crm/enquiry_live.ex:590
 #, elixir-autogen, elixir-format
 msgid "Agreed sale value (RM, required)"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:462
+#: lib/square_web/live/inventory/public_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Alerts on"
 msgstr ""
@@ -835,12 +829,12 @@ msgstr ""
 msgid "All"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:170
+#: lib/square_web/live/today_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "All agents"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:396
+#: lib/square_web/live/inventory/public_live.ex:398
 #, elixir-autogen, elixir-format
 msgid "All areas"
 msgstr ""
@@ -855,8 +849,8 @@ msgstr ""
 msgid "All deals"
 msgstr ""
 
-#: lib/square/discovery/filter.ex:32
-#: lib/square_web/live/inventory/public_live.ex:508
+#: lib/square/discovery/filter.ex:46
+#: lib/square_web/live/inventory/public_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "All homes"
 msgstr ""
@@ -866,7 +860,7 @@ msgstr ""
 msgid "All invoices"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:946
+#: lib/square_web/live/rentals/rental_live.ex:970
 #, elixir-autogen, elixir-format
 msgid "All issued rent settled. Future months remain on schedule."
 msgstr ""
@@ -882,7 +876,7 @@ msgid "All owners"
 msgstr ""
 
 #: lib/square_web/live/maintenance/maintenance_live.ex:143
-#: lib/square_web/live/today_live.ex:176
+#: lib/square_web/live/today_live.ex:183
 #, elixir-autogen, elixir-format
 msgid "All properties"
 msgstr ""
@@ -897,18 +891,18 @@ msgstr ""
 msgid "All tenants"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:409
+#: lib/square_web/live/inventory/public_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "All types"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:779
 #: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:805
 #, elixir-autogen, elixir-format
 msgid "Allocated"
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:155
+#: lib/square/rentals/ledger.ex:157
 #, elixir-autogen, elixir-format
 msgid "Allocations must add up to the payment and stay within each outstanding balance."
 msgstr ""
@@ -919,12 +913,12 @@ msgid "Already in Contacts"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:573
-#: lib/square_web/live/rentals/rental_live.ex:840
+#: lib/square_web/live/rentals/rental_live.ex:864
 #, elixir-autogen, elixir-format
 msgid "Amount (RM)"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:484
+#: lib/square_web/live/rentals/rental_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Amount kept (RM)"
 msgstr ""
@@ -944,8 +938,8 @@ msgstr ""
 msgid "Another team member already uses this REN."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:419
-#: lib/square_web/live/inventory/public_live.ex:428
+#: lib/square_web/live/inventory/public_live.ex:421
+#: lib/square_web/live/inventory/public_live.ex:430
 #, elixir-autogen, elixir-format
 msgid "Any"
 msgstr ""
@@ -962,7 +956,7 @@ msgid "Any duration"
 msgstr ""
 
 #: lib/square/activity.ex:403
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Any space"
 msgstr ""
@@ -972,7 +966,7 @@ msgstr ""
 msgid "Anyone with this link can change the shared favourites."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:278
+#: lib/square_web/live/appointments/visit_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Anything the agent should know? (optional)"
 msgstr ""
@@ -982,7 +976,7 @@ msgstr ""
 msgid "Apartment"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:880
+#: lib/square_web/live/rentals/rental_live.ex:904
 #, elixir-autogen, elixir-format
 msgid "Applied to oldest outstanding rent first. No excess payments."
 msgstr ""
@@ -1003,13 +997,13 @@ msgid "Apply to %{count} selected"
 msgstr ""
 
 #: lib/square/communications.ex:47
-#: lib/square/viewings.ex:488
+#: lib/square/viewings.ex:497
 #, elixir-autogen, elixir-format
 msgid "Appointment has changed"
 msgstr ""
 
 #: lib/square/communications.ex:43
-#: lib/square/viewings.ex:476
+#: lib/square/viewings.ex:485
 #, elixir-autogen, elixir-format
 msgid "Appointment is no longer confirmed for this recipient"
 msgstr ""
@@ -1072,7 +1066,7 @@ msgstr ""
 #: lib/square/crm/matching.ex:111
 #: lib/square/crm/matching.ex:115
 #: lib/square_web/live/discovery/components.ex:13
-#: lib/square_web/live/inventory/public_live.ex:395
+#: lib/square_web/live/inventory/public_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Area"
 msgstr ""
@@ -1082,7 +1076,7 @@ msgstr ""
 msgid "Areas, comma separated"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:22
+#: lib/square_web/live/search_live.ex:23
 #, elixir-autogen, elixir-format
 msgid "Arrange cover"
 msgstr ""
@@ -1098,7 +1092,7 @@ msgstr ""
 msgid "As of %{date}"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:483
+#: lib/square_web/live/crm/enquiry_live.ex:528
 #, elixir-autogen, elixir-format
 msgid "Ask a manager to check possible matches assigned to another agent."
 msgstr ""
@@ -1123,7 +1117,8 @@ msgstr ""
 msgid "Ask a question about %{title}"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:237
+#: lib/square_web/live/appointments/visit_live.ex:238
+#: lib/square_web/live/inventory/public_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Ask the agent"
 msgstr ""
@@ -1169,13 +1164,13 @@ msgid "Assign new contacts to"
 msgstr ""
 
 #: lib/square_web/live/inventory/listing_live.ex:499
-#: lib/square_web/live/today_live.ex:294
+#: lib/square_web/live/today_live.ex:302
 #: lib/square_web/live/tools/transfer_live.ex:502
 #, elixir-autogen, elixir-format
 msgid "Assign to"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:483
+#: lib/square_web/live/viewings/calendar_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "Assigned agent"
 msgstr ""
@@ -1185,17 +1180,19 @@ msgstr ""
 msgid "Assigned agent is no longer active"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:342
-#: lib/square_web/live/crm/enquiry_live.ex:328
-#: lib/square_web/live/crm/enquiry_live.ex:527
+#: lib/square_web/live/crm/contact_live.ex:365
+#: lib/square_web/live/crm/enquiry_live.ex:371
+#: lib/square_web/live/crm/enquiry_live.ex:572
 #: lib/square_web/live/inventory/listing_live.ex:811
 #: lib/square_web/live/maintenance/maintenance_live.ex:226
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Assigned to"
 msgstr ""
 
 #: lib/square_web/live/conversion_live.ex:142
+#: lib/square_web/live/crm/contact_live.ex:200
+#: lib/square_web/live/crm/contact_live.ex:229
 #: lib/square_web/live/maintenance/maintenance_live.ex:205
 #, elixir-autogen, elixir-format
 msgid "Assigned to %{agent}"
@@ -1206,13 +1203,13 @@ msgstr ""
 msgid "Assigned to %{agent}."
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:11
+#: lib/square_web/live/search_live.ex:12
 #, elixir-autogen, elixir-format
 msgid "Assistant, translation and documents"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:182
-#: lib/square_web/components/layouts.ex:197
+#: lib/square_web/components/layouts.ex:184
+#: lib/square_web/components/layouts.ex:199
 #, elixir-autogen, elixir-format
 msgid "Attempting to reconnect"
 msgstr ""
@@ -1247,12 +1244,12 @@ msgstr ""
 msgid "Automatic checks paused."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:952
+#: lib/square_web/live/rentals/rental_live.ex:976
 #, elixir-autogen, elixir-format
 msgid "Automatic reminders and escalation are paused for this tenancy."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:473
+#: lib/square_web/live/inventory/public_live.ex:475
 #, elixir-autogen, elixir-format
 msgid "Available first"
 msgstr ""
@@ -1269,7 +1266,7 @@ msgstr ""
 msgid "Available from %{date}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:461
+#: lib/square_web/live/rentals/rental_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Available from %{date}."
 msgstr ""
@@ -1286,7 +1283,6 @@ msgid "Available now"
 msgstr ""
 
 #: lib/square_web/live/viewings/calendar_live.ex:279
-#: lib/square_web/live/viewings/calendar_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "Available until"
 msgstr ""
@@ -1296,7 +1292,7 @@ msgstr ""
 msgid "Awaiting approval"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:813
+#: lib/square_web/live/rentals/rental_live.ex:826
 #, elixir-autogen, elixir-format
 msgid "Awaiting review"
 msgstr ""
@@ -1317,7 +1313,7 @@ msgid "Back to calendar"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:608
-#: lib/square_web/live/viewings/calendar_live.ex:474
+#: lib/square_web/live/viewings/calendar_live.ex:487
 #, elixir-autogen, elixir-format
 msgid "Back to enquiry"
 msgstr ""
@@ -1327,7 +1323,7 @@ msgstr ""
 msgid "Back to listing"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:508
+#: lib/square_web/live/inventory/public_live.ex:510
 #, elixir-autogen, elixir-format
 msgid "Back to results"
 msgstr ""
@@ -1342,7 +1338,7 @@ msgstr ""
 msgid "Back to tenancy"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:473
+#: lib/square_web/live/viewings/calendar_live.ex:486
 #, elixir-autogen, elixir-format
 msgid "Back to viewing"
 msgstr ""
@@ -1362,8 +1358,8 @@ msgstr ""
 msgid "Bahasa Malaysia and Chinese descriptions"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:780
-#: lib/square_web/live/rentals/rental_live.ex:796
+#: lib/square_web/live/rentals/rental_live.ex:793
+#: lib/square_web/live/rentals/rental_live.ex:809
 #, elixir-autogen, elixir-format
 msgid "Balance"
 msgstr ""
@@ -1373,7 +1369,7 @@ msgstr ""
 msgid "Balcony, gym, pool"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:307
+#: lib/square_web/live/rentals/rental_live.ex:319
 #, elixir-autogen, elixir-format
 msgid "Bank transfer"
 msgstr ""
@@ -1406,8 +1402,8 @@ msgid "Bill %{amount} for %{period}"
 msgstr ""
 
 #: lib/square_web/live/portals/portal_live.ex:257
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:791
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:804
 #: lib/square_web/live/statement_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Billed"
@@ -1424,63 +1420,64 @@ msgstr ""
 msgid "Billing day"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1138
+#: lib/square_web/live/rentals/rental_live.ex:1162
 #, elixir-autogen, elixir-format
 msgid "Billing day %{day}"
 msgstr ""
 
 #: lib/square_web/live/appointments/planner_live.ex:69
-#: lib/square_web/live/inventory/public_live.ex:558
 #: lib/square_web/live/search_live.ex:7
+#: lib/square_web/live/search_live.ex:93
 #, elixir-autogen, elixir-format
 msgid "Book a viewing"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:429
+#: lib/square_web/live/crm/enquiry_live.ex:476
+#: lib/square_web/live/viewings/calendar_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Book another"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:614
+#: lib/square_web/live/viewings/calendar_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "Book another viewing"
 msgstr ""
 
 #: lib/square/assistant.ex:157
-#: lib/square_web/live/crm/enquiry_live.ex:431
-#: lib/square_web/live/today_live.ex:233
+#: lib/square_web/live/crm/enquiry_live.ex:478
+#: lib/square_web/live/today_live.ex:241
 #: lib/square_web/live/viewings/calendar_live.ex:333
 #: lib/square_web/live/viewings/calendar_live.ex:447
-#: lib/square_web/live/viewings/calendar_live.ex:471
+#: lib/square_web/live/viewings/calendar_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Book viewing"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:24
+#: lib/square_web/live/search_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Brand, logo and subscription"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:512
+#: lib/square_web/live/inventory/public_live.ex:514
 #: lib/square_web/live/stock/brochure_live.ex:67
 #, elixir-autogen, elixir-format
 msgid "Brochure"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:192
+#: lib/square_web/live/appointments/visit_live.ex:193
 #: lib/square_web/live/collections/collection_live.ex:190
 #: lib/square_web/live/collections/collection_live.ex:298
 #, elixir-autogen, elixir-format
 msgid "Browse available homes"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:328
-#: lib/square_web/live/inventory/public_live.ex:286
+#: lib/square_web/live/appointments/visit_live.ex:331
+#: lib/square_web/live/inventory/public_live.ex:288
 #, elixir-autogen, elixir-format
 msgid "Browse homes"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:546
+#: lib/square_web/live/inventory/public_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Browse other homes"
 msgstr ""
@@ -1493,13 +1490,13 @@ msgstr ""
 #: lib/square/crm/matching.ex:84
 #: lib/square/crm/matching.ex:87
 #: lib/square/crm/matching.ex:108
-#: lib/square_web/live/crm/components.ex:131
+#: lib/square_web/live/crm/components.ex:149
 #, elixir-autogen, elixir-format
 msgid "Budget"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:79
-#: lib/square_web/live/inventory/public_live.ex:609
+#: lib/square_web/live/crm/components.ex:97
+#: lib/square_web/live/inventory/public_live.ex:626
 #, elixir-autogen, elixir-format
 msgid "Budget (RM)"
 msgstr ""
@@ -1514,7 +1511,7 @@ msgstr ""
 msgid "Buy"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #, elixir-autogen, elixir-format
 msgid "Buy or rent"
 msgstr ""
@@ -1543,7 +1540,7 @@ msgstr ""
 msgid "Call"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1033
+#: lib/square_web/live/rentals/rental_live.ex:1057
 #, elixir-autogen, elixir-format
 msgid "Call %{name} to agree a payment date"
 msgstr ""
@@ -1563,8 +1560,9 @@ msgstr ""
 #: lib/square_web/live/commissions/commission_live.ex:590
 #: lib/square_web/live/commissions/commission_live.ex:611
 #: lib/square_web/live/conversion_live.ex:218
-#: lib/square_web/live/crm/contact_live.ex:333
-#: lib/square_web/live/crm/enquiry_live.ex:285
+#: lib/square_web/live/crm/contact_live.ex:155
+#: lib/square_web/live/crm/contact_live.ex:213
+#: lib/square_web/live/crm/enquiry_live.ex:304
 #: lib/square_web/live/inventory/listing_live.ex:512
 #: lib/square_web/live/inventory/listing_live.ex:674
 #: lib/square_web/live/team_live.ex:133
@@ -1607,29 +1605,29 @@ msgstr ""
 msgid "Cancel this repair?"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:581
+#: lib/square_web/live/viewings/calendar_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Cancel this viewing and all pending reminders?"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:309
+#: lib/square_web/live/appointments/visit_live.ex:312
 #, elixir-autogen, elixir-format
 msgid "Cancel this viewing?"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:310
-#: lib/square_web/live/viewings/calendar_live.ex:582
+#: lib/square_web/live/appointments/visit_live.ex:313
+#: lib/square_web/live/viewings/calendar_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Cancel viewing"
 msgstr ""
 
 #: lib/square/activity.ex:58
-#: lib/square/viewings.ex:509
+#: lib/square/viewings.ex:518
 #: lib/square_web/live/communications/message_live.ex:303
 #: lib/square_web/live/crm/components.ex:25
 #: lib/square_web/live/maintenance/components.ex:28
-#: lib/square_web/live/rentals/rental_live.ex:319
-#: lib/square_web/live/viewings/calendar_live.ex:551
+#: lib/square_web/live/rentals/rental_live.ex:331
+#: lib/square_web/live/viewings/calendar_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Cancelled"
 msgstr ""
@@ -1650,7 +1648,7 @@ msgstr ""
 msgid "Cancelled repair"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:308
+#: lib/square_web/live/rentals/rental_live.ex:320
 #, elixir-autogen, elixir-format
 msgid "Cash"
 msgstr ""
@@ -1662,7 +1660,7 @@ msgstr ""
 
 #: lib/square_web/live/account_live.ex:50
 #: lib/square_web/live/account_live.ex:80
-#: lib/square_web/live/search_live.ex:18
+#: lib/square_web/live/search_live.ex:19
 #, elixir-autogen, elixir-format
 msgid "Change password"
 msgstr ""
@@ -1682,7 +1680,7 @@ msgstr ""
 msgid "Change split"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:303
+#: lib/square_web/live/appointments/visit_live.ex:306
 #, elixir-autogen, elixir-format
 msgid "Change time"
 msgstr ""
@@ -1712,7 +1710,7 @@ msgstr ""
 msgid "Charged %{amount}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1023
+#: lib/square_web/live/rentals/rental_live.ex:1047
 #, elixir-autogen, elixir-format
 msgid "Chasing paused"
 msgstr ""
@@ -1847,7 +1845,7 @@ msgstr ""
 msgid "Check the room counts, floor area and description lengths."
 msgstr ""
 
-#: lib/square/crm.ex:994
+#: lib/square/crm.ex:1000
 #, elixir-autogen, elixir-format
 msgid "Check the submitted details."
 msgstr ""
@@ -1897,7 +1895,7 @@ msgstr ""
 msgid "Check with owner"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:536
+#: lib/square_web/live/viewings/calendar_live.ex:547
 #, elixir-autogen, elixir-format
 msgid "Check with the customer before selecting another day."
 msgstr ""
@@ -1912,7 +1910,7 @@ msgstr ""
 msgid "Check your current password."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:250
+#: lib/square_web/live/inventory/public_live.ex:252
 #, elixir-autogen, elixir-format
 msgid "Check your details, then try again."
 msgstr ""
@@ -1928,7 +1926,7 @@ msgid "Check your name and work email."
 msgstr ""
 
 #: lib/square_web/live/conversion_live.ex:213
-#: lib/square_web/live/viewings/calendar_live.ex:539
+#: lib/square_web/live/viewings/calendar_live.ex:550
 #, elixir-autogen, elixir-format
 msgid "Checking availability…"
 msgstr ""
@@ -1939,7 +1937,7 @@ msgstr ""
 msgid "Checking calendars…"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:288
+#: lib/square_web/live/appointments/visit_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Checking time…"
 msgstr ""
@@ -1955,7 +1953,7 @@ msgstr ""
 msgid "Checks every five minutes."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:309
+#: lib/square_web/live/rentals/rental_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "Cheque"
 msgstr ""
@@ -2012,7 +2010,8 @@ msgstr ""
 msgid "Choose a colleague"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:305
+#: lib/square_web/live/crm/enquiry_live.ex:330
+#: lib/square_web/live/crm/enquiry_live.ex:348
 #, elixir-autogen, elixir-format
 msgid "Choose a contact"
 msgstr ""
@@ -2027,12 +2026,12 @@ msgstr ""
 msgid "Choose a date on or after the advertised availability."
 msgstr ""
 
-#: lib/square/viewings.ex:313
+#: lib/square/viewings.ex:322
 #, elixir-autogen, elixir-format
 msgid "Choose a date to contact the customer about another slot."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:103
+#: lib/square_web/live/appointments/visit_live.ex:104
 #, elixir-autogen, elixir-format
 msgid "Choose a date within the next 30 days."
 msgstr ""
@@ -2062,7 +2061,7 @@ msgstr ""
 msgid "Choose a fixed amount or a percentage."
 msgstr ""
 
-#: lib/square/viewings.ex:317
+#: lib/square/viewings.ex:326
 #, elixir-autogen, elixir-format
 msgid "Choose a follow-up for today or later."
 msgstr ""
@@ -2072,7 +2071,7 @@ msgstr ""
 msgid "Choose a listing action."
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:461
+#: lib/square_web/live/viewings/calendar_live.ex:453
 #, elixir-autogen, elixir-format
 msgid "Choose a listing and customer before booking."
 msgstr ""
@@ -2092,22 +2091,22 @@ msgstr ""
 msgid "Choose a move-in date from today onwards, or leave the date flexible."
 msgstr ""
 
-#: lib/square/crm.ex:565
+#: lib/square/crm.ex:571
 #, elixir-autogen, elixir-format
 msgid "Choose a move-in date from today onwards."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:208
+#: lib/square_web/live/appointments/visit_live.ex:209
 #, elixir-autogen, elixir-format
 msgid "Choose a new time"
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:110
+#: lib/square/rentals/ledger.ex:112
 #, elixir-autogen, elixir-format
 msgid "Choose a payment method."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:315
+#: lib/square_web/live/crm/enquiry_live.ex:358
 #, elixir-autogen, elixir-format
 msgid "Choose a property"
 msgstr ""
@@ -2157,7 +2156,7 @@ msgstr ""
 msgid "Choose a tenancy for this inspection."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:245
+#: lib/square_web/live/appointments/visit_live.ex:248
 #: lib/square_web/live/discovery/components.ex:64
 #, elixir-autogen, elixir-format
 msgid "Choose a time"
@@ -2203,12 +2202,12 @@ msgstr ""
 msgid "Choose a valid response."
 msgstr ""
 
-#: lib/square/crm.ex:609
+#: lib/square/crm.ex:615
 #, elixir-autogen, elixir-format
 msgid "Choose a valid stage."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:543
+#: lib/square_web/live/inventory/public_live.ex:546
 #, elixir-autogen, elixir-format
 msgid "Choose a viewing time"
 msgstr ""
@@ -2240,7 +2239,7 @@ msgstr ""
 msgid "Choose an active team member."
 msgstr ""
 
-#: lib/square/discovery/filter.ex:57
+#: lib/square/discovery/filter.ex:71
 #, elixir-autogen, elixir-format
 msgid "Choose an area with a map location."
 msgstr ""
@@ -2275,17 +2274,17 @@ msgstr ""
 msgid "Choose an available space."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:167
+#: lib/square_web/live/appointments/visit_live.ex:168
 #, elixir-autogen, elixir-format
 msgid "Choose an available time."
 msgstr ""
 
-#: lib/square/crm.ex:533
+#: lib/square/crm.ex:539
 #, elixir-autogen, elixir-format
 msgid "Choose an enquiry source."
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:451
+#: lib/square_web/live/viewings/calendar_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Choose an open enquiry"
 msgstr ""
@@ -2316,11 +2315,12 @@ msgid "Choose another file"
 msgstr ""
 
 #: lib/square/crm.ex:417
+#: lib/square_web/live/crm/contact_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Choose at least one role."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:359
+#: lib/square_web/live/inventory/public_live.ex:361
 #, elixir-autogen, elixir-format
 msgid "Choose at least two saved homes to compare."
 msgstr ""
@@ -2340,7 +2340,7 @@ msgstr ""
 msgid "Choose distinct tenants from this agency."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:863
+#: lib/square_web/live/rentals/rental_live.ex:887
 #, elixir-autogen, elixir-format
 msgid "Choose how to split this payment"
 msgstr ""
@@ -2410,7 +2410,7 @@ msgstr ""
 msgid "Choose the invoice date or a later date up to today."
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:458
+#: lib/square_web/live/viewings/calendar_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Choose time →"
 msgstr ""
@@ -2457,23 +2457,22 @@ msgstr ""
 msgid "Choose up to 10 photos."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:346
+#: lib/square_web/live/inventory/public_live.ex:348
 #, elixir-autogen, elixir-format
 msgid "Choose up to four homes. Highlighted rows show differences."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:185
-#: lib/square_web/live/today_live.ex:314
+#: lib/square_web/live/today_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "Clear"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:433
+#: lib/square_web/live/inventory/public_live.ex:435
 #, elixir-autogen, elixir-format
 msgid "Clear all"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:85
+#: lib/square_web/live/search_live.ex:87
 #, elixir-autogen, elixir-format
 msgid "Clear history"
 msgstr ""
@@ -2495,8 +2494,8 @@ msgstr ""
 msgid "Close comparison"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:442
-#: lib/square_web/live/inventory/public_live.ex:445
+#: lib/square_web/live/inventory/public_live.ex:444
+#: lib/square_web/live/inventory/public_live.ex:447
 #, elixir-autogen, elixir-format
 msgid "Close map"
 msgstr ""
@@ -2506,7 +2505,7 @@ msgstr ""
 msgid "Close preview"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:539
+#: lib/square_web/live/crm/enquiry_live.ex:584
 #, elixir-autogen, elixir-format
 msgid "Closing reason (required)"
 msgstr ""
@@ -2579,7 +2578,7 @@ msgstr ""
 
 #: lib/square_web/live/collections/collection_live.ex:213
 #: lib/square_web/live/discovery/components.ex:46
-#: lib/square_web/live/inventory/public_live.ex:464
+#: lib/square_web/live/inventory/public_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Compare"
 msgstr ""
@@ -2590,18 +2589,18 @@ msgid "Compare contacts"
 msgstr ""
 
 #: lib/square_web/live/collections/collection_live.ex:159
-#: lib/square_web/live/inventory/public_live.ex:136
-#: lib/square_web/live/inventory/public_live.ex:292
+#: lib/square_web/live/inventory/public_live.ex:137
+#: lib/square_web/live/inventory/public_live.ex:294
 #, elixir-autogen, elixir-format
 msgid "Compare homes"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:478
+#: lib/square_web/live/crm/enquiry_live.ex:523
 #, elixir-autogen, elixir-format
 msgid "Compare the phone number and email before linking this request to an existing contact. Their saved details take priority."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:283
+#: lib/square_web/live/today_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Complete"
 msgstr ""
@@ -2611,12 +2610,12 @@ msgstr ""
 msgid "Complete and record expense"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1110
+#: lib/square_web/live/rentals/rental_live.ex:1134
 #, elixir-autogen, elixir-format
 msgid "Complete review"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1077
+#: lib/square_web/live/rentals/rental_live.ex:1101
 #, elixir-autogen, elixir-format
 msgid "Complete review and resume reminders"
 msgstr ""
@@ -2633,10 +2632,10 @@ msgstr ""
 
 #: lib/square/activity.ex:60
 #: lib/square/activity.ex:254
-#: lib/square/viewings.ex:511
+#: lib/square/viewings.ex:520
 #: lib/square_web/live/crm/components.ex:26
 #: lib/square_web/live/maintenance/components.ex:27
-#: lib/square_web/live/viewings/calendar_live.ex:631
+#: lib/square_web/live/viewings/calendar_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Completed"
 msgstr ""
@@ -2677,7 +2676,7 @@ msgstr ""
 msgid "Confirm new password"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:400
+#: lib/square_web/live/rentals/rental_live.ex:413
 #, elixir-autogen, elixir-format
 msgid "Confirm occupancy"
 msgstr ""
@@ -2689,40 +2688,40 @@ msgid "Confirm password"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:609
-#: lib/square_web/live/rentals/rental_live.ex:927
+#: lib/square_web/live/rentals/rental_live.ex:951
 #, elixir-autogen, elixir-format
 msgid "Confirm reversal"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:542
+#: lib/square_web/live/viewings/calendar_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Confirm separately once the customer agrees."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:498
+#: lib/square_web/live/crm/enquiry_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Confirm these are different people?"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:660
+#: lib/square_web/live/viewings/calendar_live.ex:671
 #, elixir-autogen, elixir-format
 msgid "Confirm to schedule the notice and a reminder two hours before the viewing, if time permits."
 msgstr ""
 
 #: lib/square/crm.ex:98
-#: lib/square/viewings.ex:178
-#: lib/square_web/live/viewings/calendar_live.ex:575
+#: lib/square/viewings.ex:187
+#: lib/square_web/live/viewings/calendar_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Confirm viewing"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:665
+#: lib/square_web/live/viewings/calendar_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Confirmation"
 msgstr ""
 
 #: lib/square/activity.ex:57
-#: lib/square/viewings.ex:508
+#: lib/square/viewings.ex:517
 #: lib/square_web/live/crm/components.ex:23
 #, elixir-autogen, elixir-format
 msgid "Confirmed"
@@ -2755,12 +2754,7 @@ msgstr ""
 msgid "Contact customer"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:331
-#, elixir-autogen, elixir-format
-msgid "Contact details"
-msgstr ""
-
-#: lib/square_web/live/crm/enquiry_live.ex:397
+#: lib/square_web/live/crm/enquiry_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "Contact history"
 msgstr ""
@@ -2781,7 +2775,7 @@ msgid "Contact request"
 msgstr ""
 
 #: lib/square/activity.ex:26
-#: lib/square_web/live/crm/enquiry_live.ex:221
+#: lib/square_web/live/crm/enquiry_live.ex:225
 #, elixir-autogen, elixir-format
 msgid "Contact reviewed"
 msgstr ""
@@ -2800,8 +2794,9 @@ msgstr ""
 #: lib/square/activity.ex:377
 #: lib/square_web/components/layouts.ex:21
 #: lib/square_web/live/crm/contact_live.ex:11
-#: lib/square_web/live/crm/contact_live.ex:134
-#: lib/square_web/live/crm/contact_live.ex:194
+#: lib/square_web/live/crm/contact_live.ex:31
+#: lib/square_web/live/crm/contact_live.ex:225
+#: lib/square_web/live/search_live.ex:8
 #: lib/square_web/live/tools/transfer_live.ex:427
 #, elixir-autogen, elixir-format
 msgid "Contacts"
@@ -2817,17 +2812,17 @@ msgstr ""
 msgid "Continue draft · %{name}"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:610
+#: lib/square_web/live/viewings/calendar_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "Continue enquiry"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:368
+#: lib/square_web/live/crm/contact_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Continue to enquiry"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:368
+#: lib/square_web/live/crm/contact_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Continue to listing"
 msgstr ""
@@ -2852,7 +2847,7 @@ msgstr ""
 msgid "Contractor quote"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:258
+#: lib/square_web/live/crm/contact_live.ex:287
 #, elixir-autogen, elixir-format
 msgid "Conversation notes"
 msgstr ""
@@ -2869,7 +2864,7 @@ msgstr ""
 
 #: lib/square_web/live/collections/collection_live.ex:176
 #: lib/square_web/live/crm/matching_components.ex:85
-#: lib/square_web/live/inventory/public_live.ex:518
+#: lib/square_web/live/inventory/public_live.ex:520
 #: lib/square_web/live/portals/portal_access_live.ex:100
 #: lib/square_web/live/viewings/calendar_live.ex:433
 #, elixir-autogen, elixir-format
@@ -2882,7 +2877,7 @@ msgstr ""
 msgid "Copy message"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:325
+#: lib/square_web/live/appointments/visit_live.ex:328
 #, elixir-autogen, elixir-format
 msgid "Copy private link"
 msgstr ""
@@ -2937,7 +2932,7 @@ msgstr ""
 msgid "Could not read that file. Try a text PDF, clear photo or pasted text."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:260
+#: lib/square_web/live/inventory/public_live.ex:262
 #, elixir-autogen, elixir-format
 msgid "Could not save the change. Try again."
 msgstr ""
@@ -2947,7 +2942,7 @@ msgstr ""
 msgid "Could not save these details. Reopen the record and check your access."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:297
+#: lib/square_web/live/rentals/rental_live.ex:309
 #, elixir-autogen, elixir-format
 msgid "Could not save. Check the details and your access."
 msgstr ""
@@ -3011,7 +3006,8 @@ msgstr[1] ""
 msgid "Create 7-day link"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:9
+#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:95
 #, elixir-autogen, elixir-format
 msgid "Create a listing"
 msgstr ""
@@ -3026,13 +3022,13 @@ msgstr ""
 msgid "Create draft"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:242
-#: lib/square_web/live/crm/owner_live.ex:63
+#: lib/square_web/live/crm/contact_live.ex:271
+#: lib/square_web/live/crm/owner_live.ex:67
 #, elixir-autogen, elixir-format
 msgid "Create draft listing"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:340
+#: lib/square_web/live/crm/enquiry_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Create enquiry"
 msgstr ""
@@ -3067,7 +3063,7 @@ msgstr ""
 msgid "Create workspace"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:189
+#: lib/square_web/live/today_live.ex:196
 #, elixir-autogen, elixir-format
 msgid "Create your first listing"
 msgstr ""
@@ -3088,7 +3084,7 @@ msgstr ""
 msgid "Current password"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:540
+#: lib/square_web/live/rentals/rental_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Current term ends %{date} · %{rent} per month"
 msgstr ""
@@ -3103,21 +3099,17 @@ msgstr ""
 msgid "Custom domain (optional)"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:303
-#: lib/square_web/live/viewings/calendar_live.ex:482
-#: lib/square_web/live/viewings/calendar_live.ex:587
+#: lib/square_web/live/crm/enquiry_live.ex:323
+#: lib/square_web/live/crm/enquiry_live.ex:346
+#: lib/square_web/live/viewings/calendar_live.ex:495
+#: lib/square_web/live/viewings/calendar_live.ex:598
 #, elixir-autogen, elixir-format
 msgid "Customer"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:592
+#: lib/square_web/live/viewings/calendar_live.ex:603
 #, elixir-autogen, elixir-format
 msgid "Customer available"
-msgstr ""
-
-#: lib/square_web/live/viewings/calendar_live.ex:506
-#, elixir-autogen, elixir-format
-msgid "Customer available from"
 msgstr ""
 
 #: lib/square_web/live/crm/matching_components.ex:129
@@ -3125,8 +3117,8 @@ msgstr ""
 msgid "Customer preferences"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:58
-#: lib/square_web/live/crm/enquiry_live.ex:336
+#: lib/square_web/live/crm/components.ex:76
+#: lib/square_web/live/crm/enquiry_live.ex:379
 #, elixir-autogen, elixir-format
 msgid "Customer request"
 msgstr ""
@@ -3161,8 +3153,8 @@ msgstr ""
 msgid "Dark"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:223
-#: lib/square_web/live/rentals/rental_live.ex:477
+#: lib/square_web/live/appointments/visit_live.ex:224
+#: lib/square_web/live/rentals/rental_live.ex:490
 #, elixir-autogen, elixir-format
 msgid "Date"
 msgstr ""
@@ -3183,7 +3175,7 @@ msgstr ""
 msgid "Day to plan"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:700
+#: lib/square_web/live/rentals/rental_live.ex:713
 #, elixir-autogen, elixir-format
 msgid "Days before due date"
 msgstr ""
@@ -3210,8 +3202,8 @@ msgstr ""
 
 #: lib/square/activity.ex:39
 #: lib/square_web/live/crm/components.ex:21
-#: lib/square_web/live/rentals/rental_live.ex:315
-#: lib/square_web/live/rentals/rental_live.ex:598
+#: lib/square_web/live/rentals/rental_live.ex:327
+#: lib/square_web/live/rentals/rental_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Declined"
 msgstr ""
@@ -3242,7 +3234,7 @@ msgstr ""
 msgid "Deposit (RM)"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:396
+#: lib/square_web/live/rentals/rental_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Deposit carried forward"
 msgstr ""
@@ -3252,13 +3244,13 @@ msgstr ""
 msgid "Deposit returned on %{date}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:325
-#: lib/square_web/live/rentals/rental_live.ex:397
+#: lib/square_web/live/rentals/rental_live.ex:337
+#: lib/square_web/live/rentals/rental_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Deposit settled"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:326
+#: lib/square_web/live/rentals/rental_live.ex:338
 #, elixir-autogen, elixir-format
 msgid "Deposit to settle"
 msgstr ""
@@ -3293,7 +3285,7 @@ msgstr ""
 msgid "Description updated."
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:80
+#: lib/square_web/live/crm/components.ex:98
 #, elixir-autogen, elixir-format
 msgid "Desired move-in"
 msgstr ""
@@ -3339,7 +3331,7 @@ msgid "Document name"
 msgstr ""
 
 #: lib/square_web/live/passport/passport_live.ex:289
-#: lib/square_web/live/rentals/rental_live.ex:426
+#: lib/square_web/live/rentals/rental_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Documents"
 msgstr ""
@@ -3385,7 +3377,7 @@ msgstr ""
 msgid "Draft"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:429
+#: lib/square_web/live/rentals/rental_live.ex:442
 #, elixir-autogen, elixir-format
 msgid "Draft agreement"
 msgstr ""
@@ -3416,7 +3408,7 @@ msgid "Draft outreach"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:9
-#: lib/square_web/live/crm/enquiry_live.ex:471
+#: lib/square_web/live/crm/enquiry_live.ex:516
 #, elixir-autogen, elixir-format
 msgid "Draft reply"
 msgstr ""
@@ -3431,7 +3423,7 @@ msgstr ""
 msgid "Draft tenancy terms"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:11
+#: lib/square_web/live/search_live.ex:12
 #, elixir-autogen, elixir-format
 msgid "Draft with help"
 msgstr ""
@@ -3451,9 +3443,9 @@ msgstr ""
 msgid "Drive time"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:788
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:801
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Due"
 msgstr ""
@@ -3463,7 +3455,7 @@ msgstr ""
 msgid "Due %{date}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1026
+#: lib/square_web/live/rentals/rental_live.ex:1050
 #, elixir-autogen, elixir-format
 msgid "Due %{date} · Assigned to %{agent}"
 msgstr ""
@@ -3478,11 +3470,6 @@ msgstr ""
 msgid "Due by %{time} MYT"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:132
-#, elixir-autogen, elixir-format
-msgid "Due on date"
-msgstr ""
-
 #: lib/square_web/live/portals/portal_live.ex:304
 #, elixir-autogen, elixir-format
 msgid "Due on day %{day}"
@@ -3495,11 +3482,10 @@ msgstr ""
 
 #: lib/square_web/live/portals/portal_live.ex:113
 #: lib/square_web/live/portals/portal_live.ex:315
-#: lib/square_web/live/rentals/rental_live.ex:649
-#: lib/square_web/live/rentals/rental_live.ex:679
-#: lib/square_web/live/rentals/rental_live.ex:757
-#: lib/square_web/live/rentals/rental_live.ex:804
-#: lib/square_web/live/today_live.ex:7
+#: lib/square_web/live/rentals/rental_live.ex:662
+#: lib/square_web/live/rentals/rental_live.ex:692
+#: lib/square_web/live/rentals/rental_live.ex:770
+#: lib/square_web/live/rentals/rental_live.ex:817
 #, elixir-autogen, elixir-format
 msgid "Due today"
 msgstr ""
@@ -3519,12 +3505,13 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:24
+#: lib/square_web/live/search_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Edit agency"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:204
+#: lib/square_web/live/crm/contact_live.ex:212
+#: lib/square_web/live/crm/contact_live.ex:233
 #, elixir-autogen, elixir-format
 msgid "Edit contact"
 msgstr ""
@@ -3549,9 +3536,10 @@ msgstr ""
 msgid "Either"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:269
-#: lib/square_web/live/crm/contact_live.ex:346
-#: lib/square_web/live/inventory/public_live.ex:594
+#: lib/square_web/live/appointments/visit_live.ex:272
+#: lib/square_web/live/crm/contact_live.ex:377
+#: lib/square_web/live/crm/enquiry_live.ex:338
+#: lib/square_web/live/inventory/public_live.ex:604
 #, elixir-autogen, elixir-format
 msgid "Email"
 msgstr ""
@@ -3571,7 +3559,7 @@ msgstr ""
 msgid "End cover? Work already transferred will stay with the covering colleague."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:612
+#: lib/square_web/live/rentals/rental_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "End date"
 msgstr ""
@@ -3581,22 +3569,22 @@ msgstr ""
 msgid "English voice note · MP3, M4A, WAV, WebM or OGG · 2 minutes, 8 MB"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:561
+#: lib/square_web/live/inventory/public_live.ex:570
 #, elixir-autogen, elixir-format
 msgid "Enquire"
 msgstr ""
 
 #: lib/square/activity.ex:379
 #: lib/square_web/components/layouts.ex:17
-#: lib/square_web/live/crm/enquiry_live.ex:24
-#: lib/square_web/live/crm/enquiry_live.ex:278
-#: lib/square_web/live/crm/enquiry_live.ex:389
+#: lib/square_web/live/crm/enquiry_live.ex:26
+#: lib/square_web/live/crm/enquiry_live.ex:299
+#: lib/square_web/live/crm/enquiry_live.ex:436
 #: lib/square_web/live/tools/transfer_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "Enquiries"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:281
+#: lib/square_web/live/crm/contact_live.ex:310
 #, elixir-autogen, elixir-format
 msgid "Enquiries and preferences"
 msgstr ""
@@ -3613,13 +3601,13 @@ msgstr ""
 
 #: lib/square/activity.ex:248
 #: lib/square/communications.ex:41
-#: lib/square/viewings.ex:396
-#: lib/square/viewings.ex:397
+#: lib/square/viewings.ex:405
+#: lib/square/viewings.ex:406
 #, elixir-autogen, elixir-format
 msgid "Enquiry closed or listing withdrawn"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:541
+#: lib/square_web/live/inventory/public_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Enquiry received"
 msgstr ""
@@ -3664,12 +3652,14 @@ msgstr ""
 msgid "Enter a payment reference up to 140 characters."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:114
+#: lib/square/rentals/ledger.ex:116
 #, elixir-autogen, elixir-format
 msgid "Enter a payment reference."
 msgstr ""
 
 #: lib/square/crm.ex:209
+#: lib/square_web/live/crm/contact_live.ex:383
+#: lib/square_web/live/crm/enquiry_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Enter a phone number or email address."
 msgstr ""
@@ -3684,7 +3674,7 @@ msgstr ""
 msgid "Enter a positive RM amount with at most two decimal places."
 msgstr ""
 
-#: lib/square/crm.ex:952
+#: lib/square/crm.ex:958
 #, elixir-autogen, elixir-format
 msgid "Enter a positive RM amount with up to two decimal places."
 msgstr ""
@@ -3739,7 +3729,7 @@ msgstr ""
 msgid "Enter a template name and a message of up to 1,800 characters."
 msgstr ""
 
-#: lib/square/crm.ex:956
+#: lib/square/crm.ex:962
 #, elixir-autogen, elixir-format
 msgid "Enter a valid RM amount."
 msgstr ""
@@ -3754,8 +3744,8 @@ msgstr ""
 msgid "Enter a valid date and start time."
 msgstr ""
 
-#: lib/square/crm.ex:963
-#: lib/square/crm.ex:967
+#: lib/square/crm.ex:969
+#: lib/square/crm.ex:973
 #, elixir-autogen, elixir-format
 msgid "Enter a valid date."
 msgstr ""
@@ -3790,7 +3780,7 @@ msgstr ""
 msgid "Enter an agency name."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:104
+#: lib/square/rentals/ledger.ex:106
 #, elixir-autogen, elixir-format
 msgid "Enter an amount above zero."
 msgstr ""
@@ -3815,7 +3805,7 @@ msgstr ""
 msgid "Enter both dates."
 msgstr ""
 
-#: lib/square/viewings.ex:310
+#: lib/square/viewings.ex:319
 #, elixir-autogen, elixir-format
 msgid "Enter feedback of up to 1,500 characters."
 msgstr ""
@@ -3840,7 +3830,7 @@ msgstr ""
 msgid "Enter the agreed rate to see the split."
 msgstr ""
 
-#: lib/square/crm.ex:634
+#: lib/square/crm.ex:640
 #, elixir-autogen, elixir-format
 msgid "Enter the agreed sale value."
 msgstr ""
@@ -3890,7 +3880,7 @@ msgstr ""
 msgid "Enter the one-time code from your manager. It expires after 24 hours."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:262
+#: lib/square_web/live/rentals/rental_live.ex:274
 #, elixir-autogen, elixir-format
 msgid "Enter the promised payment date."
 msgstr ""
@@ -3910,12 +3900,12 @@ msgstr ""
 msgid "Enter your question."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:501
+#: lib/square_web/live/rentals/rental_live.ex:514
 #, elixir-autogen, elixir-format
 msgid "Enter zero up to %{amount}."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:724
+#: lib/square_web/live/rentals/rental_live.ex:737
 #, elixir-autogen, elixir-format
 msgid "Escalate after (days late)"
 msgstr ""
@@ -3945,7 +3935,7 @@ msgstr ""
 msgid "Expected four columns"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:327
+#: lib/square_web/live/rentals/rental_live.ex:339
 #, elixir-autogen, elixir-format
 msgid "Expired"
 msgstr ""
@@ -3972,8 +3962,8 @@ msgstr ""
 
 #: lib/square_web/live/communications/message_live.ex:302
 #: lib/square_web/live/crm/components.ex:33
-#: lib/square_web/live/rentals/rental_live.ex:320
-#: lib/square_web/live/viewings/calendar_live.ex:553
+#: lib/square_web/live/rentals/rental_live.ex:332
+#: lib/square_web/live/viewings/calendar_live.ex:564
 #, elixir-autogen, elixir-format
 msgid "Failed"
 msgstr ""
@@ -4008,12 +3998,12 @@ msgstr ""
 msgid "February"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:601
+#: lib/square_web/live/viewings/calendar_live.ex:612
 #, elixir-autogen, elixir-format
 msgid "Feedback"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:635
+#: lib/square_web/live/viewings/calendar_live.ex:646
 #, elixir-autogen, elixir-format
 msgid "Feedback and next action"
 msgstr ""
@@ -4033,22 +4023,22 @@ msgstr ""
 msgid "Fill from document"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:167
+#: lib/square_web/live/today_live.ex:174
 #, elixir-autogen, elixir-format
 msgid "Filter by agent"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:175
+#: lib/square_web/live/today_live.ex:182
 #, elixir-autogen, elixir-format
 msgid "Filter by property"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:153
+#: lib/square_web/live/crm/contact_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "Filter by role"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:343
+#: lib/square_web/live/crm/enquiry_live.ex:390
 #, elixir-autogen, elixir-format
 msgid "Filter by stage"
 msgstr ""
@@ -4063,17 +4053,17 @@ msgstr ""
 msgid "Filter outbox"
 msgstr ""
 
-#: lib/square_web/live/crm/owner_live.ex:44
+#: lib/square_web/live/crm/owner_live.ex:48
 #, elixir-autogen, elixir-format
 msgid "Filter owner stage"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:413
+#: lib/square_web/live/crm/enquiry_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Find matches"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:12
+#: lib/square_web/live/search_live.ex:13
 #, elixir-autogen, elixir-format
 msgid "Find opportunities"
 msgstr ""
@@ -4099,7 +4089,7 @@ msgstr ""
 msgid "First invoice on %{date}. Stop renewal at any time."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:708
+#: lib/square_web/live/rentals/rental_live.ex:721
 #, elixir-autogen, elixir-format
 msgid "First late notice (days)"
 msgstr ""
@@ -4115,8 +4105,8 @@ msgid "Fixed amount"
 msgstr ""
 
 #: lib/square_web/live/crm/components.ex:41
-#: lib/square_web/live/crm/components.ex:132
-#: lib/square_web/live/crm/components.ex:136
+#: lib/square_web/live/crm/components.ex:150
+#: lib/square_web/live/crm/components.ex:154
 #: lib/square_web/live/crm/matching_components.ex:150
 #: lib/square_web/live/crm/matching_components.ex:237
 #, elixir-autogen, elixir-format
@@ -4133,7 +4123,7 @@ msgstr ""
 msgid "Follow up after viewing"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:602
+#: lib/square_web/live/viewings/calendar_live.ex:613
 #, elixir-autogen, elixir-format
 msgid "Follow up on %{date}"
 msgstr ""
@@ -4145,9 +4135,9 @@ msgid "Follow-up"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:514
-#: lib/square_web/live/crm/contact_live.ex:252
-#: lib/square_web/live/crm/enquiry_live.ex:534
-#: lib/square_web/live/viewings/calendar_live.ex:643
+#: lib/square_web/live/crm/contact_live.ex:281
+#: lib/square_web/live/crm/enquiry_live.ex:579
+#: lib/square_web/live/viewings/calendar_live.ex:654
 #, elixir-autogen, elixir-format
 msgid "Follow-up date"
 msgstr ""
@@ -4169,10 +4159,10 @@ msgstr ""
 
 #: lib/square/activity.ex:397
 #: lib/square/crm/matching.ex:81
-#: lib/square/discovery/filter.ex:25
+#: lib/square/discovery/filter.ex:39
 #: lib/square_web/live/discovery/components.ex:134
 #: lib/square_web/live/inventory/listing_live.ex:820
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #: lib/square_web/live/stock/brochure_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "For rent"
@@ -4180,10 +4170,10 @@ msgstr ""
 
 #: lib/square/activity.ex:397
 #: lib/square/crm/matching.ex:81
-#: lib/square/discovery/filter.ex:25
+#: lib/square/discovery/filter.ex:39
 #: lib/square_web/live/discovery/components.ex:132
 #: lib/square_web/live/inventory/listing_live.ex:820
-#: lib/square_web/live/inventory/public_live.ex:390
+#: lib/square_web/live/inventory/public_live.ex:392
 #: lib/square_web/live/stock/brochure_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "For sale"
@@ -4220,6 +4210,7 @@ msgid "Friday"
 msgstr ""
 
 #: lib/square_web/live/portals/portal_live.ex:223
+#: lib/square_web/live/viewings/calendar_live.ex:519
 #, elixir-autogen, elixir-format
 msgid "From"
 msgstr ""
@@ -4232,7 +4223,7 @@ msgstr ""
 msgid "From %{date}"
 msgstr ""
 
-#: lib/square/discovery/filter.ex:20
+#: lib/square/discovery/filter.ex:34
 #, elixir-autogen, elixir-format
 msgid "From RM%{amount}"
 msgstr ""
@@ -4242,14 +4233,14 @@ msgstr ""
 msgid "From month"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:337
+#: lib/square_web/live/crm/contact_live.ex:360
 #: lib/square_web/live/team_live.ex:140
 #: lib/square_web/live/team_live.ex:197
 #, elixir-autogen, elixir-format
 msgid "Full name"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1145
+#: lib/square_web/live/rentals/rental_live.ex:1169
 #, elixir-autogen, elixir-format
 msgid "Full rent applies to each calendar month, including partial months. Billing dates move to the last day of shorter months."
 msgstr ""
@@ -4270,7 +4261,7 @@ msgstr ""
 msgid "Furnishing"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:807
+#: lib/square_web/live/rentals/rental_live.ex:820
 #, elixir-autogen, elixir-format
 msgid "Future"
 msgstr ""
@@ -4280,7 +4271,7 @@ msgstr ""
 msgid "Future invoices stopped."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:758
+#: lib/square_web/live/rentals/rental_live.ex:771
 #, elixir-autogen, elixir-format
 msgid "Future rent"
 msgstr ""
@@ -4305,12 +4296,12 @@ msgstr ""
 msgid "Get owner link"
 msgstr ""
 
-#: lib/square/crm.ex:612
+#: lib/square/crm.ex:618
 #, elixir-autogen, elixir-format
 msgid "Give a reason for closing this enquiry."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:174
+#: lib/square/rentals/ledger.ex:176
 #, elixir-autogen, elixir-format
 msgid "Give a reason for the reversal."
 msgstr ""
@@ -4341,7 +4332,7 @@ msgstr ""
 msgid "Guest favourite"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:480
+#: lib/square_web/live/viewings/calendar_live.ex:493
 #, elixir-autogen, elixir-format
 msgid "Guest requested %{date} MYT."
 msgstr ""
@@ -4352,7 +4343,7 @@ msgid "Handle assigned enquiries, listings, contacts, viewings and rent. Team ac
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:11
-#: lib/square_web/live/crm/enquiry_live.ex:419
+#: lib/square_web/live/crm/enquiry_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Handover"
 msgstr ""
@@ -4367,19 +4358,19 @@ msgstr ""
 msgid "Have you sent this message yourself?"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:472
+#: lib/square_web/live/inventory/public_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Highest price"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:97
+#: lib/square_web/live/crm/components.ex:115
 #: lib/square_web/live/maintenance/maintenance_live.ex:330
 #: lib/square_web/live/passport/passport_live.ex:290
 #, elixir-autogen, elixir-format
 msgid "History"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:14
+#: lib/square_web/live/search_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "History, documents and inspections"
 msgstr ""
@@ -4389,17 +4380,17 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:118
+#: lib/square_web/live/inventory/public_live.ex:119
 #, elixir-autogen, elixir-format
 msgid "Homes in %{market}"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:258
+#: lib/square_web/live/appointments/visit_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "How can the agent reach you? Enter a phone number or email."
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:364
+#: lib/square_web/live/crm/contact_live.ex:403
 #, elixir-autogen, elixir-format
 msgid "I checked the matching details and this is a different person."
 msgstr ""
@@ -4409,7 +4400,7 @@ msgstr ""
 msgid "I sent it"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:738
+#: lib/square_web/live/rentals/rental_live.ex:751
 #, elixir-autogen, elixir-format
 msgid "If unpaid on %{date}, pause and assign a review."
 msgstr ""
@@ -4439,7 +4430,7 @@ msgstr ""
 msgid "Import my viewings once, or subscribe to a private link that shows busy times only. Calendar apps must be able to reach this server."
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:23
+#: lib/square_web/live/search_live.ex:24
 #, elixir-autogen, elixir-format
 msgid "Import or export"
 msgstr ""
@@ -4461,7 +4452,7 @@ msgstr ""
 msgid "Inbox views"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:12
+#: lib/square_web/live/search_live.ex:13
 #, elixir-autogen, elixir-format
 msgid "Inbox, mentions and suggested follow-ups"
 msgstr ""
@@ -4507,7 +4498,7 @@ msgid "Inspection"
 msgstr ""
 
 #: lib/square_web/live/passport/passport_live.ex:288
-#: lib/square_web/live/rentals/rental_live.ex:423
+#: lib/square_web/live/rentals/rental_live.ex:436
 #, elixir-autogen, elixir-format
 msgid "Inspections"
 msgstr ""
@@ -4524,8 +4515,8 @@ msgstr ""
 
 #: lib/square/activity.ex:38
 #: lib/square_web/live/crm/components.ex:20
-#: lib/square_web/live/rentals/rental_live.ex:314
-#: lib/square_web/live/rentals/rental_live.ex:598
+#: lib/square_web/live/rentals/rental_live.ex:326
+#: lib/square_web/live/rentals/rental_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Interested"
 msgstr ""
@@ -4545,7 +4536,7 @@ msgstr ""
 msgid "Invalid or expired code. Ask your manager for a new setup code."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:197
+#: lib/square_web/live/today_live.ex:204
 #: lib/square_web/live/tools/coverage_live.ex:115
 #, elixir-autogen, elixir-format
 msgid "Invite a colleague"
@@ -4556,7 +4547,7 @@ msgstr ""
 msgid "Invite a team member"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:21
+#: lib/square_web/live/search_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Invite a teammate"
 msgstr ""
@@ -4606,7 +4597,7 @@ msgstr ""
 msgid "Invoices"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:68
+#: lib/square_web/live/crm/components.ex:86
 #, elixir-autogen, elixir-format
 msgid "It may have been reassigned or removed."
 msgstr ""
@@ -4646,12 +4637,12 @@ msgstr ""
 msgid "Keep a local record of your agency's service fees. No money is collected here."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:291
+#: lib/square_web/live/appointments/visit_live.ex:294
 #, elixir-autogen, elixir-format
 msgid "Keep current time"
 msgstr ""
 
-#: lib/square/crm.ex:987
+#: lib/square/crm.ex:993
 #, elixir-autogen, elixir-format
 msgid "Keep each entry within %{limit} characters."
 msgstr ""
@@ -4671,12 +4662,12 @@ msgstr ""
 msgid "Keep photo %{number}"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:499
+#: lib/square_web/live/crm/enquiry_live.ex:544
 #, elixir-autogen, elixir-format
 msgid "Keep separate"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:313
+#: lib/square_web/live/appointments/visit_live.ex:316
 #, elixir-autogen, elixir-format
 msgid "Keep this link private. Anyone with it can change your viewing."
 msgstr ""
@@ -4686,7 +4677,7 @@ msgstr ""
 msgid "Keep this link private. It expires %{date} at %{time} MYT."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:439
+#: lib/square_web/live/rentals/rental_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Keys returned %{date}"
 msgstr ""
@@ -4722,7 +4713,7 @@ msgstr ""
 msgid "Last day away"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:584
+#: lib/square_web/live/rentals/rental_live.ex:597
 #, elixir-autogen, elixir-format
 msgid "Last response · %{status}"
 msgstr ""
@@ -4762,7 +4753,7 @@ msgstr ""
 msgid "Leave"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:22
+#: lib/square_web/live/search_live.ex:23
 #, elixir-autogen, elixir-format
 msgid "Leave and handover"
 msgstr ""
@@ -4772,7 +4763,7 @@ msgstr ""
 msgid "Leave blank to keep your current website address."
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:647
+#: lib/square_web/live/viewings/calendar_live.ex:658
 #, elixir-autogen, elixir-format
 msgid "Leave blank to move a completed viewing to negotiation. A no-show needs a follow-up date."
 msgstr ""
@@ -4786,7 +4777,7 @@ msgstr ""
 msgid "Leave cover"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:582
+#: lib/square_web/live/inventory/public_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Leave your name and either an email or phone number."
 msgstr ""
@@ -4801,25 +4792,25 @@ msgstr ""
 msgid "Limit (RM)"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:191
+#: lib/square_web/live/today_live.ex:198
 #, elixir-autogen, elixir-format
 msgid "Link an owner, add the property details and photos, then preview the listing before it goes public."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:516
+#: lib/square_web/live/inventory/public_live.ex:518
 #, elixir-autogen, elixir-format
 msgid "Link copied"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:492
+#: lib/square_web/live/crm/enquiry_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Link this enquiry to the selected contact?"
 msgstr ""
 
 #: lib/square/activity.ex:172
 #: lib/square/insights/rules.ex:256
-#: lib/square_web/live/crm/contact_live.ex:274
-#: lib/square_web/live/crm/enquiry_live.ex:313
+#: lib/square_web/live/crm/contact_live.ex:303
+#: lib/square_web/live/crm/enquiry_live.ex:356
 #, elixir-autogen, elixir-format
 msgid "Listing"
 msgstr ""
@@ -4846,7 +4837,7 @@ msgid "Listing history"
 msgstr ""
 
 #: lib/square/communications.ex:44
-#: lib/square/viewings.ex:479
+#: lib/square/viewings.ex:488
 #, elixir-autogen, elixir-format
 msgid "Listing or enquiry is no longer available"
 msgstr ""
@@ -4923,7 +4914,7 @@ msgid "Longitude"
 msgstr ""
 
 #: lib/square_web/live/crm/matching_components.ex:134
-#: lib/square_web/live/inventory/public_live.ex:389
+#: lib/square_web/live/inventory/public_live.ex:391
 #, elixir-autogen, elixir-format
 msgid "Looking to"
 msgstr ""
@@ -4939,7 +4930,7 @@ msgstr ""
 msgid "Lost the link? Replacing it disables the previous one."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:471
+#: lib/square_web/live/inventory/public_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Lowest price"
 msgstr ""
@@ -4954,7 +4945,7 @@ msgstr ""
 msgid "Maintenance"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:13
+#: lib/square_web/live/search_live.ex:14
 #, elixir-autogen, elixir-format
 msgid "Maintenance and expenses"
 msgstr ""
@@ -4990,12 +4981,12 @@ msgstr ""
 msgid "Manage permissions"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:273
+#: lib/square_web/live/today_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Manage task"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:272
+#: lib/square_web/live/today_live.ex:280
 #, elixir-autogen, elixir-format
 msgid "Manage task %{title}"
 msgstr ""
@@ -5010,12 +5001,12 @@ msgstr ""
 msgid "Manage users and access, see agency records and history, reassign work and configure rent reminders."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:350
+#: lib/square_web/live/rentals/rental_live.ex:362
 #, elixir-autogen, elixir-format
 msgid "Managed by %{agent}"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:133
+#: lib/square_web/components/layouts.ex:135
 #: lib/square_web/live/account_live.ex:33
 #: lib/square_web/live/login_live.ex:103
 #: lib/square_web/live/team_live.ex:158
@@ -5036,13 +5027,13 @@ msgstr ""
 msgid "Manual send recorded."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:448
+#: lib/square_web/live/inventory/public_live.ex:450
 #, elixir-autogen, elixir-format
 msgid "Map"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:442
-#: lib/square_web/live/inventory/public_live.ex:447
+#: lib/square_web/live/inventory/public_live.ex:444
+#: lib/square_web/live/inventory/public_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "Map & travel"
 msgstr ""
@@ -5057,7 +5048,7 @@ msgstr ""
 msgid "March"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:643
+#: lib/square_web/live/rentals/rental_live.ex:656
 #, elixir-autogen, elixir-format
 msgid "Mark a rental enquiry as won to start a tenancy."
 msgstr ""
@@ -5073,7 +5064,7 @@ msgstr ""
 msgid "Mark read"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:325
+#: lib/square_web/live/inventory/public_live.ex:327
 #, elixir-autogen, elixir-format
 msgid "Mark seen"
 msgstr ""
@@ -5131,7 +5122,7 @@ msgstr ""
 msgid "Matches for %{name}"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:427
+#: lib/square_web/live/inventory/public_live.ex:429
 #, elixir-autogen, elixir-format
 msgid "Max price (RM)"
 msgstr ""
@@ -5147,12 +5138,12 @@ msgstr ""
 msgid "Meeting location"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:590
+#: lib/square_web/live/viewings/calendar_live.ex:601
 #, elixir-autogen, elixir-format
 msgid "Meeting point"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:514
+#: lib/square_web/live/viewings/calendar_live.ex:525
 #, elixir-autogen, elixir-format
 msgid "Meeting point shared with customer"
 msgstr ""
@@ -5167,7 +5158,7 @@ msgstr ""
 msgid "Mention a colleague"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:77
+#: lib/square_web/components/layouts.ex:78
 #, elixir-autogen, elixir-format
 msgid "Menu"
 msgstr ""
@@ -5177,14 +5168,14 @@ msgstr ""
 msgid "Merge fields"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:493
+#: lib/square_web/live/crm/enquiry_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Merge with %{name}"
 msgstr ""
 
 #: lib/square_web/live/communications/message_live.ex:401
 #: lib/square_web/live/communications/message_live.ex:652
-#: lib/square_web/live/inventory/public_live.ex:623
+#: lib/square_web/live/inventory/public_live.ex:617
 #, elixir-autogen, elixir-format
 msgid "Message"
 msgstr ""
@@ -5207,22 +5198,17 @@ msgstr ""
 msgid "Messages"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:851
+#: lib/square_web/live/rentals/rental_live.ex:875
 #, elixir-autogen, elixir-format
 msgid "Method"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:418
+#: lib/square_web/live/inventory/public_live.ex:420
 #, elixir-autogen, elixir-format
 msgid "Min price (RM)"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:496
-#, elixir-autogen, elixir-format
-msgid "Minutes"
-msgstr ""
-
-#: lib/square_web/live/rentals/rental_live.ex:1037
+#: lib/square_web/live/rentals/rental_live.ex:1061
 #, elixir-autogen, elixir-format
 msgid "Missed promise"
 msgstr ""
@@ -5242,28 +5228,28 @@ msgstr ""
 msgid "Monday"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:779
-#: lib/square_web/live/rentals/rental_live.ex:788
+#: lib/square_web/live/rentals/rental_live.ex:792
+#: lib/square_web/live/rentals/rental_live.ex:801
 #, elixir-autogen, elixir-format
 msgid "Month"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:774
+#: lib/square_web/live/rentals/rental_live.ex:787
 #, elixir-autogen, elixir-format
 msgid "Monthly charges"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:306
-#: lib/square_web/live/rentals/rental_live.ex:647
-#: lib/square_web/live/rentals/rental_live.ex:673
-#: lib/square_web/live/rentals/rental_live.ex:1137
+#: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:686
+#: lib/square_web/live/rentals/rental_live.ex:1161
 #, elixir-autogen, elixir-format
 msgid "Monthly rent"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:465
 #: lib/square_web/live/conversion_live.ex:178
-#: lib/square_web/live/rentals/rental_live.ex:619
+#: lib/square_web/live/rentals/rental_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Monthly rent (RM)"
 msgstr ""
@@ -5310,8 +5296,8 @@ msgstr ""
 msgid "Move-in"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:139
-#: lib/square_web/live/inventory/public_live.ex:614
+#: lib/square_web/live/crm/components.ex:157
+#: lib/square_web/live/inventory/public_live.ex:631
 #, elixir-autogen, elixir-format
 msgid "Move-in date"
 msgstr ""
@@ -5322,7 +5308,7 @@ msgstr ""
 msgid "Move-out"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:439
+#: lib/square_web/live/rentals/rental_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Moved in %{date}"
 msgstr ""
@@ -5332,14 +5318,14 @@ msgstr ""
 msgid "Moved out %{date}"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:130
+#: lib/square_web/components/layouts.ex:132
 #: lib/square_web/live/account_live.ex:9
 #: lib/square_web/live/account_live.ex:21
 #, elixir-autogen, elixir-format
 msgid "My account"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:18
+#: lib/square_web/live/search_live.ex:19
 #, elixir-autogen, elixir-format
 msgid "My account and sign out"
 msgstr ""
@@ -5364,7 +5350,7 @@ msgstr ""
 msgid "Names, email addresses, phones and roles."
 msgstr ""
 
-#: lib/square/discovery/filter.ex:22
+#: lib/square/discovery/filter.ex:36
 #, elixir-autogen, elixir-format
 msgid "Near %{area}"
 msgstr ""
@@ -5407,16 +5393,22 @@ msgstr ""
 msgid "New"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:135
+#: lib/square_web/live/crm/contact_live.ex:33
+#: lib/square_web/live/crm/contact_live.ex:167
+#: lib/square_web/live/crm/enquiry_live.ex:330
+#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "New contact"
 msgstr ""
 
 #: lib/square_web/controllers/install_controller.ex:16
-#: lib/square_web/live/crm/contact_live.ex:213
-#: lib/square_web/live/crm/enquiry_live.ex:279
-#: lib/square_web/live/crm/enquiry_live.ex:285
-#: lib/square_web/live/today_live.ex:231
+#: lib/square_web/live/crm/contact_live.ex:242
+#: lib/square_web/live/crm/enquiry_live.ex:299
+#: lib/square_web/live/crm/enquiry_live.ex:305
+#: lib/square_web/live/search_live.ex:92
+#: lib/square_web/live/today_live.ex:239
+#: lib/square_web/live/viewings/calendar_live.ex:454
 #, elixir-autogen, elixir-format
 msgid "New enquiry"
 msgstr ""
@@ -5432,7 +5424,7 @@ msgstr ""
 msgid "New match"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:323
+#: lib/square_web/live/inventory/public_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "New matches"
 msgstr ""
@@ -5448,7 +5440,7 @@ msgstr ""
 msgid "New password · 12 or more characters"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:9
+#: lib/square_web/live/search_live.ex:10
 #, elixir-autogen, elixir-format
 msgid "New property for rent or sale"
 msgstr ""
@@ -5469,8 +5461,8 @@ msgid "Next"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:507
-#: lib/square_web/live/crm/contact_live.ex:254
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/crm/contact_live.ex:283
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Next action"
 msgstr ""
@@ -5480,7 +5472,7 @@ msgstr ""
 msgid "Next day"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:527
+#: lib/square_web/live/viewings/calendar_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Next free slots"
 msgstr ""
@@ -5490,7 +5482,7 @@ msgstr ""
 msgid "Next invoice on %{date}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:605
+#: lib/square_web/live/rentals/rental_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "Next term begins %{date}. The parties, space, deposit and billing day stay the same."
 msgstr ""
@@ -5510,12 +5502,12 @@ msgstr ""
 msgid "No"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:368
+#: lib/square_web/live/crm/enquiry_live.ex:415
 #, elixir-autogen, elixir-format
 msgid "No action due"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:98
+#: lib/square_web/live/crm/components.ex:116
 #, elixir-autogen, elixir-format
 msgid "No activity recorded."
 msgstr ""
@@ -5550,7 +5542,7 @@ msgstr ""
 msgid "No contacts in this segment."
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:167
+#: lib/square_web/live/crm/contact_live.ex:191
 #, elixir-autogen, elixir-format
 msgid "No contacts with this role."
 msgstr ""
@@ -5570,27 +5562,27 @@ msgstr ""
 msgid "No dismissed items still apply."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:357
+#: lib/square_web/live/crm/enquiry_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "No enquiries at this stage."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:551
+#: lib/square_web/live/inventory/public_live.ex:556
 #, elixir-autogen, elixir-format
 msgid "No enquiry has been recorded."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:236
+#: lib/square_web/live/appointments/visit_live.ex:237
 #, elixir-autogen, elixir-format
 msgid "No free times that day. Try another date."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:492
+#: lib/square_web/live/inventory/public_live.ex:494
 #, elixir-autogen, elixir-format
 msgid "No homes are available in %{market} right now."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:494
+#: lib/square_web/live/inventory/public_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "No homes match these filters."
 msgstr ""
@@ -5615,7 +5607,7 @@ msgstr ""
 msgid "No map locations for these filters."
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:91
+#: lib/square_web/live/search_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "No matches."
 msgstr ""
@@ -5635,7 +5627,7 @@ msgstr ""
 msgid "No messages here yet."
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:663
+#: lib/square_web/live/viewings/calendar_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "No notices were scheduled."
 msgstr ""
@@ -5655,7 +5647,7 @@ msgstr ""
 msgid "No owner conversation logged for %{days} days. Share a property update."
 msgstr ""
 
-#: lib/square_web/live/crm/owner_live.ex:53
+#: lib/square_web/live/crm/owner_live.ex:57
 #, elixir-autogen, elixir-format
 msgid "No owners at this stage."
 msgstr ""
@@ -5670,7 +5662,7 @@ msgstr ""
 msgid "No payments recorded yet."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:891
+#: lib/square_web/live/rentals/rental_live.ex:915
 #, elixir-autogen, elixir-format
 msgid "No payments recorded."
 msgstr ""
@@ -5761,15 +5753,15 @@ msgstr ""
 msgid "No viewings this week. Start from an open enquiry to book one."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:313
+#: lib/square_web/live/today_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "No work matches these filters."
 msgstr ""
 
 #: lib/square/activity.ex:61
-#: lib/square/viewings.ex:506
+#: lib/square/viewings.ex:515
 #: lib/square_web/live/crm/components.ex:9
-#: lib/square_web/live/viewings/calendar_live.ex:631
+#: lib/square_web/live/viewings/calendar_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "No-show"
 msgstr ""
@@ -5861,7 +5853,7 @@ msgstr ""
 msgid "October"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:458
+#: lib/square_web/live/crm/enquiry_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "Off market"
 msgstr ""
@@ -5887,7 +5879,7 @@ msgstr ""
 msgid "Offer another viewing"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:561
+#: lib/square_web/live/rentals/rental_live.ex:574
 #, elixir-autogen, elixir-format
 msgid "Offer closed. New terms need a new tenancy."
 msgstr ""
@@ -5902,7 +5894,7 @@ msgstr ""
 msgid "Old split voided. Change the amounts and save the new split."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:564
+#: lib/square_web/live/rentals/rental_live.ex:577
 #, elixir-autogen, elixir-format
 msgid "Once signed, activate to reserve the space and carry over the deposit. Billing starts with the first unbilled month."
 msgstr ""
@@ -5912,7 +5904,7 @@ msgstr ""
 msgid "Only %{amount} remains due for this recipient."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:130
+#: lib/square/rentals/ledger.ex:132
 #, elixir-autogen, elixir-format
 msgid "Only %{amount} remains outstanding. Excess payments cannot be recorded."
 msgstr ""
@@ -5949,7 +5941,7 @@ msgstr ""
 msgid "Open %{name}’s enquiry in a new tab"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:14
+#: lib/square_web/live/search_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "Open a property"
 msgstr ""
@@ -5959,12 +5951,12 @@ msgstr ""
 msgid "Open a record and choose Team notes to start a conversation."
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:15
+#: lib/square_web/live/search_live.ex:16
 #, elixir-autogen, elixir-format
 msgid "Open a tenancy"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:17
+#: lib/square_web/live/search_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Open an owner or tenant contact"
 msgstr ""
@@ -5997,12 +5989,12 @@ msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:298
 #: lib/square_web/live/insights/inbox_live.ex:96
-#: lib/square_web/live/viewings/calendar_live.ex:610
+#: lib/square_web/live/viewings/calendar_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "Open enquiry"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:322
+#: lib/square_web/live/today_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Open inbox →"
 msgstr ""
@@ -6018,12 +6010,12 @@ msgid "Open listing"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:611
-#: lib/square_web/live/crm/enquiry_live.ex:289
+#: lib/square_web/live/crm/enquiry_live.ex:312
 #, elixir-autogen, elixir-format
 msgid "Open listings"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:550
+#: lib/square_web/live/rentals/rental_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Open next term"
 msgstr ""
@@ -6049,7 +6041,7 @@ msgstr ""
 msgid "Open setup using the server address."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:449
+#: lib/square_web/live/crm/enquiry_live.ex:496
 #: lib/square_web/live/insights/inbox_live.ex:101
 #, elixir-autogen, elixir-format
 msgid "Open tenancy"
@@ -6061,7 +6053,8 @@ msgid "Open the renewed term to record a move-out."
 msgstr ""
 
 #: lib/square/assistant.ex:155
-#: lib/square_web/live/crm/enquiry_live.ex:438
+#: lib/square_web/live/crm/enquiry_live.ex:485
+#: lib/square_web/live/viewings/calendar_live.ex:469
 #, elixir-autogen, elixir-format
 msgid "Open viewing"
 msgstr ""
@@ -6086,7 +6079,7 @@ msgstr ""
 msgid "Original enquiry"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:310
+#: lib/square_web/live/rentals/rental_live.ex:322
 #, elixir-autogen, elixir-format
 msgid "Other"
 msgstr ""
@@ -6097,12 +6090,12 @@ msgid "Other fees (RM)"
 msgstr ""
 
 #: lib/square_web/live/communications/message_live.ex:7
-#: lib/square_web/live/crm/contact_live.ex:306
+#: lib/square_web/live/crm/contact_live.ex:335
 #, elixir-autogen, elixir-format
 msgid "Outbox"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:629
+#: lib/square_web/live/viewings/calendar_live.ex:640
 #, elixir-autogen, elixir-format
 msgid "Outcome"
 msgstr ""
@@ -6128,9 +6121,9 @@ msgstr ""
 
 #: lib/square_web/live/portals/portal_live.ex:112
 #: lib/square_web/live/portals/portal_live.ex:310
-#: lib/square_web/live/rentals/rental_live.ex:647
-#: lib/square_web/live/rentals/rental_live.ex:676
-#: lib/square_web/live/rentals/rental_live.ex:756
+#: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:689
+#: lib/square_web/live/rentals/rental_live.ex:769
 #, elixir-autogen, elixir-format
 msgid "Overdue"
 msgstr ""
@@ -6154,7 +6147,7 @@ msgstr ""
 #: lib/square_web/live/maintenance/maintenance_live.ex:208
 #: lib/square_web/live/passport/passport_components.ex:112
 #: lib/square_web/live/passport/passport_live.ex:301
-#: lib/square_web/live/rentals/rental_live.ex:1123
+#: lib/square_web/live/rentals/rental_live.ex:1147
 #: lib/square_web/live/tools/transfer_live.ex:243
 #, elixir-autogen, elixir-format
 msgid "Owner"
@@ -6171,7 +6164,7 @@ msgstr ""
 msgid "Owner approved quote"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:236
+#: lib/square_web/live/crm/contact_live.ex:265
 #, elixir-autogen, elixir-format
 msgid "Owner conversation"
 msgstr ""
@@ -6192,7 +6185,7 @@ msgstr ""
 msgid "Owner pipeline"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:117
+#: lib/square_web/live/crm/contact_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "Owner pipeline updated"
 msgstr ""
@@ -6209,7 +6202,7 @@ msgstr ""
 msgid "Owner record"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:249
+#: lib/square_web/live/crm/contact_live.ex:278
 #, elixir-autogen, elixir-format
 msgid "Owner stage"
 msgstr ""
@@ -6312,7 +6305,7 @@ msgstr ""
 msgid "Paste this private link into your calendar app. Shown once."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:969
+#: lib/square_web/live/rentals/rental_live.ex:993
 #, elixir-autogen, elixir-format
 msgid "Pause and assign a review on %{date} if unpaid."
 msgstr ""
@@ -6322,7 +6315,7 @@ msgstr ""
 msgid "Pause checks"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:988
+#: lib/square_web/live/rentals/rental_live.ex:1012
 #, elixir-autogen, elixir-format
 msgid "Pause reminders"
 msgstr ""
@@ -6337,31 +6330,30 @@ msgstr ""
 msgid "Paused · staff access changed"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:847
+#: lib/square_web/live/rentals/rental_live.ex:871
 #, elixir-autogen, elixir-format
 msgid "Payment date"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:338
-#: lib/square_web/live/rentals/rental_live.ex:890
+#: lib/square_web/live/rentals/rental_live.ex:914
 #, elixir-autogen, elixir-format
 msgid "Payment history"
 msgstr ""
 
 #: lib/square/activity.ex:111
-#: lib/square_web/live/rentals/rental_live.ex:1038
+#: lib/square_web/live/rentals/rental_live.ex:1062
 #, elixir-autogen, elixir-format
 msgid "Payment promised"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:956
+#: lib/square_web/live/rentals/rental_live.ex:980
 #, elixir-autogen, elixir-format
 msgid "Payment promised for %{date}."
 msgstr ""
 
 #: lib/square_web/live/brand/agency_live.ex:152
 #: lib/square_web/live/commissions/commission_live.ex:134
-#: lib/square_web/live/rentals/rental_live.ex:220
 #, elixir-autogen, elixir-format
 msgid "Payment recorded."
 msgstr ""
@@ -6377,7 +6369,7 @@ msgstr ""
 msgid "Payment reversed."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:232
+#: lib/square_web/live/rentals/rental_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Payment reversed. The allocations have been restored."
 msgstr ""
@@ -6412,9 +6404,10 @@ msgstr ""
 msgid "Permissions"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:262
-#: lib/square_web/live/crm/contact_live.ex:345
-#: lib/square_web/live/inventory/public_live.ex:600
+#: lib/square_web/live/appointments/visit_live.ex:265
+#: lib/square_web/live/crm/contact_live.ex:370
+#: lib/square_web/live/crm/enquiry_live.ex:337
+#: lib/square_web/live/inventory/public_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Phone"
 msgstr ""
@@ -6456,12 +6449,12 @@ msgstr ""
 msgid "Plan day"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:9
 #, elixir-autogen, elixir-format
 msgid "Plan visits"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:228
+#: lib/square_web/live/crm/contact_live.ex:257
 #: lib/square_web/live/passport/passport_components.ex:142
 #: lib/square_web/live/portals/portal_access_live.ex:6
 #: lib/square_web/live/portals/portal_access_live.ex:63
@@ -6479,12 +6472,12 @@ msgstr ""
 msgid "Portal unavailable"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:84
+#: lib/square_web/components/layouts.ex:85
 #, elixir-autogen, elixir-format
 msgid "Portfolio"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:476
+#: lib/square_web/live/crm/enquiry_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "Possible duplicate"
 msgstr ""
@@ -6499,9 +6492,9 @@ msgstr ""
 msgid "Posting…"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:81
-#: lib/square_web/live/crm/components.ex:136
-#: lib/square_web/live/inventory/public_live.ex:618
+#: lib/square_web/live/crm/components.ex:99
+#: lib/square_web/live/crm/components.ex:154
+#: lib/square_web/live/inventory/public_live.ex:635
 #, elixir-autogen, elixir-format
 msgid "Preferred areas"
 msgstr ""
@@ -6511,7 +6504,7 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:732
+#: lib/square_web/live/rentals/rental_live.ex:745
 #, elixir-autogen, elixir-format
 msgid "Preview for rent due %{date}"
 msgstr ""
@@ -6546,7 +6539,7 @@ msgstr ""
 msgid "Previous proposal withdrawn. Save new terms or update the tenant response."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:431
+#: lib/square_web/live/rentals/rental_live.ex:444
 #, elixir-autogen, elixir-format
 msgid "Previous term"
 msgstr ""
@@ -6578,7 +6571,7 @@ msgstr ""
 msgid "Print statement"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:217
+#: lib/square_web/live/today_live.ex:225
 #, elixir-autogen, elixir-format
 msgid "Priority queue"
 msgstr ""
@@ -6600,12 +6593,12 @@ msgstr ""
 
 #: lib/square_web/live/inventory/listing_live.ex:869
 #: lib/square_web/live/viewings/calendar_live.ex:281
-#: lib/square_web/live/viewings/calendar_live.ex:598
+#: lib/square_web/live/viewings/calendar_live.ex:609
 #, elixir-autogen, elixir-format
 msgid "Private notes"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:522
+#: lib/square_web/live/viewings/calendar_live.ex:533
 #, elixir-autogen, elixir-format
 msgid "Private notes for staff"
 msgstr ""
@@ -6621,7 +6614,7 @@ msgstr ""
 msgid "Private street address and unit"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:318
+#: lib/square_web/live/appointments/visit_live.ex:321
 #, elixir-autogen, elixir-format
 msgid "Private viewing link"
 msgstr ""
@@ -6641,7 +6634,7 @@ msgstr ""
 msgid "Promised on %{date}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1068
+#: lib/square_web/live/rentals/rental_live.ex:1092
 #, elixir-autogen, elixir-format
 msgid "Promised payment date"
 msgstr ""
@@ -6655,7 +6648,7 @@ msgstr ""
 msgid "Properties"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:266
+#: lib/square_web/live/crm/contact_live.ex:295
 #, elixir-autogen, elixir-format
 msgid "Properties and tenancies"
 msgstr ""
@@ -6664,19 +6657,19 @@ msgstr ""
 #: lib/square/passport.ex:53
 #: lib/square_web/live/maintenance/maintenance_live.ex:155
 #: lib/square_web/live/passport/passport_live.ex:220
-#: lib/square_web/live/rentals/rental_live.ex:422
+#: lib/square_web/live/rentals/rental_live.ex:435
 #: lib/square_web/live/statement_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Property"
 msgstr ""
 
 #: lib/square/communications.ex:46
-#: lib/square/viewings.ex:485
+#: lib/square/viewings.ex:494
 #, elixir-autogen, elixir-format
 msgid "Property access has changed since the viewing was confirmed"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:485
+#: lib/square_web/live/viewings/calendar_live.ex:498
 #, elixir-autogen, elixir-format
 msgid "Property access · MYT"
 msgstr ""
@@ -6696,7 +6689,7 @@ msgstr ""
 msgid "Property and space"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:647
+#: lib/square_web/live/rentals/rental_live.ex:660
 #, elixir-autogen, elixir-format
 msgid "Property and tenant"
 msgstr ""
@@ -6706,7 +6699,7 @@ msgstr ""
 msgid "Property comparison"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:572
+#: lib/square_web/live/inventory/public_live.ex:581
 #, elixir-autogen, elixir-format
 msgid "Property enquiry"
 msgstr ""
@@ -6733,7 +6726,7 @@ msgid "Property owner"
 msgstr ""
 
 #: lib/square_web/live/inventory/listing_live.ex:765
-#: lib/square_web/live/inventory/public_live.ex:408
+#: lib/square_web/live/inventory/public_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Property type"
 msgstr ""
@@ -6753,15 +6746,15 @@ msgstr ""
 msgid "Propose terms"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:541
+#: lib/square_web/live/viewings/calendar_live.ex:552
 #, elixir-autogen, elixir-format
 msgid "Propose viewing"
 msgstr ""
 
 #: lib/square/activity.ex:56
-#: lib/square/viewings.ex:507
+#: lib/square/viewings.ex:516
 #: lib/square_web/live/crm/components.ex:22
-#: lib/square_web/live/rentals/rental_live.ex:316
+#: lib/square_web/live/rentals/rental_live.ex:328
 #, elixir-autogen, elixir-format
 msgid "Proposed"
 msgstr ""
@@ -6771,7 +6764,7 @@ msgstr ""
 msgid "Proposed term saved."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:555
+#: lib/square_web/live/rentals/rental_live.ex:568
 #, elixir-autogen, elixir-format
 msgid "Proposed · %{start} to %{end} · %{rent} per month"
 msgstr ""
@@ -6809,7 +6802,7 @@ msgstr ""
 msgid "Public features, separated by commas"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:519
+#: lib/square_web/live/inventory/public_live.ex:521
 #, elixir-autogen, elixir-format
 msgid "Public link"
 msgstr ""
@@ -6819,7 +6812,7 @@ msgstr ""
 msgid "Public link ↗"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:457
+#: lib/square_web/live/crm/enquiry_live.ex:504
 #, elixir-autogen, elixir-format
 msgid "Public listing"
 msgstr ""
@@ -6854,7 +6847,7 @@ msgstr ""
 msgid "Public profile updated."
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:125
+#: lib/square_web/components/layouts.ex:127
 #, elixir-autogen, elixir-format
 msgid "Public site"
 msgstr ""
@@ -6870,7 +6863,7 @@ msgstr ""
 msgid "Publish"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:288
+#: lib/square_web/live/crm/enquiry_live.ex:311
 #, elixir-autogen, elixir-format
 msgid "Publish a listing before adding an enquiry."
 msgstr ""
@@ -6951,7 +6944,7 @@ msgstr ""
 msgid "Ready-to-copy message"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:987
+#: lib/square_web/live/rentals/rental_live.ex:1011
 #, elixir-autogen, elixir-format
 msgid "Reason for change"
 msgstr ""
@@ -6961,7 +6954,7 @@ msgstr ""
 msgid "Reason for correction"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:917
+#: lib/square_web/live/rentals/rental_live.ex:941
 #, elixir-autogen, elixir-format
 msgid "Reason for reversal"
 msgstr ""
@@ -6971,14 +6964,14 @@ msgstr ""
 msgid "Reason for the owner"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:493
+#: lib/square_web/live/rentals/rental_live.ex:506
 #, elixir-autogen, elixir-format
 msgid "Reason if keeping any deposit"
 msgstr ""
 
 #: lib/square_web/live/inventory/listing_live.ex:425
 #: lib/square_web/live/maintenance/maintenance_live.ex:230
-#: lib/square_web/live/today_live.ex:299
+#: lib/square_web/live/today_live.ex:307
 #, elixir-autogen, elixir-format
 msgid "Reassign"
 msgstr ""
@@ -7003,7 +6996,7 @@ msgstr ""
 msgid "Reassigned repair"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:858
+#: lib/square_web/live/rentals/rental_live.ex:882
 #, elixir-autogen, elixir-format
 msgid "Receipt or transfer ID"
 msgstr ""
@@ -7029,7 +7022,7 @@ msgstr ""
 msgid "Received %{amount}"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:82
+#: lib/square_web/live/search_live.ex:83
 #, elixir-autogen, elixir-format
 msgid "Recently opened"
 msgstr ""
@@ -7064,7 +7057,7 @@ msgstr ""
 msgid "Record a reason for this change."
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:13
+#: lib/square_web/live/search_live.ex:14
 #, elixir-autogen, elixir-format
 msgid "Record a repair"
 msgstr ""
@@ -7075,30 +7068,30 @@ msgstr ""
 msgid "Record completion"
 msgstr ""
 
-#: lib/square_web/live/crm/owner_live.ex:66
+#: lib/square_web/live/crm/owner_live.ex:70
 #, elixir-autogen, elixir-format
 msgid "Record conversation"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:401
+#: lib/square_web/live/rentals/rental_live.ex:414
 #, elixir-autogen, elixir-format
 msgid "Record move-in"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:399
+#: lib/square_web/live/rentals/rental_live.ex:412
 #, elixir-autogen, elixir-format
 msgid "Record move-out"
 msgstr ""
 
 #: lib/square/insights/rules.ex:94
-#: lib/square/viewings.ex:179
+#: lib/square/viewings.ex:188
 #, elixir-autogen, elixir-format
 msgid "Record outcome"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:547
-#: lib/square_web/live/rentals/rental_live.ex:355
-#: lib/square_web/live/rentals/rental_live.ex:834
+#: lib/square_web/live/rentals/rental_live.ex:367
+#: lib/square_web/live/rentals/rental_live.ex:849
 #, elixir-autogen, elixir-format
 msgid "Record payment"
 msgstr ""
@@ -7113,7 +7106,7 @@ msgstr ""
 msgid "Record the invoice here on or after the repair date."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:458
+#: lib/square_web/live/rentals/rental_live.ex:471
 #, elixir-autogen, elixir-format
 msgid "Record the refund after returning the money. This does not change the rent balance."
 msgstr ""
@@ -7123,7 +7116,7 @@ msgstr ""
 msgid "Record the tenant's interest before proposing a term."
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:67
+#: lib/square_web/live/crm/components.ex:85
 #, elixir-autogen, elixir-format
 msgid "Record unavailable"
 msgstr ""
@@ -7143,13 +7136,13 @@ msgstr ""
 msgid "Recorded reply"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:631
-#: lib/square_web/live/rentals/rental_live.ex:879
+#: lib/square_web/live/inventory/public_live.ex:641
+#: lib/square_web/live/rentals/rental_live.ex:903
 #, elixir-autogen, elixir-format
 msgid "Recording…"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:856
+#: lib/square_web/live/rentals/rental_live.ex:880
 #, elixir-autogen, elixir-format
 msgid "Reference"
 msgstr ""
@@ -7186,7 +7179,7 @@ msgstr ""
 msgid "Related viewings and follow-ups move with the enquiry."
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:665
+#: lib/square_web/live/viewings/calendar_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Reminder"
 msgstr ""
@@ -7196,17 +7189,17 @@ msgstr ""
 msgid "Reminder sequence changed"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:639
+#: lib/square_web/live/rentals/rental_live.ex:652
 #, elixir-autogen, elixir-format
 msgid "Reminder settings"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:244
+#: lib/square_web/live/rentals/rental_live.ex:256
 #, elixir-autogen, elixir-format
 msgid "Reminder settings updated."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:955
+#: lib/square_web/live/rentals/rental_live.ex:979
 #, elixir-autogen, elixir-format
 msgid "Reminders paused until review."
 msgstr ""
@@ -7222,7 +7215,7 @@ msgid "Reminders simulated"
 msgstr ""
 
 #: lib/square_web/live/assistant/assistant_live.ex:632
-#: lib/square_web/live/inventory/public_live.ex:319
+#: lib/square_web/live/inventory/public_live.ex:321
 #: lib/square_web/live/maintenance/components.ex:46
 #: lib/square_web/live/stock/stock_components.ex:238
 #: lib/square_web/live/tools/transfer_live.ex:309
@@ -7311,12 +7304,12 @@ msgid "Renewal interest recorded."
 msgstr ""
 
 #: lib/square/activity.ex:101
-#: lib/square_web/live/rentals/rental_live.ex:668
+#: lib/square_web/live/rentals/rental_live.ex:681
 #, elixir-autogen, elixir-format
 msgid "Renewed"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:549
+#: lib/square_web/live/rentals/rental_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "Renewed from %{date}"
 msgstr ""
@@ -7330,7 +7323,7 @@ msgstr ""
 msgid "Rent"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:343
+#: lib/square_web/live/today_live.ex:351
 #, elixir-autogen, elixir-format
 msgid "Rent and follow-ups through this date · Viewings from this date"
 msgstr ""
@@ -7350,7 +7343,7 @@ msgstr ""
 msgid "Rent notices"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:15
+#: lib/square_web/live/search_live.ex:16
 #, elixir-autogen, elixir-format
 msgid "Rent payments and renewals"
 msgstr ""
@@ -7366,6 +7359,7 @@ msgid "Rent permission withdrawn"
 msgstr ""
 
 #: lib/square_web/live/portals/portal_live.ex:240
+#: lib/square_web/live/rentals/rental_live.ex:772
 #, elixir-autogen, elixir-format
 msgid "Rent received"
 msgstr ""
@@ -7375,13 +7369,13 @@ msgstr ""
 msgid "Rent reminder policy saved."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:685
+#: lib/square_web/live/rentals/rental_live.ex:698
 #, elixir-autogen, elixir-format
 msgid "Rent reminders"
 msgstr ""
 
 #: lib/square_web/live/rentals/rental_live.ex:89
-#: lib/square_web/live/rentals/rental_live.ex:384
+#: lib/square_web/live/rentals/rental_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Rent review"
 msgstr ""
@@ -7409,7 +7403,7 @@ msgstr ""
 
 #: lib/square_web/components/layouts.ex:29
 #: lib/square_web/live/rentals/rental_live.ex:21
-#: lib/square_web/live/rentals/rental_live.ex:636
+#: lib/square_web/live/rentals/rental_live.ex:649
 #, elixir-autogen, elixir-format
 msgid "Rentals"
 msgstr ""
@@ -7445,7 +7439,7 @@ msgstr ""
 msgid "Repairs at %{property}"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:716
+#: lib/square_web/live/rentals/rental_live.ex:729
 #, elixir-autogen, elixir-format
 msgid "Repeat every (days)"
 msgstr ""
@@ -7507,7 +7501,7 @@ msgid "Replace this language’s public description?"
 msgstr ""
 
 #: lib/square/communications.ex:48
-#: lib/square/viewings.ex:492
+#: lib/square/viewings.ex:501
 #, elixir-autogen, elixir-format
 msgid "Replaced by the viewing reminder"
 msgstr ""
@@ -7554,7 +7548,8 @@ msgstr ""
 msgid "Reported by"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:175
+#: lib/square_web/live/appointments/visit_live.ex:176
+#: lib/square_web/live/inventory/public_live.ex:569
 #, elixir-autogen, elixir-format
 msgid "Request a viewing"
 msgstr ""
@@ -7564,7 +7559,7 @@ msgstr ""
 msgid "Request changes"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:290
+#: lib/square_web/live/appointments/visit_live.ex:293
 #, elixir-autogen, elixir-format
 msgid "Request new time"
 msgstr ""
@@ -7575,7 +7570,7 @@ msgstr ""
 msgid "Request unavailable"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:290
+#: lib/square_web/live/appointments/visit_live.ex:293
 #: lib/square_web/live/collections/collection_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "Request viewing"
@@ -7586,12 +7581,12 @@ msgstr ""
 msgid "Request viewing for %{title}"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:464
+#: lib/square_web/live/crm/enquiry_live.ex:509
 #, elixir-autogen, elixir-format
 msgid "Requested viewing"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:576
+#: lib/square_web/live/viewings/calendar_live.ex:587
 #, elixir-autogen, elixir-format
 msgid "Reschedule"
 msgstr ""
@@ -7601,13 +7596,13 @@ msgstr ""
 msgid "Reschedule or cancel"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:471
+#: lib/square_web/live/viewings/calendar_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Reschedule viewing"
 msgstr ""
 
 #: lib/square/activity.ex:59
-#: lib/square/viewings.ex:510
+#: lib/square/viewings.ex:519
 #: lib/square_web/live/crm/components.ex:24
 #, elixir-autogen, elixir-format
 msgid "Rescheduled"
@@ -7643,7 +7638,7 @@ msgstr ""
 msgid "Restore text"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:83
+#: lib/square_web/live/search_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Results for “%{query}”"
 msgstr ""
@@ -7653,7 +7648,7 @@ msgstr ""
 msgid "Resume checks"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:988
+#: lib/square_web/live/rentals/rental_live.ex:1012
 #, elixir-autogen, elixir-format
 msgid "Resume reminders"
 msgstr ""
@@ -7663,12 +7658,12 @@ msgstr ""
 msgid "Retail space"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:499
+#: lib/square_web/live/rentals/rental_live.ex:512
 #, elixir-autogen, elixir-format
 msgid "Return %{amount}"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:69
+#: lib/square_web/live/crm/components.ex:87
 #, elixir-autogen, elixir-format
 msgid "Return to Today"
 msgstr ""
@@ -7693,7 +7688,7 @@ msgstr ""
 msgid "Return to public listings"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:455
+#: lib/square_web/live/rentals/rental_live.ex:468
 #, elixir-autogen, elixir-format
 msgid "Returning keys leaves rent and the agreed end date unchanged."
 msgstr ""
@@ -7709,7 +7704,7 @@ msgstr ""
 msgid "Reversal"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:923
+#: lib/square_web/live/rentals/rental_live.ex:947
 #, elixir-autogen, elixir-format
 msgid "Reverse %{amount} and restore the outstanding rent?"
 msgstr ""
@@ -7729,18 +7724,18 @@ msgstr ""
 msgid "Reverse the payments before replacing this split."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:905
+#: lib/square_web/live/rentals/rental_live.ex:929
 #, elixir-autogen, elixir-format
 msgid "Reverse this payment"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:349
-#: lib/square_web/live/rentals/rental_live.ex:903
+#: lib/square_web/live/rentals/rental_live.ex:927
 #, elixir-autogen, elixir-format
 msgid "Reversed"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:902
+#: lib/square_web/live/rentals/rental_live.ex:926
 #, elixir-autogen, elixir-format
 msgid "Reverses #%{id}"
 msgstr ""
@@ -7750,12 +7745,12 @@ msgstr ""
 msgid "Review"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1022
+#: lib/square_web/live/rentals/rental_live.ex:1046
 #, elixir-autogen, elixir-format
 msgid "Review %{amount} overdue"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1038
+#: lib/square_web/live/rentals/rental_live.ex:1062
 #, elixir-autogen, elixir-format
 msgid "Review %{date}"
 msgstr ""
@@ -7765,7 +7760,7 @@ msgstr ""
 msgid "Review %{name}’s shortlist"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:16
+#: lib/square_web/live/search_live.ex:17
 #, elixir-autogen, elixir-format
 msgid "Review commissions"
 msgstr ""
@@ -7775,7 +7770,7 @@ msgstr ""
 msgid "Review contact"
 msgstr ""
 
-#: lib/square/viewings.ex:85
+#: lib/square/viewings.ex:94
 #, elixir-autogen, elixir-format
 msgid "Review contact match in the enquiry before booking."
 msgstr ""
@@ -7790,12 +7785,12 @@ msgstr ""
 msgid "Review cover"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:226
+#: lib/square_web/live/today_live.ex:234
 #, elixir-autogen, elixir-format
 msgid "Review draft"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:644
+#: lib/square_web/live/rentals/rental_live.ex:657
 #: lib/square_web/live/tools/transfer_live.ex:457
 #, elixir-autogen, elixir-format
 msgid "Review enquiries"
@@ -7816,8 +7811,8 @@ msgstr ""
 msgid "Review listings"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:365
-#: lib/square_web/live/crm/enquiry_live.ex:392
+#: lib/square_web/live/crm/enquiry_live.ex:412
+#: lib/square_web/live/crm/enquiry_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Review match"
 msgstr ""
@@ -7832,7 +7827,7 @@ msgstr ""
 msgid "Review on Today"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1106
+#: lib/square_web/live/rentals/rental_live.ex:1130
 #, elixir-autogen, elixir-format
 msgid "Review outcome"
 msgstr ""
@@ -7842,8 +7837,8 @@ msgstr ""
 msgid "Review payment history"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:270
-#: lib/square_web/live/rentals/rental_live.ex:272
+#: lib/square_web/live/rentals/rental_live.ex:282
+#: lib/square_web/live/rentals/rental_live.ex:284
 #, elixir-autogen, elixir-format
 msgid "Review recorded."
 msgstr ""
@@ -7869,12 +7864,12 @@ msgstr ""
 msgid "Review repairs"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:430
+#: lib/square_web/live/crm/enquiry_live.ex:477
 #, elixir-autogen, elixir-format
 msgid "Review requested time"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:673
+#: lib/square_web/live/viewings/calendar_live.ex:684
 #, elixir-autogen, elixir-format
 msgid "Review scheduled notices"
 msgstr ""
@@ -7882,17 +7877,17 @@ msgstr ""
 #: lib/square_web/live/commissions/commission_live.ex:318
 #: lib/square_web/live/conversion_live.ex:48
 #: lib/square_web/live/conversion_live.ex:129
-#: lib/square_web/live/crm/enquiry_live.ex:444
+#: lib/square_web/live/crm/enquiry_live.ex:491
 #, elixir-autogen, elixir-format
 msgid "Review tenancy"
 msgstr ""
 
-#: lib/square/crm.ex:601
+#: lib/square/crm.ex:607
 #, elixir-autogen, elixir-format
 msgid "Review the contact match first."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1074
+#: lib/square_web/live/rentals/rental_live.ex:1098
 #, elixir-autogen, elixir-format
 msgid "Review the day after"
 msgstr ""
@@ -7907,7 +7902,7 @@ msgstr ""
 msgid "Review time"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:573
+#: lib/square_web/live/rentals/rental_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Revise proposal"
 msgstr ""
@@ -7949,20 +7944,20 @@ msgstr ""
 msgid "Role"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:349
+#: lib/square_web/live/crm/contact_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Roles"
 msgstr ""
 
 #: lib/square/activity.ex:402
 #: lib/square/crm/matching.ex:122
-#: lib/square/discovery/filter.ex:26
+#: lib/square/discovery/filter.ex:40
 #: lib/square/inventory.ex:306
 #: lib/square_web/live/crm/matching_components.ex:142
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/home_components.ex:49
 #: lib/square_web/live/inventory/listing_live.ex:774
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #: lib/square_web/live/passport/passport_live.ex:355
 #: lib/square_web/live/stock/brochure_live.ex:97
 #, elixir-autogen, elixir-format
@@ -8034,12 +8029,12 @@ msgstr ""
 msgid "Save commission"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:370
+#: lib/square_web/live/crm/contact_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Save contact"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:262
+#: lib/square_web/live/crm/contact_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Save conversation"
 msgstr ""
@@ -8059,12 +8054,12 @@ msgstr ""
 msgid "Save home"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:540
+#: lib/square_web/live/viewings/calendar_live.ex:551
 #, elixir-autogen, elixir-format
 msgid "Save new time"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:650
+#: lib/square_web/live/viewings/calendar_live.ex:661
 #, elixir-autogen, elixir-format
 msgid "Save outcome"
 msgstr ""
@@ -8075,7 +8070,7 @@ msgid "Save password"
 msgstr ""
 
 #: lib/square_web/live/commissions/commission_live.ex:589
-#: lib/square_web/live/rentals/rental_live.ex:879
+#: lib/square_web/live/rentals/rental_live.ex:903
 #, elixir-autogen, elixir-format
 msgid "Save payment"
 msgstr ""
@@ -8085,7 +8080,7 @@ msgstr ""
 msgid "Save private draft"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:625
+#: lib/square_web/live/rentals/rental_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "Save proposed term"
 msgstr ""
@@ -8095,7 +8090,7 @@ msgstr ""
 msgid "Save quote for review"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:601
+#: lib/square_web/live/rentals/rental_live.ex:614
 #, elixir-autogen, elixir-format
 msgid "Save response"
 msgstr ""
@@ -8110,12 +8105,12 @@ msgstr ""
 msgid "Save room photo"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:456
+#: lib/square_web/live/inventory/public_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "Save search"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:744
+#: lib/square_web/live/rentals/rental_live.ex:757
 #, elixir-autogen, elixir-format
 msgid "Save sequence"
 msgstr ""
@@ -8140,7 +8135,7 @@ msgstr ""
 msgid "Save website"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:274
+#: lib/square_web/live/inventory/public_live.ex:276
 #, elixir-autogen, elixir-format
 msgid "Saved"
 msgstr ""
@@ -8160,19 +8155,19 @@ msgstr ""
 msgid "Saved for staff. Change access to share it."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:124
-#: lib/square_web/live/inventory/public_live.ex:500
+#: lib/square_web/live/inventory/public_live.ex:125
+#: lib/square_web/live/inventory/public_live.ex:502
 #, elixir-autogen, elixir-format
 msgid "Saved homes"
 msgstr ""
 
 #: lib/square/operations.ex:48
-#: lib/square_web/live/inventory/public_live.ex:297
+#: lib/square_web/live/inventory/public_live.ex:299
 #, elixir-autogen, elixir-format
 msgid "Saved searches"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:462
+#: lib/square_web/live/inventory/public_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Saved · Manage alerts"
 msgstr ""
@@ -8190,15 +8185,17 @@ msgstr ""
 #: lib/square_web/live/commissions/commission_live.ex:492
 #: lib/square_web/live/commissions/commission_live.ex:589
 #: lib/square_web/live/commissions/commission_live.ex:608
-#: lib/square_web/live/crm/enquiry_live.ex:563
+#: lib/square_web/live/crm/contact_live.ex:406
+#: lib/square_web/live/crm/enquiry_live.ex:384
+#: lib/square_web/live/crm/enquiry_live.ex:608
 #: lib/square_web/live/inventory/listing_live.ex:876
 #: lib/square_web/live/maintenance/maintenance_live.ex:171
 #: lib/square_web/live/maintenance/maintenance_live.ex:292
 #: lib/square_web/live/maintenance/maintenance_live.ex:374
 #: lib/square_web/live/passport/passport_components.ex:143
 #: lib/square_web/live/passport/passport_live.ex:400
-#: lib/square_web/live/rentals/rental_live.ex:507
-#: lib/square_web/live/rentals/rental_live.ex:625
+#: lib/square_web/live/rentals/rental_live.ex:520
+#: lib/square_web/live/rentals/rental_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "Saving…"
 msgstr ""
@@ -8227,8 +8224,8 @@ msgstr ""
 #: lib/square_web/live/communications/message_live.ex:301
 #: lib/square_web/live/crm/components.ex:29
 #: lib/square_web/live/maintenance/components.ex:26
-#: lib/square_web/live/rentals/rental_live.ex:317
-#: lib/square_web/live/viewings/calendar_live.ex:549
+#: lib/square_web/live/rentals/rental_live.ex:329
+#: lib/square_web/live/viewings/calendar_live.ex:560
 #, elixir-autogen, elixir-format
 msgid "Scheduled"
 msgstr ""
@@ -8262,28 +8259,28 @@ msgstr ""
 msgid "School, park, bus stop"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:29
+#: lib/square_web/live/search_live.ex:30
 #, elixir-autogen, elixir-format
 msgid "Search"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:379
+#: lib/square_web/live/inventory/public_live.ex:381
 #, elixir-autogen, elixir-format
 msgid "Search listings"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:113
 #: lib/square_web/components/layouts.ex:114
+#: lib/square_web/components/layouts.ex:115
 #, elixir-autogen, elixir-format
 msgid "Search or show recent records"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:120
+#: lib/square_web/components/layouts.ex:122
 #, elixir-autogen, elixir-format
 msgid "Search workspace"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:118
+#: lib/square_web/components/layouts.ex:119
 #, elixir-autogen, elixir-format
 msgid "Search…"
 msgstr ""
@@ -8293,7 +8290,7 @@ msgstr ""
 msgid "Security deposit (RM)"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:552
+#: lib/square_web/live/inventory/public_live.ex:557
 #, elixir-autogen, elixir-format
 msgid "See available homes"
 msgstr ""
@@ -8308,7 +8305,7 @@ msgstr ""
 msgid "Select a 2:1 panorama from your photos or link an existing tour."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:597
+#: lib/square_web/live/rentals/rental_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Select a response"
 msgstr ""
@@ -8358,13 +8355,13 @@ msgstr ""
 msgid "Semi-detached"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:632
+#: lib/square_web/live/inventory/public_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Send enquiry"
 msgstr ""
 
 #: lib/square_web/live/crm/components.ex:31
-#: lib/square_web/live/viewings/calendar_live.ex:550
+#: lib/square_web/live/viewings/calendar_live.ex:561
 #, elixir-autogen, elixir-format
 msgid "Sent"
 msgstr ""
@@ -8389,7 +8386,7 @@ msgstr ""
 msgid "September"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:942
+#: lib/square_web/live/rentals/rental_live.ex:966
 #, elixir-autogen, elixir-format
 msgid "Sequence enabled"
 msgstr ""
@@ -8449,7 +8446,7 @@ msgstr ""
 msgid "Set your password"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:398
+#: lib/square_web/live/rentals/rental_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "Settle deposit"
 msgstr ""
@@ -8457,8 +8454,7 @@ msgstr ""
 #: lib/square_web/live/commissions/commission_live.ex:210
 #: lib/square_web/live/commissions/commission_live.ex:256
 #: lib/square_web/live/commissions/commission_live.ex:505
-#: lib/square_web/live/rentals/rental_live.ex:759
-#: lib/square_web/live/rentals/rental_live.ex:810
+#: lib/square_web/live/rentals/rental_live.ex:823
 #, elixir-autogen, elixir-format
 msgid "Settled"
 msgstr ""
@@ -8473,7 +8469,7 @@ msgstr ""
 msgid "Setup code for %{email}"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:17
+#: lib/square_web/live/search_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Share a portal"
 msgstr ""
@@ -8514,7 +8510,7 @@ msgstr ""
 msgid "Shared files"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:413
+#: lib/square_web/live/crm/enquiry_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Shared shortlist"
 msgstr ""
@@ -8524,7 +8520,7 @@ msgstr ""
 msgid "Shared until %{date} · Shortlist changes appear automatically."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:186
+#: lib/square_web/live/crm/enquiry_live.ex:190
 #, elixir-autogen, elixir-format
 msgid "Sharing stopped. The old link no longer works."
 msgstr ""
@@ -8579,7 +8575,7 @@ msgstr ""
 msgid "Show all"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:495
+#: lib/square_web/live/inventory/public_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Show all listings"
 msgstr ""
@@ -8589,12 +8585,12 @@ msgstr ""
 msgid "Show all messages"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:220
+#: lib/square_web/live/today_live.ex:228
 #, elixir-autogen, elixir-format
 msgid "Show all work"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:560
+#: lib/square_web/live/viewings/calendar_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Show on calendar"
 msgstr ""
@@ -8630,7 +8626,7 @@ msgstr ""
 msgid "Signed agreement"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:637
+#: lib/square_web/live/inventory/public_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "Similar homes"
 msgstr ""
@@ -8640,7 +8636,7 @@ msgstr ""
 msgid "Simulate failure"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:734
+#: lib/square_web/live/rentals/rental_live.ex:747
 #, elixir-autogen, elixir-format
 msgid "Simulate reminders on %{dates}."
 msgstr ""
@@ -8650,17 +8646,17 @@ msgstr ""
 msgid "Simulate reply"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:659
+#: lib/square_web/live/viewings/calendar_live.ex:670
 #, elixir-autogen, elixir-format
 msgid "Simulated WhatsApp"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:939
+#: lib/square_web/live/rentals/rental_live.ex:963
 #, elixir-autogen, elixir-format
 msgid "Simulated WhatsApp reminders"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1044
+#: lib/square_web/live/rentals/rental_live.ex:1068
 #, elixir-autogen, elixir-format
 msgid "Simulated contact history"
 msgstr ""
@@ -8670,7 +8666,7 @@ msgstr ""
 msgid "Simulated delivery only"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:305
+#: lib/square_web/live/crm/contact_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Simulated messages"
 msgstr ""
@@ -8692,19 +8688,19 @@ msgstr ""
 
 #: lib/square_web/live/communications/message_live.ex:550
 #: lib/square_web/live/communications/message_live.ex:564
-#: lib/square_web/live/crm/contact_live.ex:315
+#: lib/square_web/live/crm/contact_live.ex:344
 #, elixir-autogen, elixir-format
 msgid "Simulated reply"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1010
+#: lib/square_web/live/rentals/rental_live.ex:1034
 #, elixir-autogen, elixir-format
 msgid "Simulated reply · %{reply}"
 msgstr ""
 
 #: lib/square_web/live/communications/message_live.ex:299
 #: lib/square_web/live/crm/components.ex:30
-#: lib/square_web/live/rentals/rental_live.ex:1001
+#: lib/square_web/live/rentals/rental_live.ex:1025
 #, elixir-autogen, elixir-format
 msgid "Simulated sent"
 msgstr ""
@@ -8725,15 +8721,15 @@ msgstr ""
 msgid "Size (sq ft)"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:65
+#: lib/square_web/components/layouts.ex:66
 #, elixir-autogen, elixir-format
 msgid "Skip to content"
 msgstr ""
 
 #: lib/square_web/live/communications/message_live.ex:300
 #: lib/square_web/live/crm/components.ex:32
-#: lib/square_web/live/rentals/rental_live.ex:318
-#: lib/square_web/live/viewings/calendar_live.ex:552
+#: lib/square_web/live/rentals/rental_live.ex:330
+#: lib/square_web/live/viewings/calendar_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Skipped"
 msgstr ""
@@ -8743,7 +8739,7 @@ msgstr ""
 msgid "Snooze 1 day"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:284
+#: lib/square_web/live/today_live.ex:292
 #, elixir-autogen, elixir-format
 msgid "Snooze one day"
 msgstr ""
@@ -8769,22 +8765,22 @@ msgstr ""
 msgid "Sold and archived listings are read-only."
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:189
+#: lib/square_web/components/layouts.ex:191
 #, elixir-autogen, elixir-format
 msgid "Something went wrong!"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:470
+#: lib/square_web/live/inventory/public_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "Sort by"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:468
+#: lib/square_web/live/inventory/public_live.ex:470
 #, elixir-autogen, elixir-format
 msgid "Sort listings"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:321
+#: lib/square_web/live/crm/enquiry_live.ex:364
 #, elixir-autogen, elixir-format
 msgid "Source"
 msgstr ""
@@ -8794,12 +8790,12 @@ msgstr ""
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/listing_live.ex:647
 #: lib/square_web/live/inventory/listing_live.ex:725
-#: lib/square_web/live/inventory/public_live.ex:402
+#: lib/square_web/live/inventory/public_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "Space"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:23
+#: lib/square_web/live/search_live.ex:24
 #, elixir-autogen, elixir-format
 msgid "Spreadsheet CSV and bulk changes"
 msgstr ""
@@ -8810,7 +8806,7 @@ msgstr ""
 msgid "Staff"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:279
+#: lib/square_web/live/inventory/public_live.ex:281
 #, elixir-autogen, elixir-format
 msgid "Staff access"
 msgstr ""
@@ -8848,7 +8844,7 @@ msgstr ""
 msgid "Staff sign in"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:520
+#: lib/square_web/live/crm/enquiry_live.ex:565
 #, elixir-autogen, elixir-format
 msgid "Stage"
 msgstr ""
@@ -8873,12 +8869,12 @@ msgstr ""
 msgid "Start time"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:493
+#: lib/square_web/live/viewings/calendar_live.ex:506
 #, elixir-autogen, elixir-format
 msgid "Start time (MYT)"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:243
+#: lib/square_web/live/appointments/visit_live.ex:246
 #, elixir-autogen, elixir-format
 msgid "Start time in Malaysia"
 msgstr ""
@@ -8888,8 +8884,8 @@ msgstr ""
 msgid "Statement unavailable"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:782
-#: lib/square_web/live/rentals/rental_live.ex:797
+#: lib/square_web/live/rentals/rental_live.ex:795
+#: lib/square_web/live/rentals/rental_live.ex:810
 #, elixir-autogen, elixir-format
 msgid "Status"
 msgstr ""
@@ -8995,12 +8991,12 @@ msgstr ""
 msgid "Take photo"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:332
+#: lib/square_web/live/inventory/public_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Tap a heart to keep a home on this browser. Only available homes appear here."
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:296
+#: lib/square_web/live/crm/contact_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "Tasks"
 msgstr ""
@@ -9030,22 +9026,22 @@ msgstr ""
 msgid "Team member unavailable."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:555
+#: lib/square_web/live/crm/enquiry_live.ex:600
 #: lib/square_web/live/insights/inbox_live.ex:130
 #, elixir-autogen, elixir-format
 msgid "Team note"
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:229
-#: lib/square_web/live/crm/enquiry_live.ex:404
-#: lib/square_web/live/crm/enquiry_live.ex:506
+#: lib/square_web/live/crm/contact_live.ex:258
+#: lib/square_web/live/crm/enquiry_live.ex:451
+#: lib/square_web/live/crm/enquiry_live.ex:551
 #: lib/square_web/live/insights/inbox_live.ex:7
 #: lib/square_web/live/insights/inbox_live.ex:38
 #: lib/square_web/live/insights/inbox_live.ex:116
 #: lib/square_web/live/inventory/listing_live.ex:661
 #: lib/square_web/live/passport/passport_live.ex:214
-#: lib/square_web/live/rentals/rental_live.ex:430
-#: lib/square_web/live/viewings/calendar_live.ex:605
+#: lib/square_web/live/rentals/rental_live.ex:443
+#: lib/square_web/live/viewings/calendar_live.ex:616
 #, elixir-autogen, elixir-format
 msgid "Team notes"
 msgstr ""
@@ -9057,7 +9053,7 @@ msgstr ""
 msgid "Team tools"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:21
+#: lib/square_web/live/search_live.ex:22
 #, elixir-autogen, elixir-format
 msgid "Team, access and roles"
 msgstr ""
@@ -9082,13 +9078,13 @@ msgstr ""
 msgid "Tenancies"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:637
+#: lib/square_web/live/rentals/rental_live.ex:650
 #, elixir-autogen, elixir-format
 msgid "Tenancies by expiry date · %{date}"
 msgstr ""
 
 #: lib/square/activity.ex:180
-#: lib/square_web/live/crm/contact_live.ex:277
+#: lib/square_web/live/crm/contact_live.ex:306
 #, elixir-autogen, elixir-format
 msgid "Tenancy"
 msgstr ""
@@ -9114,17 +9110,17 @@ msgstr ""
 msgid "Tenancy or recipient changed"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:941
+#: lib/square_web/live/rentals/rental_live.ex:965
 #, elixir-autogen, elixir-format
 msgid "Tenancy paused"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:538
+#: lib/square_web/live/rentals/rental_live.ex:551
 #, elixir-autogen, elixir-format
 msgid "Tenancy renewal"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1120
+#: lib/square_web/live/rentals/rental_live.ex:1144
 #, elixir-autogen, elixir-format
 msgid "Tenancy terms"
 msgstr ""
@@ -9149,13 +9145,13 @@ msgstr ""
 msgid "Tenant reported repair"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:596
+#: lib/square_web/live/rentals/rental_live.ex:609
 #, elixir-autogen, elixir-format
 msgid "Tenant response"
 msgstr ""
 
 #: lib/square_web/live/passport/passport_components.ex:114
-#: lib/square_web/live/rentals/rental_live.ex:1126
+#: lib/square_web/live/rentals/rental_live.ex:1150
 #, elixir-autogen, elixir-format
 msgid "Tenants"
 msgstr ""
@@ -9166,13 +9162,13 @@ msgstr ""
 msgid "Tenure"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1129
+#: lib/square_web/live/rentals/rental_live.ex:1153
 #, elixir-autogen, elixir-format
 msgid "Term"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:647
 #: lib/square_web/live/rentals/rental_live.ex:660
+#: lib/square_web/live/rentals/rental_live.ex:673
 #, elixir-autogen, elixir-format
 msgid "Term ends"
 msgstr ""
@@ -9197,7 +9193,7 @@ msgstr ""
 msgid "Text saved automatically. Reattach new photos if you leave."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:115
+#: lib/square_web/live/today_live.ex:122
 #, elixir-autogen, elixir-format
 msgid "That action is unavailable. Check the assignment and try again."
 msgstr ""
@@ -9242,7 +9238,7 @@ msgstr ""
 msgid "That saved search is no longer available."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:69
+#: lib/square_web/live/appointments/visit_live.ex:70
 #, elixir-autogen, elixir-format
 msgid "That time is no longer available. Choose another."
 msgstr ""
@@ -9272,12 +9268,12 @@ msgstr ""
 msgid "The agent can now see your question."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:295
+#: lib/square_web/live/appointments/visit_live.ex:298
 #, elixir-autogen, elixir-format
 msgid "The agent confirms your time after you request it."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:299
+#: lib/square_web/live/appointments/visit_live.ex:302
 #, elixir-autogen, elixir-format
 msgid "The agent needs to confirm your request. Check this page for updates."
 msgstr ""
@@ -9302,7 +9298,7 @@ msgstr ""
 msgid "The enquiry or listing changed. Review it before continuing."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1148
+#: lib/square_web/live/rentals/rental_live.ex:1172
 #, elixir-autogen, elixir-format
 msgid "The first month was billed under the previous term."
 msgstr ""
@@ -9327,7 +9323,7 @@ msgstr ""
 msgid "The new term must end on or after %{date}."
 msgstr ""
 
-#: lib/square/crm.ex:624
+#: lib/square/crm.ex:630
 #, elixir-autogen, elixir-format
 msgid "The original listing is no longer available. Offer another property."
 msgstr ""
@@ -9382,7 +9378,7 @@ msgstr ""
 msgid "The proposed start date has passed. Review this tenancy before proceeding."
 msgstr ""
 
-#: lib/square/viewings.ex:418
+#: lib/square/viewings.ex:427
 #, elixir-autogen, elixir-format
 msgid "The receiving agent has a conflict. Reschedule the viewing first."
 msgstr ""
@@ -9467,7 +9463,7 @@ msgstr ""
 msgid "This agency is already set up."
 msgstr ""
 
-#: lib/square/viewings.ex:347
+#: lib/square/viewings.ex:356
 #, elixir-autogen, elixir-format
 msgid "This appointment has changed. Check the latest details first."
 msgstr ""
@@ -9507,13 +9503,13 @@ msgstr ""
 msgid "This enquiry already has a tenancy. Return to the enquiry to open it."
 msgstr ""
 
-#: lib/square/crm.ex:600
-#: lib/square/viewings.ex:88
+#: lib/square/crm.ex:606
+#: lib/square/viewings.ex:97
 #, elixir-autogen, elixir-format
 msgid "This enquiry is closed."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:171
+#: lib/square/rentals/ledger.ex:173
 #, elixir-autogen, elixir-format
 msgid "This entry cannot be reversed again."
 msgstr ""
@@ -9543,12 +9539,12 @@ msgstr ""
 msgid "This link is unavailable. Check the contact's current assignment."
 msgstr ""
 
-#: lib/square/viewings.ex:93
+#: lib/square/viewings.ex:102
 #, elixir-autogen, elixir-format
 msgid "This listing has been withdrawn. Offer another property."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:550
+#: lib/square_web/live/inventory/public_live.ex:555
 #: lib/square_web/live/stock/brochure_live.ex:63
 #, elixir-autogen, elixir-format
 msgid "This listing is no longer available."
@@ -9584,7 +9580,7 @@ msgstr ""
 msgid "This owner statement is unavailable."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:96
+#: lib/square/rentals/ledger.ex:98
 #, elixir-autogen, elixir-format
 msgid "This payment has already been submitted."
 msgstr ""
@@ -9605,7 +9601,7 @@ msgid "This payment was already submitted. Refresh the ledger to see the latest 
 msgstr ""
 
 #: lib/square/crm.ex:407
-#: lib/square_web/live/crm/contact_live.ex:103
+#: lib/square_web/live/crm/contact_live.ex:117
 #, elixir-autogen, elixir-format
 msgid "This phone or email already appears on another record."
 msgstr ""
@@ -9691,7 +9687,7 @@ msgstr ""
 msgid "This template name already exists. Choose a new name."
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:191
+#: lib/square_web/live/appointments/visit_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "This viewing is unavailable"
 msgstr ""
@@ -9738,8 +9734,8 @@ msgstr ""
 
 #: lib/square_web/components/layouts.ex:15
 #: lib/square_web/live/today_live.ex:18
-#: lib/square_web/live/today_live.ex:143
-#: lib/square_web/live/today_live.ex:154
+#: lib/square_web/live/today_live.ex:150
+#: lib/square_web/live/today_live.ex:161
 #, elixir-autogen, elixir-format
 msgid "Today"
 msgstr ""
@@ -9816,7 +9812,7 @@ msgstr ""
 msgid "Transfer work to"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:8
+#: lib/square_web/live/search_live.ex:9
 #, elixir-autogen, elixir-format
 msgid "Travel and calendar export"
 msgstr ""
@@ -9841,12 +9837,12 @@ msgstr ""
 msgid "Trial started."
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:91
+#: lib/square_web/live/search_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "Try a name, property or action like “book” in the search bar."
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:380
+#: lib/square_web/live/inventory/public_live.ex:382
 #, elixir-autogen, elixir-format
 msgid "Try “2 bed condo under RM3,000”"
 msgstr ""
@@ -9861,17 +9857,17 @@ msgstr ""
 msgid "Tuesday"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:312
+#: lib/square_web/live/inventory/public_live.ex:314
 #, elixir-autogen, elixir-format
 msgid "Turn off alerts"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:312
+#: lib/square_web/live/inventory/public_live.ex:314
 #, elixir-autogen, elixir-format
 msgid "Turn on alerts"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:298
+#: lib/square_web/live/inventory/public_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "Turn on alerts for new matches here on this browser."
 msgstr ""
@@ -9891,17 +9887,12 @@ msgstr ""
 msgid "Unable to save this note."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:9
-#, elixir-autogen, elixir-format
-msgid "Unanswered"
-msgstr ""
-
 #: lib/square_web/live/crm/components.ex:6
 #, elixir-autogen, elixir-format
 msgid "Unassigned"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:88
+#: lib/square_web/live/inventory/public_live.ex:89
 #, elixir-autogen, elixir-format
 msgid "Unavailable"
 msgstr ""
@@ -9942,7 +9933,7 @@ msgstr ""
 msgid "Unprocessable Entity"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:101
+#: lib/square_web/components/layouts.ex:102
 #, elixir-autogen, elixir-format
 msgid "Unread mentions"
 msgstr ""
@@ -9962,7 +9953,7 @@ msgstr ""
 msgid "Up to 8 MB"
 msgstr ""
 
-#: lib/square/discovery/filter.ex:21
+#: lib/square/discovery/filter.ex:35
 #, elixir-autogen, elixir-format
 msgid "Up to RM%{amount}"
 msgstr ""
@@ -9974,7 +9965,7 @@ msgid "Upcoming"
 msgstr ""
 
 #: lib/square/portals.ex:246
-#: lib/square_web/live/rentals/rental_live.ex:328
+#: lib/square_web/live/rentals/rental_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Upcoming tenancy"
 msgstr ""
@@ -10036,7 +10027,7 @@ msgstr ""
 msgid "Use a new description of up to 3,000 characters."
 msgstr ""
 
-#: lib/square/rentals/ledger.ex:107
+#: lib/square/rentals/ledger.ex:109
 #, elixir-autogen, elixir-format
 msgid "Use a payment date no later than today."
 msgstr ""
@@ -10131,7 +10122,7 @@ msgstr ""
 msgid "View %{title}"
 msgstr ""
 
-#: lib/square/viewings.ex:180
+#: lib/square/viewings.ex:189
 #, elixir-autogen, elixir-format
 msgid "View appointment"
 msgstr ""
@@ -10141,7 +10132,7 @@ msgstr ""
 msgid "View assigned listings"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:585
+#: lib/square_web/live/crm/enquiry_live.ex:630
 #, elixir-autogen, elixir-format
 msgid "View commission"
 msgstr ""
@@ -10192,7 +10183,7 @@ msgstr ""
 msgid "View properties, rent statements and shared files. Review repair quotes."
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:271
+#: lib/square_web/live/crm/contact_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "View rent statement →"
 msgstr ""
@@ -10219,46 +10210,46 @@ msgstr ""
 #: lib/square_web/live/appointments/visit_live.ex:18
 #: lib/square_web/live/discovery/components.ex:58
 #: lib/square_web/live/viewings/calendar_live.ex:282
-#: lib/square_web/live/viewings/calendar_live.ex:559
+#: lib/square_web/live/viewings/calendar_live.ex:570
 #, elixir-autogen, elixir-format
 msgid "Viewing"
 msgstr ""
 
 #: lib/square/activity.ex:64
 #: lib/square/communications.ex:49
-#: lib/square/viewings.ex:356
-#: lib/square_web/live/appointments/visit_live.ex:178
+#: lib/square/viewings.ex:365
+#: lib/square_web/live/appointments/visit_live.ex:179
 #, elixir-autogen, elixir-format
 msgid "Viewing cancelled"
 msgstr ""
 
 #: lib/square/activity.ex:66
 #: lib/square/communications.ex:50
-#: lib/square/viewings.ex:353
+#: lib/square/viewings.ex:362
 #, elixir-autogen, elixir-format
 msgid "Viewing completed"
 msgstr ""
 
 #: lib/square/activity.ex:63
 #: lib/square/communications.ex:51
-#: lib/square/viewings.ex:355
-#: lib/square_web/live/appointments/visit_live.ex:177
+#: lib/square/viewings.ex:364
+#: lib/square_web/live/appointments/visit_live.ex:178
 #, elixir-autogen, elixir-format
 msgid "Viewing confirmed"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:492
+#: lib/square_web/live/viewings/calendar_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "Viewing date"
 msgstr ""
 
 #: lib/square/communications.ex:45
-#: lib/square/viewings.ex:482
+#: lib/square/viewings.ex:491
 #, elixir-autogen, elixir-format
 msgid "Viewing has already started"
 msgstr ""
 
-#: lib/square_web/live/viewings/calendar_live.ex:653
+#: lib/square_web/live/viewings/calendar_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Viewing history"
 msgstr ""
@@ -10269,7 +10260,7 @@ msgid "Viewing hours start at 9 am and end at 6 pm. Change them when editing a d
 msgstr ""
 
 #: lib/square/communications.ex:53
-#: lib/square/viewings.ex:354
+#: lib/square/viewings.ex:363
 #, elixir-autogen, elixir-format
 msgid "Viewing no-show"
 msgstr ""
@@ -10284,7 +10275,7 @@ msgstr ""
 msgid "Viewing on %{date} ended without a recorded outcome."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:331
+#: lib/square_web/live/today_live.ex:339
 #, elixir-autogen, elixir-format
 msgid "Viewing outcomes"
 msgstr ""
@@ -10300,29 +10291,29 @@ msgstr ""
 msgid "Viewing proposed"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:176
+#: lib/square_web/live/appointments/visit_live.ex:177
 #, elixir-autogen, elixir-format
 msgid "Viewing requested"
 msgstr ""
 
 #: lib/square/activity.ex:65
 #: lib/square/communications.ex:52
-#: lib/square/viewings.ex:352
+#: lib/square/viewings.ex:361
 #, elixir-autogen, elixir-format
 msgid "Viewing rescheduled"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:179
+#: lib/square_web/live/appointments/visit_live.ex:180
 #, elixir-autogen, elixir-format
 msgid "Viewing time has passed"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:83
+#: lib/square_web/live/appointments/visit_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Viewing · %{title}"
 msgstr ""
 
-#: lib/square_web/live/crm/components.ex:115
+#: lib/square_web/live/crm/components.ex:133
 #: lib/square_web/live/today_live.ex:10
 #: lib/square_web/live/viewings/calendar_live.ex:11
 #, elixir-autogen, elixir-format
@@ -10389,12 +10380,12 @@ msgstr ""
 msgid "Watch video"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:174
+#: lib/square_web/components/layouts.ex:176
 #, elixir-autogen, elixir-format
 msgid "We can't find the internet"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:169
+#: lib/square_web/live/appointments/visit_live.ex:170
 #, elixir-autogen, elixir-format
 msgid "We couldn't save this request. Please choose another time."
 msgstr ""
@@ -10447,13 +10438,13 @@ msgstr ""
 msgid "What needs fixing?"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:556
+#: lib/square_web/live/crm/enquiry_live.ex:601
 #: lib/square_web/live/insights/inbox_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "What should a colleague know?"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:11
 #, elixir-autogen, elixir-format
 msgid "WhatsApp campaigns and permissions"
 msgstr ""
@@ -10478,7 +10469,7 @@ msgstr ""
 msgid "WhatsApp permissions"
 msgstr ""
 
-#: lib/square_web/live/inventory/public_live.ex:624
+#: lib/square_web/live/inventory/public_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "When could I view this property?"
 msgstr ""
@@ -10493,10 +10484,10 @@ msgstr ""
 msgid "Who's covering?"
 msgstr ""
 
-#: lib/square/discovery/filter.ex:26
+#: lib/square/discovery/filter.ex:40
 #: lib/square_web/live/discovery/components.ex:15
 #: lib/square_web/live/inventory/home_components.ex:50
-#: lib/square_web/live/inventory/public_live.ex:403
+#: lib/square_web/live/inventory/public_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Whole home"
 msgstr ""
@@ -10535,7 +10526,7 @@ msgstr ""
 msgid "Withdraw the existing public listing for this space and transaction first."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:572
+#: lib/square_web/live/rentals/rental_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Withdraw this unsigned offer to revise the terms?"
 msgstr ""
@@ -10581,7 +10572,7 @@ msgstr ""
 msgid "Work included"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:236
+#: lib/square_web/live/today_live.ex:244
 #, elixir-autogen, elixir-format
 msgid "Work item"
 msgstr ""
@@ -10591,28 +10582,28 @@ msgstr ""
 msgid "Work stays with the colleague after leave."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:154
+#: lib/square_web/live/today_live.ex:161
 #, elixir-autogen, elixir-format
 msgid "Workload"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:181
+#: lib/square_web/live/today_live.ex:188
 #, elixir-autogen, elixir-format
 msgid "Workload date"
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:80
-#: lib/square_web/components/layouts.ex:83
+#: lib/square_web/components/layouts.ex:81
+#: lib/square_web/components/layouts.ex:84
 #, elixir-autogen, elixir-format
 msgid "Workspace"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:322
+#: lib/square_web/live/today_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Worth a look"
 msgstr ""
 
-#: lib/square_web/live/search_live.ex:10
+#: lib/square_web/live/search_live.ex:11
 #, elixir-autogen, elixir-format
 msgid "Write a message"
 msgstr ""
@@ -10681,8 +10672,8 @@ msgid "Your manager has not set the commission yet."
 msgstr ""
 
 #: lib/square_web/controllers/role_html.ex:33
-#: lib/square_web/live/appointments/visit_live.ex:252
-#: lib/square_web/live/inventory/public_live.ex:586
+#: lib/square_web/live/appointments/visit_live.ex:255
+#: lib/square_web/live/inventory/public_live.ex:596
 #, elixir-autogen, elixir-format
 msgid "Your name"
 msgstr ""
@@ -10698,7 +10689,7 @@ msgstr ""
 msgid "Your shortlist"
 msgstr ""
 
-#: lib/square_web/live/appointments/visit_live.ex:166
+#: lib/square_web/live/appointments/visit_live.ex:167
 #, elixir-autogen, elixir-format
 msgid "Your viewing changed. Check the current time before trying again."
 msgstr ""
@@ -10708,7 +10699,7 @@ msgstr ""
 msgid "You’ll be the first manager. You can invite your team next."
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:316
+#: lib/square_web/live/today_live.ex:324
 #, elixir-autogen, elixir-format
 msgid "You’re caught up."
 msgstr ""
@@ -10769,12 +10760,12 @@ msgstr ""
 msgid "year"
 msgstr ""
 
-#: lib/square_web/live/today_live.ex:309
+#: lib/square_web/live/today_live.ex:317
 #, elixir-autogen, elixir-format
 msgid "“%{title}” is a draft. Publish it to start receiving enquiries."
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:342
+#: lib/square_web/live/rentals/rental_live.ex:354
 #, elixir-autogen, elixir-format
 msgid "← All rentals"
 msgstr ""
@@ -10799,14 +10790,14 @@ msgstr ""
 msgid "%{amount} paid in full"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:801
+#: lib/square_web/live/rentals/rental_live.ex:814
 #, elixir-autogen, elixir-format
 msgid "%{count} day late"
 msgid_plural "%{count} days late"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/square_web/live/rentals/rental_live.ex:661
+#: lib/square_web/live/rentals/rental_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "%{days}-day renewal · %{count} day left"
 msgid_plural "%{days}-day renewal · %{count} days left"
@@ -10843,7 +10834,7 @@ msgstr ""
 msgid "Activated"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:313
+#: lib/square_web/live/rentals/rental_live.ex:325
 #, elixir-autogen, elixir-format
 msgid "Active tenancy"
 msgstr ""
@@ -11319,7 +11310,7 @@ msgstr ""
 msgid "Restored demo access"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:1079
+#: lib/square_web/live/rentals/rental_live.ex:1103
 #, elixir-autogen, elixir-format
 msgid "Resume after %{count} day if unpaid. Any tenancy pause still applies."
 msgid_plural "Resume after %{count} days if unpaid. Any tenancy pause still applies."
@@ -11351,7 +11342,7 @@ msgstr ""
 msgid "Review complete"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:960
+#: lib/square_web/live/rentals/rental_live.ex:984
 #, elixir-autogen, elixir-format
 msgid "Review completed %{date}. Reminders repeat every %{count} day."
 msgid_plural "Review completed %{date}. Reminders repeat every %{count} days."
@@ -11444,7 +11435,7 @@ msgstr ""
 msgid "Tenant added"
 msgstr ""
 
-#: lib/square_web/live/rentals/rental_live.ex:820
+#: lib/square_web/live/rentals/rental_live.ex:833
 #, elixir-autogen, elixir-format
 msgid "The next charge opens %{count} day before its due date, through %{date}."
 msgid_plural "The next charge opens %{count} days before its due date, through %{date}."
@@ -11711,7 +11702,7 @@ msgstr ""
 msgid "Add a town, state or postcode to narrow the match, or place the pin on the map."
 msgstr ""
 
-#: lib/square_web/components/layouts.ex:148
+#: lib/square_web/components/layouts.ex:150
 #, elixir-autogen, elixir-format
 msgid "Malaysia"
 msgstr ""
@@ -11741,7 +11732,7 @@ msgstr ""
 msgid "Copy reply"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:472
+#: lib/square_web/live/crm/enquiry_live.ex:517
 #, elixir-autogen, elixir-format
 msgid "Copy the reply and send it from your own app."
 msgstr ""
@@ -11751,7 +11742,7 @@ msgstr ""
 msgid "Copy this reply into WhatsApp or email and send it there. Saving a draft keeps it private."
 msgstr ""
 
-#: lib/square_web/live/crm/contact_live.ex:212
+#: lib/square_web/live/crm/contact_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "Create marketing message"
 msgstr ""
@@ -11761,7 +11752,7 @@ msgstr ""
 msgid "Customer preferences updated"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:237
+#: lib/square_web/live/crm/enquiry_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "Enquiry saved. No message sent."
 msgstr ""
@@ -11772,7 +11763,7 @@ msgid "Have you sent the reply yourself? This will mark the enquiry as Contacted
 msgstr ""
 
 #: lib/square/activity.ex:10
-#: lib/square_web/live/crm/enquiry_live.ex:504
+#: lib/square_web/live/crm/enquiry_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Internal update"
 msgstr ""
@@ -11782,7 +11773,7 @@ msgstr ""
 msgid "Mark as replied"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:533
+#: lib/square_web/live/crm/enquiry_live.ex:578
 #, elixir-autogen, elixir-format
 msgid "Next task"
 msgstr ""
@@ -11792,12 +11783,12 @@ msgstr ""
 msgid "Next task updated"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:236
+#: lib/square_web/live/crm/enquiry_live.ex:240
 #, elixir-autogen, elixir-format
 msgid "No changes to save."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:566
+#: lib/square_web/live/crm/enquiry_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Only your team can see these changes."
 msgstr ""
@@ -11812,17 +11803,102 @@ msgstr ""
 msgid "Reply recorded. Enquiry moved to Contacted."
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:563
+#: lib/square_web/live/crm/enquiry_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "Save internal update"
 msgstr ""
 
-#: lib/square_web/live/crm/enquiry_live.ex:235
+#: lib/square_web/live/crm/enquiry_live.ex:239
 #, elixir-autogen, elixir-format
 msgid "Team note saved. No message sent."
 msgstr ""
 
-#: lib/square/crm.ex:604
+#: lib/square/crm.ex:610
 #, elixir-autogen, elixir-format
 msgid "This enquiry has already moved on."
+msgstr ""
+
+#: lib/square_web/live/rentals/rental_live.ex:227
+#, elixir-autogen, elixir-format
+msgid "%{paid} recorded. %{due} still due."
+msgstr ""
+
+#: lib/square_web/live/rentals/rental_live.ex:226
+#, elixir-autogen, elixir-format
+msgid "%{paid} recorded. No rent due now."
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:139
+#, elixir-autogen, elixir-format
+msgid "Charges due"
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:7
+#, elixir-autogen, elixir-format
+msgid "Charges due today"
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:322
+#, elixir-autogen, elixir-format
+msgid "Clear filters"
+msgstr ""
+
+#: lib/square_web/live/search_live.ex:86
+#, elixir-autogen, elixir-format
+msgid "Clear search"
+msgstr ""
+
+#: lib/square_web/live/viewings/calendar_live.ex:517
+#, elixir-autogen, elixir-format
+msgid "Customer availability"
+msgstr ""
+
+#: lib/square_web/live/viewings/calendar_live.ex:509
+#, elixir-autogen, elixir-format
+msgid "Duration (min)"
+msgstr ""
+
+#: lib/square_web/live/viewings/calendar_live.ex:130
+#, elixir-autogen, elixir-format
+msgid "Main entrance"
+msgstr ""
+
+#: lib/square_web/live/crm/enquiry_live.ex:336
+#, elixir-autogen, elixir-format
+msgid "Name"
+msgstr ""
+
+#: lib/square_web/live/crm/enquiry_live.ex:385
+#, elixir-autogen, elixir-format
+msgid "Save enquiry and choose time"
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:109
+#, elixir-autogen, elixir-format
+msgid "Snoozed until %{date}."
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:110
+#, elixir-autogen, elixir-format
+msgid "Task assigned to %{name}."
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:108
+#, elixir-autogen, elixir-format
+msgid "Task completed."
+msgstr ""
+
+#: lib/square_web/live/today_live.ex:9
+#, elixir-autogen, elixir-format
+msgid "Unanswered enquiries"
+msgstr ""
+
+#: lib/square_web/live/viewings/calendar_live.ex:520
+#, elixir-autogen, elixir-format
+msgid "Until"
+msgstr ""
+
+#: lib/square_web/live/rentals/rental_live.ex:857
+#, elixir-autogen, elixir-format
+msgid "Use %{amount} due"
 msgstr ""

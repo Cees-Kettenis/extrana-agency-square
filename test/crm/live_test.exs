@@ -103,6 +103,37 @@ defmodule SquareWeb.CrmLiveTest do
     assert CRM.contact(s, 102).owner_stage == "secured"
   end
 
+  test "new contacts start with the selected role and cancel returns to the same filter", %{
+    conn: conn
+  } do
+    {:ok, view, _} = live(conn, "/contacts?role=renter")
+    view |> element("#new-contact") |> render_click()
+    assert has_element?(view, "#contact-editor #role-renter[checked]:not([disabled])")
+    assert has_element?(view, "#contact-editor #contact-method-help")
+    assert has_element?(view, "#cancel-contact[href='/contacts?role=renter']")
+
+    {:ok, owners, _} = live(conn, "/owners?stage=interested")
+    {:ok, entry, _} = owners |> element("#add-owner") |> render_click() |> follow_redirect(conn)
+    assert has_element?(entry, "#contact-editor #role-owner[checked][disabled]")
+    assert has_element?(entry, "#cancel-contact[href='/owners?stage=interested']")
+  end
+
+  test "editing retains linked roles and allows adding another role", %{conn: conn, s: s} do
+    {:ok, view, _} = live(conn, "/contacts/101?edit=1")
+    assert has_element?(view, "#role-owner[disabled][checked]")
+    view |> form("#contact-editor", contact: %{role_buyer: true}) |> render_submit()
+    assert_patch(view, "/contacts/101")
+    assert CRM.contact(s, 101).roles == ["owner", "buyer"]
+  end
+
+  test "contact and enquiry details offer direct phone and email links", %{conn: conn} do
+    for path <- ["/contacts/105", "/enquiries/501"] do
+      {:ok, view, _} = live(conn, path)
+      assert has_element?(view, ".contact-links a[href='tel:+60000000105']")
+      assert has_element?(view, ".contact-links a[href='mailto:farah.lee@example.invalid']")
+    end
+  end
+
   test "staff add multi-role contacts and manually capture referrals", %{conn: conn, s: s} do
     {:ok, view, _} = live(conn, "/contacts?new=1&role=owner")
 

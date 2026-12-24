@@ -46,6 +46,61 @@ defmodule SquareWeb.CalendarLiveTest do
     refute has_element?(form_view, "#confirm-booking")
   end
 
+  test "booking a new customer keeps the enquiry draft and opens the time picker", %{
+    conn: conn,
+    scope: s
+  } do
+    {:ok, chooser, _} = live(conn, "/calendar/new")
+    assert has_element?(chooser, "#booking-choice-502 a[href='/calendar/801']")
+    path = "/enquiries?new=1&from=calendar"
+    assert has_element?(chooser, "#booking-new-enquiry[href='#{path}']")
+    {:ok, v, _} = live(conn, path)
+
+    v
+    |> form("#new-enquiry", enquiry: %{listing_id: "403", message: "Morning please"})
+    |> render_change()
+
+    v |> element("#switch-customer") |> render_click()
+    assert has_element?(v, "#enquiry_listing_id option[value='403'][selected]")
+    assert has_element?(v, "#enquiry_message", "Morning please")
+    details = %{name: "Uma Lee", email: "uma@example.invalid"}
+    v |> form("#new-enquiry", enquiry: details) |> render_change()
+    v |> element("#switch-customer") |> render_click()
+    v |> element("#switch-customer") |> render_click()
+    assert has_element?(v, "#enquiry_name[value='Uma Lee']")
+    v |> form("#new-enquiry") |> render_submit()
+    [e | _] = Square.CRM.enquiries(s)
+    assert e.contact.name == "Uma Lee" and e.message == "Morning please" and e.listing_id == 403
+    assert_redirect(v, "/calendar/new?enquiry_id=#{e.id}")
+    {:ok, booking, _} = live(conn, "/calendar/new?enquiry_id=#{e.id}")
+    assert has_element?(booking, "#booking-form .vw-availability #booking_available_from")
+    assert has_element?(booking, "#booking-form .vw-availability #booking_available_until")
+
+    {:ok, second, _} = live(conn, path)
+    second |> element("#switch-customer") |> render_click()
+    second |> form("#new-enquiry", enquiry: Map.put(details, :listing_id, 403)) |> render_submit()
+    [duplicate | _] = Square.CRM.enquiries(s)
+    assert duplicate.pending_review
+    assert_redirect(second, "/enquiries/#{duplicate.id}")
+    refute Enum.any?(Viewings.choices(s), &(&1.id == duplicate.id))
+  end
+
+  test "invalid enquiry terms leave no orphan customer", %{scope: s} do
+    before = Square.CRM.directory(s)
+
+    assert {:error, _} =
+             Square.CRM.create_enquiry(s, %{
+               "contact_id" => "new",
+               "name" => "Uma Lee",
+               "email" => "uma@example.invalid",
+               "listing_id" => "403",
+               "source" => "Call",
+               "move_in" => "2020-01-01"
+             })
+
+    assert before == Square.CRM.directory(s)
+  end
+
   test "another agent cannot open private details", %{conn: conn} do
     conn = init_test_session(conn, %{"actor_id" => 2})
     assert {:error, {_, %{to: "/calendar"}}} = live(conn, "/calendar/801")

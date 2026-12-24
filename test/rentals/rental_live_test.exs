@@ -10,19 +10,38 @@ defmodule SquareWeb.RentalLiveTest do
   test "ledger records, previews, settles and reverses", %{conn: conn, s: s} do
     {:ok, view, _} = live(conn, "/rentals/601")
     assert has_element?(view, "#charge-701", "RM1,800")
+    assert has_element?(view, "#use-rent-due[type=button]", "RM1,800")
     form(view, "#rent-payment", payment: %{amount: "700", reference: "Slip A"}) |> render_submit()
     assert has_element?(view, "#charge-701", "RM1,100")
+    assert has_element?(view, "#use-rent-due", "RM1,100")
+    assert has_element?(view, "#flash-info", "RM1,100")
     assert has_element?(view, "#rent-reminders", "RM1,100")
 
     form(view, "#rent-payment", payment: %{amount: "1100", reference: "Slip B"})
     |> render_submit()
 
     refute has_element?(view, "#rent-payment")
+    assert has_element?(view, "#flash-info", "No rent due now")
     assert has_element?(view, "#charge-701", "Settled")
     [entry | _] = Rentals.ledger(s, 601).payments
     form(view, "#reverse-#{entry.id}", reversal: %{reason: "Duplicate slip"}) |> render_submit()
     assert has_element?(view, "#rent-payment")
     assert has_element?(view, "#rent-payments", "Duplicate slip")
+  end
+
+  test "the amount shortcut excludes the next month's rent", %{conn: conn, s: s} do
+    Demo.advance(s, 25)
+    assert {:ok, %{charges: 1}} = Rentals.run(s)
+    {:ok, view, _} = live(conn, "/rentals/601")
+    assert has_element?(view, "#use-rent-due[data-amount='1800']")
+
+    form(view, "#rent-payment", payment: %{amount: "1800", reference: "May only"})
+    |> render_submit()
+
+    assert has_element?(view, "#flash-info", "No rent due now")
+    assert has_element?(view, "#rent-payment")
+    refute has_element?(view, "#use-rent-due")
+    assert Rentals.ledger(s, 601).totals.future == 180_000
   end
 
   test "managers can preview, save, pause and resume", %{conn: conn, s: s} do

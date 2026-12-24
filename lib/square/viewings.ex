@@ -24,14 +24,23 @@ defmodule Square.Viewings do
   def open?(booking), do: Slots.open?(booking)
 
   def choices(s) do
-    CRM.enquiries(s)
-    |> Enum.reject(&(&1.status in ["won", "lost"] or &1.pending_review))
-    |> Enum.filter(&published?(s, &1))
+    enquiries =
+      CRM.enquiries(s)
+      |> Enum.reject(&(&1.status in ["won", "lost"] or &1.pending_review))
+      |> Enum.filter(&published?(s, &1))
+
+    bookings =
+      for_enquiries(s, Enum.map(enquiries, & &1.id))
+      |> Enum.filter(&open?/1)
+      |> Enum.group_by(& &1.enquiry_id)
+
+    enquiries
     |> Enum.map(fn e ->
-      contact = CRM.contact(s, e.contact_id)
       space = Inventory.space(s, e.space_id)
-      %{id: e.id, customer: contact.name, property: title(space)}
+      booking = List.first(Map.get(bookings, e.id, []))
+      %{id: e.id, customer: e.contact.name, property: title(space), booking: booking}
     end)
+    |> Enum.sort_by(&(!is_nil(&1.booking)))
   end
 
   def prepare(s, enquiry_id) do

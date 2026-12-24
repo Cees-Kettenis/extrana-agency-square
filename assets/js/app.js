@@ -97,6 +97,13 @@ window.addEventListener("keydown", event => {
 })
 window.addEventListener("square:print", () => window.print())
 
+window.addEventListener("square:fill-rent", ({target: button}) => {
+  const amount = button.form.elements.namedItem("payment[amount]")
+  amount.value = button.dataset.amount
+  amount.dispatchEvent(new Event("input", {bubbles: true}))
+  amount.focus()
+})
+
 // Plain HTTP on a local network may only allow manual copying.
 window.addEventListener("square:copy", async ({target: button}) => {
   const source = document.getElementById(button.dataset.source)

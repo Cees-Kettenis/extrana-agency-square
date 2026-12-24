@@ -43,6 +43,8 @@ defmodule Square.Rentals.Ledger do
     end)
   end
 
+  def due_now(%{overdue: overdue, due: due}), do: overdue + due
+
   def payments(t) do
     entries =
       Repo.all(

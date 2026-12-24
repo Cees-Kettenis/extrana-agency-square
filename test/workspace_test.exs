@@ -36,6 +36,9 @@ defmodule SquareWeb.WorkspaceTest do
     assert has_element?(results, "a[href='/rentals/601']")
     {:ok, other, _} = live(agent, "/search?q=Adrian")
     refute has_element?(other, "#results a")
+    assert has_element?(other, "#global-search input[name=q][value=Adrian]")
+    assert has_element?(other, "#search-actions a[href='/enquiries?new=1']")
+    assert has_element?(other, "#clear-search[href='/search']")
   end
 
   test "viewing outcomes remain on the day recorded after leaving the upcoming queue", %{

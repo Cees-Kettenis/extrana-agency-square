@@ -20,6 +20,8 @@ defmodule SquareWeb.EnquiryLive do
      socket
      |> assign(
        params: params,
+       draft: %{},
+       new_customer: false,
        note_request: Ecto.UUID.generate(),
        page_title: t("Enquiries")
      )
@@ -39,20 +41,22 @@ defmodule SquareWeb.EnquiryLive do
         _ -> nil
       end
 
+    people = Enum.map(CRM.directory(s), &{&1.name, &1.id})
+
+    defaults = %{
+      "contact_id" => p["contact_id"],
+      "listing_id" => listing_id,
+      "agent_id" => s.actor_id
+    }
+
     socket
     |> assign(
       filter: filter,
-      people: Enum.map(CRM.directory(s), &{&1.name, &1.id}),
+      people: people,
+      new_customer: socket.assigns.new_customer || people == [],
+      booking: p["from"] == "calendar",
       listings: listings,
-      form:
-        to_form(
-          %{
-            "contact_id" => p["contact_id"],
-            "listing_id" => listing_id,
-            "agent_id" => s.actor_id
-          },
-          as: :enquiry
-        )
+      form: to_form(Map.merge(defaults, socket.assigns.draft), as: :enquiry)
     )
     |> stream(:enquiries, rows, reset: true)
   end
@@ -249,15 +253,32 @@ defmodule SquareWeb.EnquiryLive do
 
   def handle_event("save", _, socket), do: {:noreply, refresh(socket)}
 
-  def handle_event("create", %{"enquiry" => attrs}, socket) do
-    case CRM.create_enquiry(socket.assigns.current_scope, attrs) do
+  def handle_event("draft", %{"enquiry" => attrs}, socket) do
+    draft = Map.merge(socket.assigns.draft, attrs)
+    {:noreply, assign(socket, draft: draft, form: to_form(draft, as: :enquiry))}
+  end
+
+  def handle_event("switch_customer", _, socket) do
+    {:noreply, assign(socket, :new_customer, !socket.assigns.new_customer)}
+  end
+
+  def handle_event("create", %{"enquiry" => attrs}, %{assigns: %{live_action: :index}} = socket) do
+    customer = if socket.assigns.new_customer, do: "new", else: attrs["contact_id"]
+    draft = Map.merge(socket.assigns.draft, attrs)
+
+    case CRM.create_enquiry(socket.assigns.current_scope, Map.put(attrs, "contact_id", customer)) do
       {:ok, e} ->
-        {:noreply, push_navigate(socket, to: "/enquiries/#{e.id}")}
+        path =
+          if socket.assigns.booking and !e.pending_review,
+            do: "/calendar/new?enquiry_id=#{e.id}",
+            else: "/enquiries/#{e.id}"
+
+        {:noreply, push_navigate(socket, to: path)}
 
       {:error, error} ->
         {:noreply,
          socket
-         |> assign(:form, to_form(attrs, as: :enquiry))
+         |> assign(draft: draft, form: to_form(draft, as: :enquiry))
          |> put_flash(:error, message(error))}
     end
   end
@@ -275,15 +296,17 @@ defmodule SquareWeb.EnquiryLive do
         <%= cond do %>
           <% @live_action == :index -> %>
             <div class="page-head">
-              <h1>{t("Enquiries")}</h1>
+              <h1>{if @params["new"], do: t("New enquiry"), else: t("Enquiries")}</h1>
+              <.link
+                :if={@params["new"]}
+                id="cancel-new-enquiry"
+                navigate={if @booking, do: "/calendar/new", else: "/enquiries"}
+              >{t("Cancel")}</.link>
               <.link :if={!@params["new"]} class="button primary" patch="/enquiries?new=1">{t(
                 "New enquiry"
               )}</.link>
             </div>
             <section :if={@params["new"]} class="panel">
-              <div class="page-head">
-                <h2>{t("New enquiry")}</h2><.link patch="/enquiries">{t("Cancel")}</.link>
-              </div>
               <p :if={@listings == []}>
                 {t("Publish a listing before adding an enquiry.")}
                 <.link navigate="/listings">{t("Open listings")}</.link>
@@ -292,21 +315,41 @@ defmodule SquareWeb.EnquiryLive do
                 :if={@listings != []}
                 for={@form}
                 id="new-enquiry"
+                phx-change="draft"
                 phx-submit="create"
                 class="stack"
               >
-                <div class="crm-fields">
-                  <div>
-                    <.input
-                      field={@form[:contact_id]}
-                      type="select"
-                      label={t("Customer")}
-                      options={@people}
-                      prompt={t("Choose a contact")}
-                      required
-                    />
-                    <.link navigate="/contacts?new=1&from=enquiry">{t("Add a contact")}</.link>
+                <div class="page-head">
+                  <h2>{t("Customer")}</h2>
+                  <button
+                    :if={@people != []}
+                    id="switch-customer"
+                    type="button"
+                    phx-click="switch_customer"
+                  >
+                    {if @new_customer, do: t("Choose a contact"), else: t("New contact")}
+                  </button>
+                </div>
+                <%= if @new_customer do %>
+                  <div id="new-customer" class="stack">
+                    <div class="crm-fields">
+                      <.input field={@form[:name]} label={t("Name")} required maxlength="100" />
+                      <.input field={@form[:phone]} label={t("Phone")} type="tel" maxlength="40" />
+                      <.input field={@form[:email]} label={t("Email")} type="email" maxlength="180" />
+                    </div>
+                    <small>{t("Enter a phone number or email address.")}</small>
                   </div>
+                <% else %>
+                  <.input
+                    field={@form[:contact_id]}
+                    type="select"
+                    aria-label={t("Customer")}
+                    options={@people}
+                    prompt={t("Choose a contact")}
+                    required
+                  />
+                <% end %>
+                <div class="crm-fields">
                   <.input
                     field={@form[:listing_id]}
                     type="select"
@@ -337,7 +380,11 @@ defmodule SquareWeb.EnquiryLive do
                   rows="2"
                   maxlength="2000"
                 />
-                <div><button class="primary">{t("Create enquiry")}</button></div>
+                <div>
+                  <button class="primary" id="create-enquiry" phx-disable-with={t("Saving…")}>{if @booking,
+                    do: t("Save enquiry and choose time"),
+                    else: t("Create enquiry")}</button>
+                </div>
               </.form>
             </section>
             <div :if={!@params["new"]} class="crm-tabs" aria-label={t("Filter by stage")}>
@@ -457,9 +504,7 @@ defmodule SquareWeb.EnquiryLive do
                     <.link :if={@listing} href={"/homes/#{@e.listing_id}"}>{t("Public listing")}</.link>
                     <span :if={!@listing} class="badge danger">{t("Off market")}</span>
                   </div>
-                  <p>
-                    {@e.contact.phone} {if @e.contact.phone && @e.contact.email, do: " · "} {@e.contact.email}
-                  </p>
+                  <.contact_links contact={@e.contact} />
                   <.customer_request :if={@e.message} message={@e.message} />
                   <p :if={@requested && @editable}>{t("Requested viewing")} · {time(@requested)}</p>
                   <.needs :if={!@editable} e={@e} />
