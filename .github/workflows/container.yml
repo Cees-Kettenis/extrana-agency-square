@@ -25,7 +25,7 @@ jobs:
         run: |
           image="ghcr.io/${GITHUB_REPOSITORY,,}"
           echo "SQUARE_IMAGE=$image:sha-$GITHUB_SHA" >> "$GITHUB_ENV"
-          docker build --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+          docker build --provenance=false --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             -t "$image:sha-$GITHUB_SHA" .
       - name: Check first boot and migrations
