@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+# bin/db starts a private cluster for the test run.
+for pg_bin in /usr/lib/postgresql/*/bin; do
+  export PATH="$pg_bin:$PATH"
+done
+
+mix format --check-formatted
+mix compile --warnings-as-errors
+mix gettext.extract --check-up-to-date
+mix test --warnings-as-errors

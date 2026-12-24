@@ -1,7 +1,15 @@
 **
 !mix.exs
 !mix.lock
+!.formatter.exs
+!bin/
+!bin/db
+!bin/*.exs
+!test/
+!test/**
 !config/
+!config/test.exs
+!config/dev.exs
 !config/config.exs
 !config/prod.exs
 !config/runtime.exs
@@ -19,3 +27,4 @@ priv/static/cache_manifest.json
 priv/static/uploads/
 !docker/
 !docker/entrypoint
+!docker/test

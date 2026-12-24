@@ -1,20 +1,31 @@
-name: Publish container
+name: Test and publish container
 on:
   push:
-    branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
-  packages: write
-
-concurrency:
-  group: publish-container
-  cancel-in-progress: true
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Prepare Elixir and PostgreSQL
+        run: docker build --target test -t square-test:ci .
+      - name: Check formatting, compilation, translations and ExUnit
+        run: docker run --rm square-test:ci
+
   publish:
-    if: github.ref == 'refs/heads/main'
+    needs: test
+    if: github.event_name != 'pull_request' && !github.event.deleted
+    permissions:
+      contents: read
+      packages: write
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -28,9 +39,16 @@ jobs:
           docker build --provenance=false --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             -t "$image:sha-$GITHUB_SHA" .
-      - name: Check first boot and migrations
+      - name: Check migrations, readiness and app replacement
         run: |
-          ./start.sh
+          ./start.sh --no-pull
+          db=$(docker compose ps -q db)
+          app=$(docker compose ps -q app)
+          docker compose exec -T app touch /data/photos/ci-check
+          ./start.sh --no-pull
+          test "$db" = "$(docker compose ps -q db)"
+          test "$app" != "$(docker compose ps -q app)"
+          docker compose exec -T app test -f /data/photos/ci-check
           curl -fsS http://127.0.0.1:4000/setup | grep -q 'id="create-agency"'
       - name: Publish tested image
         env:
@@ -38,6 +56,14 @@ jobs:
         run: |
           echo "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
           docker push "$SQUARE_IMAGE"
-          latest="${SQUARE_IMAGE%:*}:latest"
-          docker tag "$SQUARE_IMAGE" "$latest"
-          docker push "$latest"
+      - name: Update latest only for the current main commit
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          head_sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$head_sha" == "$GITHUB_SHA" ]]; then
+            latest="${SQUARE_IMAGE%:*}:latest"
+            docker tag "$SQUARE_IMAGE" "$latest"
+            docker push "$latest"
+          fi

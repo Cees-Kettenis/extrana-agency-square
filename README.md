@@ -12,7 +12,7 @@ cd extrana-agency-square
 ./start.sh
 ```
 
-Open [Agency Square](http://127.0.0.1:4000/login) to create the first manager. The launcher creates private credentials, waits for PostgreSQL, applies migrations and starts the app. It tries GitHub Container Registry first and can build from the checkout on first use. Use `./start.sh --build` to build locally.
+Open [Agency Square](http://127.0.0.1:4000/login) to create the first manager. Run `./start.sh` again to update. Each run pulls the latest tested image from GitHub Container Registry, waits for PostgreSQL and recreates the app. The app applies pending migrations before it accepts connections. Your accounts, data and uploads stay in place.
 
 Keep `.env` and the Docker volumes. See [Docker setup](docs/docker.md) for LAN access, backups, updates and publishing.
 

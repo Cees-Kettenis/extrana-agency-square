@@ -18,6 +18,14 @@ On first use the launcher creates a private `.env`. Keep it with the installatio
 - **Trusted LAN**. Set `SQUARE_BIND=192.168.1.20` in `.env`, replacing the example with this computer's private IPv4 address. Rerun `./start.sh` and use the address it prints. Anyone with access can claim the first manager until setup finishes. Complete setup locally first if you want to reserve that role. HTTP is unencrypted.
 - **HTTPS**. Complete local setup first. Keep the local bind and set `PHX_HOST=agency.example.com` in `.env` using your real domain. Rerun `./start.sh`. Terminate TLS with a trusted reverse proxy on the same host, preserve Host, overwrite X-Forwarded-Proto with https and forward WebSocket upgrades. This mode disables browser setup. Do not expose PostgreSQL or the HTTP backend to the internet.
 
+## Update the app
+
+Run `./start.sh` in the installation directory. Each run pulls the latest published image, waits for PostgreSQL and replaces the app container, even when the image is unchanged. Expect a brief interruption while the app restarts. The launcher prints the sign-in URL once the app and database are ready. If the pull fails, the current containers keep running.
+
+- **Existing installs** need the new launcher once. Run `git pull --ff-only` in a clone or replace the two installer files. Keep your existing `.env`. The old automatic `agency-square:local` fallback no longer prevents updates.
+- **Pinned versions** use `SQUARE_IMAGE=ghcr.io/cees-kettenis/extrana-agency-square:sha-<full-commit>` in `.env`. The launcher pulls that tag until you remove the line. Check database compatibility before reverting to an older release.
+- **Local builds** use `./start.sh --build` from a source checkout. This applies to one run. Use `./start.sh --no-pull` to recreate the app from an already downloaded image. Both modes still need the PostgreSQL image.
+
 ## Maintain the installation
 
 ```sh
@@ -44,12 +52,17 @@ echo "$backup"
 
 Check that each command succeeded. Keep an encrypted copy off the host.
 
-For registry updates, run `git pull --ff-only`, `docker compose pull app` and `./start.sh`. Pin a specific build with `SQUARE_IMAGE=ghcr.io/cees-kettenis/extrana-agency-square:sha-<full-commit>` in `.env`. For a source build, use `git pull --ff-only` and `./start.sh --build`. If the first download fails, the launcher builds from the checkout and records `SQUARE_IMAGE=agency-square:local`. Remove that line to switch back to GHCR.
-
 ## Publish and download images
 
-Pushes to main trigger the [container workflow](https://github.com/Cees-Kettenis/extrana-agency-square/actions/workflows/container.yml). GitHub Actions builds the release, checks a clean startup and publishes the commit tag and `latest` to GHCR with its built-in token. No personal token goes in the repository, image or Compose file.
+[GitHub Actions](https://github.com/Cees-Kettenis/extrana-agency-square/actions/workflows/container.yml) checks formatting, compilation, translation catalogs and the Elixir test suite with PostgreSQL on pushes and pull requests. Pull requests stop there.
 
-[GitHub controls package visibility separately](https://docs.github.com/en/packages/learn-github-packages/configuring-a-packages-access-control-and-visibility). The owner can open [package settings](https://github.com/users/Cees-Kettenis/packages/container/extrana-agency-square/settings) and choose **Change visibility → Public** to allow anonymous downloads. Public packages cannot be made private again. For a private image, sign in with an account that has access using `docker login ghcr.io -u YOUR_GITHUB_USERNAME` and enter a [GitHub classic token with read:packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) at the password prompt.
+After the checks pass on a push, GitHub builds the release and starts it twice on a temporary runner. It verifies migrations, readiness, app replacement and upload persistence. It publishes that image as `sha-<full-commit>` to GHCR. Only the current head of `main` updates `latest`. Manual workflow runs follow the same publishing rules. No workflow connects to an installation or restarts a customer's app.
 
-Once the image is accessible, you only need `compose.yaml` and `start.sh` in the same folder. Run `sh start.sh`. GitHub hosts the source and image. The application and database run on your Docker host.
+Run the same test job locally with Docker.
+
+```sh
+docker build --target test -t square-test:ci .
+docker run --rm square-test:ci
+```
+
+GitHub Actions uses its built-in token. The public image needs no login. For a minimal install, put `compose.yaml` and `start.sh` in the same directory and run `sh start.sh`.
