@@ -1,0 +1,29 @@
+.visit-page { width:min(100%,620px); margin:auto; padding:clamp(14px,3vw,36px); min-height:100dvh }
+.visit-page .visit-brand { color:var(--ink); font-size:19px; font-weight:700; letter-spacing:-.04em }
+.visit-home { display:flex;align-items:center;gap:16px;overflow-wrap:anywhere }
+.visit-home img { width:clamp(72px,18vw,100px);aspect-ratio:1.3;object-fit:cover;border-radius:10px }
+.visit-home a { font-size:17px;font-weight:650 }
+.visit-page .panel h2 { margin-top:10px; font-size:17px; font-weight:560 }
+.visit-page .panel button { min-height:42px }
+.visit-page .panel .grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); margin-top:8px }
+.visit-page #copy-visit { margin-top:10px }
+.visit-page form, .visit-page .fieldset { min-width:0 }
+.visit-page input[type=date] { width:100%; max-width:100% }
+.trip-gap { padding:10px 0; margin-bottom:12px; border-block:1px solid var(--line); font-size:14px; color:var(--muted) }
+.trip-stop { display:grid; grid-template-columns:auto 1fr auto; align-items:baseline; gap:16px; overflow-wrap:anywhere }
+.trip-stop p { font-weight:400; margin-top:4px }
+.day-plan #planner-date { gap:8px }
+.day-plan #planner-date input { max-width:164px }
+.day-plan :is(.hero-chevron-left,.hero-chevron-right) { display:block; width:9px;height:9px; border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(45deg) }
+.day-plan .hero-chevron-left { transform:rotate(-135deg) }
+.visit-page .visit-brand { display:flex;gap:9px;align-items:center;overflow-wrap:anywhere }
+.visit-brand img { width:34px; height:34px;object-fit:contain }
+.visit-sync summary { cursor:pointer; font-weight:600 }
+.visit-sync[open] summary { margin-bottom:12px }
+@media (max-width:600px) {
+  .trip-stop { grid-template-columns: 1fr auto; gap:4px }
+  .trip-stop div { grid-column:1/-1;grid-row:2 }
+}
+
+.vw-day .plan-day { display:inline-flex; gap:6px; align-items:center; color:inherit; text-decoration:none }
+.vw-day .plan-day:hover { text-decoration:underline }

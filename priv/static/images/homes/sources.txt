@@ -1,0 +1,10 @@
+Local illustrative photography for fictional properties. Source URLs below, licensed under https://unsplash.com/license.
+acacia.jpg https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400&q=82&fit=crop&fm=jpg
+bedroom.jpg https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1400&q=82&fit=crop&fm=jpg
+fern.jpg https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1400&q=82&fit=crop&fm=jpg
+garden.jpg https://images.unsplash.com/photo-1571508601891-ca5e7a713859?w=1400&q=82&fit=crop&fm=jpg
+courtyard.jpg https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1400&q=82&fit=crop&fm=jpg
+dining.jpg https://images.unsplash.com/photo-1616486886892-ff366aa67ba4?w=1400&q=82&fit=crop&fm=jpg
+banyan.jpg https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=1400&q=82&fit=crop&fm=jpg
+terrace.jpg https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1400&q=82&fit=crop&fm=jpg
+lounge.jpg https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1400&q=82&fit=crop&fm=jpg

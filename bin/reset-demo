@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ "${MIX_ENV:-}" != "test" ]]; then
+  echo "Fixture reset is only available in the test environment." >&2
+  exit 2
+fi
+if [[ "${1:-}" != "--confirm" ]]; then
+  echo "Restore Straits Realty and discard its demo edits? Run bin/reset-demo --confirm to proceed." >&2
+  exit 2
+fi
+mix run -e 'Square.Demo.reset!()'

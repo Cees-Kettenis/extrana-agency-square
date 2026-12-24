@@ -1,0 +1,30 @@
+.shared-homes{max-width:1220px;margin:auto;padding:0 clamp(16px,4vw,48px) 40px}
+.shared-homes header{min-height:76px;border-bottom:1px solid var(--line);margin-bottom:16px;flex-wrap:nowrap}
+.shared-homes header a{font-weight:680;color:var(--ink);font-size:19px;letter-spacing:-.035em}
+.shared-homes header img{max-width:110px;max-height:42px}
+.shared-homes .guest-homes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px;align-items:start}
+.shared-homes .guest-homes .panel{overflow:hidden;padding:0}
+.shared-homes .guest-homes .panel:only-child{max-width:640px}
+.shared-homes .pick-image,.shared-homes .pick-image img{display:block;width:100%;aspect-ratio:1.7;object-fit:cover}
+.shared-homes .pick-info{padding:18px;gap:14px}
+.shared-homes .pick-info h2{font-size:19px;margin:7px 0 4px}
+.shared-homes h2 a{color:var(--ink)}
+.shared-homes .pick-price{font-size:18px;color:var(--accent)}
+.shared-homes .pick-next{border-top:1px solid var(--line);padding-top:15px}
+.shared-homes .pick-next>*{flex:1}
+.shared-homes button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.shared-homes #share-collection{position:relative;margin-left:auto}
+.shared-homes #share-collection summary{padding:10px}
+.shared-homes #share-collection .panel{position:absolute;right:0;top:100%;width:min(315px,calc(100vw - 38px));z-index:3;box-shadow:0 12px 36px #0002}
+.crm #share-preview .share-choice{margin:18px 0;gap:10px}
+.crm #share-preview .share-choice .fieldset{margin-top:0}
+.crm #share-message>.actions{margin-top:12px}
+.crm #share-message summary{color:var(--accent)}
+.crm #matches-heading:has(#preview-shortlist){position:sticky;top:0;z-index:2;padding-block:10px;background:var(--bg);border-bottom:1px solid var(--line)}
+.crm .crm-match{scroll-margin-top:80px}
+.shared-homes .pick-next>*{min-width:min(100%,135px);text-align:center}
+@media(max-width:660px){
+  .shared-homes>.page-head>.actions{width:100%;justify-content:space-between}
+  .shared-homes header{margin-bottom:6px}
+  .shared-homes .pick-info{padding:15px}
+}

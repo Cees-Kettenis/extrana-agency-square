@@ -1,0 +1,24 @@
+.brand-admin { max-width: 820px; overflow-wrap: anywhere; }
+.brand-admin input[type="file"] { max-width: 100%; }
+.brand-admin summary { cursor: pointer; color: var(--accent); }
+.brand-admin details[open] summary { margin-bottom: 10px; }
+.brand-admin .brand-tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line); }
+.brand-admin .brand-tabs a { padding: 10px 12px; font-size: 13px; color: var(--muted); }
+.brand-admin .brand-tabs a[aria-current="page"] { color: var(--accent); box-shadow: inset 0 -3px var(--primary); }
+.brand-admin .brand-sample { padding: 18px; background: var(--bg); border-radius: 9px; }
+.brand-admin .brand-sample img { width: 84px; height: 60px; object-fit: contain; }
+.brand-admin .brand-sample > div { flex: 1 1 130px; }
+.brand-admin .brand-sample h2 { font-size: 22px; }
+.brand-admin .records small { display: block; }
+.brand-admin small, .brand-admin .muted { margin-top: 6px; }
+.brand-admin .records > a:first-child { border-top: none; padding-top: 0; }
+.brand-admin #agent-profiles .page-head span,
+.brand-admin #subscription-invoices .page-head span { color: var(--accent); font-weight: 560; }
+@media (max-width: 520px) {
+  .brand-admin .brand-tabs a { padding: 11px 6px; font-size: 12px; }
+  .brand-admin .brand-sample img { width: 58px; }
+}
+@media print {
+  .brand-admin .no-print { display: none; }
+  .brand-admin #subscription-invoice { color: black; background: white; box-shadow: none; }
+}

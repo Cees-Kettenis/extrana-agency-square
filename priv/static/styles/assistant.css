@@ -1,0 +1,15 @@
+.writer{max-width:780px;margin-inline:auto}
+.writer .button[aria-current=page]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.writer form.actions{align-items:flex-end}
+.writer form.actions .fieldset{flex:1;min-width:min(100%,230px)}
+.writer form.actions select{width:100%;text-overflow:ellipsis}
+.writer #customer-message{margin:0}
+.writer :is(textarea,input[type=file]){display:block;width:100%;min-width:0}
+.writer textarea{line-height:1.55;resize:vertical}
+.writer details p{white-space:pre-wrap}
+.writer .writer-print{display:none}
+@media print{
+  .writer .no-print,.writer [role=status]{display:none}
+  .writer .writer-print{display:block;white-space:pre-wrap;color:#111;font:12pt/1.6 serif}
+  .writer .panel{border:none;box-shadow:none;background:white}
+}

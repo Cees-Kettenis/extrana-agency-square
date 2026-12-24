@@ -1,0 +1,20 @@
+.repairs details>summary,#repairs summary{cursor:pointer;font-weight:620;color:var(--accent)}
+.repairs details[open]>summary,#repairs details[open]>summary{margin-bottom:14px}
+.repair-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:18px;align-items:start}
+.repair-list:empty{display:none}
+.repair-list.records>a{grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.repair-list.records>a:first-child{border-top:0;padding-top:0}
+.repair-list a p{color:var(--ink);margin:4px 0}
+.repair-next{display:grid;gap:5px;justify-items:end;text-align:right}
+.repair-item{display:grid;gap:12px;border-top:1px solid var(--line);padding:18px 0}
+.repair-item:last-child{padding-bottom:0}
+.repair-details{display:grid;gap:10px;min-width:0;overflow-wrap:anywhere}
+.repair-issue{white-space:pre-line}
+.repair-quote{display:grid;gap:6px;padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.repair-input{display:grid;gap:7px;min-width:0}
+.repair-input input{max-width:100%;min-width:0;padding:8px}
+.repair-photo{display:grid;gap:2px;text-align:center}
+.repair-photo img,.repair-input img{width:84px;height:72px;object-fit:cover;border-radius:8px}
+.repairs form,.repair-item form{min-width:0}
+.repairs .actions>.fieldset{min-width:min(180px,100%)}
+@media(max-width:540px){.repair-list.records>a{grid-template-columns:1fr;gap:9px}.repair-next{display:flex;gap:9px;align-items:center;flex-wrap:wrap;text-align:left}.repair-next strong{margin-left:auto}.repairs .grid{grid-template-columns:minmax(0,1fr)}}

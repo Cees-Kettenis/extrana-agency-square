@@ -1,0 +1,49 @@
+.rentals {font-variant-numeric:tabular-nums}
+.rentals :is(section,form){scroll-margin-top:24px}
+.rentals .rent-portfolio {padding:0;overflow:hidden}
+.rent-line {display:grid;grid-template-columns:minmax(0,2fr) 1.2fr 1fr 1fr 1fr;align-items:center;gap:12px;padding:18px 22px;color:var(--ink);border-top:1px solid var(--line)}
+.rent-line strong {color:var(--accent)}
+.rent-line small,.rentals td small,.rent-notice small {display:block;margin-top:3px}
+.rent-line small.rent-only-mobile {display:none}
+.rent-line:hover {background:var(--hover);text-decoration:none}
+.rent-heading,.rent-heading:hover {font-size:12px;background:var(--bg);color:var(--muted);padding-block:12px;font-weight:560;border:none}
+.rentals .rent-fields {grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}
+.rentals .rent-example {background:var(--bg);border-radius:10px;padding:14px 16px;font-size:13px}
+.rentals .rent-example p {margin-top:5px}
+.rentals .rent-review {border-left:4px solid #d78349}
+.rentals .rent-actions {align-items:end}
+.rentals .rent-actions .fieldset {flex:1;min-width:min(205px,100%)}
+.rentals details > summary {font-size:13px}
+.rentals details[open] > summary {margin-bottom:13px}
+.rentals .rent-totals {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-block:19px}
+.rent-totals dt {font-size:13px}
+.rent-totals dd {font-weight:620;font-size:clamp(19px,1.8vw,25px);letter-spacing:-.04em}
+.rentals .rent-notice {display:grid;grid-template-columns:minmax(110px,15%) 1fr;gap:15px;align-items:start;padding-block:13px;border-top:1px solid var(--line);font-size:13px}
+.rent-entry {display:grid;gap:6px}
+.rent-entry+.rent-entry {border-top:1px solid var(--line);padding-top:15px}
+.rent-entry strong {font-size:17px}
+.rentals .table-wrap {max-width:100%;min-width:0}
+.rentals td {white-space:nowrap}
+@media(max-width:880px) {
+ .rent-line {grid-template-columns:1fr 1fr;padding:16px}
+ .rent-line > :first-child {grid-column:1/-1}
+ .rent-line small.rent-only-mobile {display:block}
+ .rent-heading {display:none}
+ .rentals .rent-fields {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px) {
+ .rentals .rent-totals {grid-template-columns:1fr 1fr}
+ .rentals .rent-fields,.rentals .rent-notice {grid-template-columns:minmax(0,1fr)}
+ .rentals .rent-notice {gap:6px}
+ .rent-notice small {display:inline;margin-left:9px}
+ .rentals .rent-actions button {width:100%}
+ .rentals .rent-totals dd {font-size:20px}
+}
+@media(max-width:740px) {
+ #rent-charges thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+ #rent-charges tbody {display:block}
+ #rent-charges tr {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ #rent-charges tr+tr {border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+ #rent-charges td {display:block;border:none;padding:0;white-space:normal}
+ #rent-charges td::before {display:block;content:attr(data-label);font-size:12px;color:var(--muted);margin-bottom:2px}
+}

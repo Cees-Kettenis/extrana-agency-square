@@ -1,0 +1,104 @@
+.ds-comparison { max-width:100%; border:1px solid var(--line); border-radius:12px }
+.ds-comparison :is(th,td) { padding:12px 15px; font-size:14px; text-align:left; white-space:normal }
+.ds-comparison :is(th,td):not(:first-child) { min-width:190px; max-width:320px }
+.ds-comparison th:first-child { position:sticky; left:0; width:130px; min-width:100px; background:var(--paper); border-right:1px solid var(--line) }
+.ds-comparison th img { width:100%; aspect-ratio:1.7; border-radius:8px; object-fit:cover; display:block; margin-bottom:8px }
+.ds-comparison .ds-different th { color:var(--accent); border-left:3px solid var(--accent); padding-left:12px }
+.ds-comparison .ds-different { background:color-mix(in srgb,var(--accent-soft) 40%,var(--paper)) }
+@media(max-width:600px) {
+  .ds-comparison :is(th,td) { padding:10px 7px; font-size:13px }
+  .ds-comparison :is(th,td):not(:first-child) { min-width:109px }
+  .ds-comparison th:first-child { min-width:75px; width:75px }
+  .ds-comparison .ds-different th { padding-left:4px }
+}
+
+.sq-masthead:has(#saved-homes) { flex-wrap:wrap; padding-block:10px; justify-content:flex-start; column-gap:22px }
+.sq-masthead:has(#saved-homes) .sq-wordmark { white-space:normal; max-width:min(100%,48ch); margin-right:auto }
+.sq-masthead:has(#saved-homes) .sq-wordmark span { flex:none }
+.sq-masthead:has(#saved-homes) #theme-picker { margin-left:0 }
+.sq-wordmark img { height:38px; width:48px; object-fit:contain }
+.sq-card[phx-click] { cursor:pointer }
+.sq-card h2 a { font:inherit; color:inherit }
+.ds-heart { height:40px; width:40px; padding:0; border-radius:50%; background:var(--paper); line-height:1; font-size:26px }
+.sq-cover .ds-heart { position:absolute; right:12px; top:12px; border:0; box-shadow:0 1px 6px #0002 }
+.ds-heart .hero-heart { position:static; padding:0; background:none; color:inherit; font:inherit }
+.ds-heart .hero-heart::before { content:"♡" }
+.ds-heart[aria-pressed=true] { color:var(--accent) }
+.ds-heart[aria-pressed=true] .hero-heart::before { content:"♥" }
+.sq-portfolio .sq-results { flex-wrap:wrap; gap:8px 14px }
+.sq-results button { background:none; font-size:14px; color:var(--accent); min-height:36px; padding:5px 10px }
+.ds-saved { padding-block:28px }
+.ds-saved .page-head,.ds-saved .row { flex-wrap:wrap; gap:10px }
+.ds-search { padding:14px 0; border-bottom:1px solid var(--line) }
+.ds-search .page-head { margin:0 }
+.ds-alerts { margin-top:10px; padding:10px; background:var(--accent-soft); border-radius:10px }
+.ds-choose { margin-top:12px; flex-wrap:wrap }
+.ds-choose [aria-pressed=true] { color:var(--accent); border-color:var(--accent); background:var(--accent-soft) }
+.ds-map { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.4fr); gap:24px; padding:16px; border:1px solid var(--line); border-radius:12px; margin-bottom:20px; font-size:14px }
+.ds-map-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+.ds-map-fields .fieldset { margin:0 0 8px }
+.ds-commute { color:var(--accent); margin-block:4px; font-size:14px }
+.ds-book,.sq-share { display:flex; gap:8px; flex-wrap:wrap }
+.ds-book .button { white-space:nowrap }
+.ds-description,.ds-costs,.ds-tour,.ds-similar { margin-top:24px }
+.ds-tour canvas { max-width:100%; height:auto; cursor:grab; touch-action:none; border-radius:10px }
+.ds-description p { white-space:pre-line; margin-block:12px; line-height:1.65 }
+.sq-home-details .sq-features { margin-block:18px }
+.ds-similar { border-top:1px solid var(--line); padding-block:26px 36px }
+.ds-similar>h2 { font-size:30px; margin-bottom:18px }
+.ds-costs,.ds-tour { border:1px solid var(--line); padding:16px; border-radius:10px }
+.ds-tour summary,.ds-costs summary { cursor:pointer; color:var(--accent); font-weight:560 }
+.ds-tour[open] summary,.ds-costs[open] summary { margin-bottom:14px }
+.ds-costs strong { color:var(--ink); margin-left:8px }
+.ds-costs p { font-size:14px }
+#move-in-cost { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:end; gap:10px; margin-top:14px }
+#move-in-cost .fieldset { margin:0 }
+@media(max-width:760px) {
+  .sq-masthead:has(#saved-homes) { gap:6px 12px }
+  .sq-masthead:has(#saved-homes) .sq-wordmark { max-width:100% }
+  .ds-map { grid-template-columns:minmax(0,1fr) }
+  .ds-book,.sq-home-details .sq-price-line:has(.ds-book) { flex-wrap:wrap }
+  .ds-book .button { min-height:44px }
+  #move-in-cost { grid-template-columns:minmax(0,1fr) }
+  #move-in-cost input { font-size:16px }
+  .ds-saved .page-head { align-items:start }
+}
+@media(max-width:550px) {
+  .sq-masthead:has(#saved-homes) { display:grid; grid-template-columns:1fr auto; gap:2px 8px }
+  .sq-masthead:has(#saved-homes) .sq-wordmark { font-size:22px }
+  .sq-masthead:has(#saved-homes) #theme-picker { grid-area:1/2; justify-self:end }
+  .sq-masthead:has(#saved-homes) #saved-homes { grid-area:2/1; font-size:14px; padding-block:4px; justify-self:start }
+  .sq-masthead:has(#saved-homes) .sq-workspace { font-size:13px; justify-self:end }
+  .sq-portfolio .sq-results { gap:7px 10px }
+  .sq-results button { font-size:13px; padding:4px 7px }
+  .ds-map-fields { grid-template-columns:minmax(0,1fr) }
+}
+.ds-search:target { background:var(--hover); scroll-margin:24px }
+@media(max-width:600px) {
+  .sq-filters label:has(select) .label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  .sq-portfolio .sq-filters { gap:8px }
+  .sq-portfolio .sq-title { margin:16px 0 10px; gap:8px }
+  .sq-results .fieldset:has(#filter_sort) { margin:0 0 0 auto }
+}
+#show-map .ds-map-short { display:none }
+@media(max-width:480px) {
+  #show-map .ds-travel { display:none }
+  #show-map .ds-map-short { display:inline }
+  #home-filters .sq-results #filter_sort:has(option:first-child:checked) { width:83px }
+  #home-filters .sq-results button { border-color:transparent; box-shadow:none; padding:4px 2px }
+  #home-filters .sq-results button:hover { text-decoration:underline }
+}
+.listing-map { position:relative; isolation:isolate; min-width:0; align-self:center; width:100% }
+.listing-map .listing-canvas { height:clamp(265px,32vh,380px); border:1px solid var(--line); background:var(--bg); border-radius:10px; font-family:inherit; color-scheme:light }
+.listing-map .leaflet-control-attribution { font-size:12px; background:#fffffff0 }
+.listing-map .leaflet-control-attribution a { color:#005fa7 }
+.listing-map .area-pin { display:grid; place-items:center; background:var(--paper); color:var(--ink); font-weight:700; font-size:15px; border:2px solid var(--ink); border-radius:100%; box-shadow:0 2px 7px #1114 }
+.listing-map .area-pin:is(:hover,:focus-visible,[aria-pressed=true]) { color:var(--on-primary); background:var(--primary); border-color:var(--ink); box-shadow:0 0 0 3px white }
+.map-editor .listing-canvas { cursor:crosshair }
+.map-editor .listing-map,.home-area .listing-map { margin-block:10px }
+.map-actions { flex-wrap:wrap; gap:16px }
+.map-actions details[open] { flex-basis:100% }
+.map-jump { display:inline-block; margin-top:10px }
+.home-area { margin-block:16px }
+.home-area summary { cursor:pointer; color:var(--accent); font-weight:580; width:fit-content }
+@media print { .listing-map,.home-area { display:none } }

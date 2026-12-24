@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Local workstation database only. Never take a URL or database name from a web request.
+set -euo pipefail
+umask 077
+cd "$(dirname "$0")/.."
+export PGHOST="$PWD/tmp/pgsock" PGPORT=55438 PGUSER=postgres
+base="${SQUARE_BACKUP_DIR:-$HOME/.local/share/agency-square/backups}"
+photos="${SQUARE_PHOTO_DIR:-$HOME/.local/share/agency-square/photos}"
+case "$(realpath -m "$base")/" in
+  "$(realpath -m "$photos")/"*) echo "Keep backups outside the media folder." >&2; exit 2 ;;
+esac
+mkdir -p "$base"
+stamp="manual-$(date -u +%Y-%m-%dT%H%M%SZ)"
+case "${1:-}" in
+  --daily) stamp="daily-$(TZ=Asia/Kuala_Lumpur date +%F)" ;;
+  "") ;;
+  *) echo 'Usage: bin/backup [--daily]' >&2; exit 2 ;;
+esac
+if [[ -f "$base/$stamp/verified" ]]; then exit 0; fi
+work="$(mktemp -d "$base/.partial-XXXXXXXX")"
+trap 'rm -rf -- "$work"' EXIT
+mkdir -m 700 "$work/photos"
+# All business writes that change the gallery use per-agency transaction locks.
+# Hold the configured lock across the dump and the media copy.
+agency="${SQUARE_AGENCY_ID:-2}"
+[[ "$agency" =~ ^[0-9]+$ ]] || exit 2
+coproc GUARD { psql -XqtA -v ON_ERROR_STOP=1 -d extrana_square_dev; }
+guard_pid="$GUARD_PID"
+printf "BEGIN; SELECT pg_advisory_xact_lock(%s); SELECT 'locked';\n" "$agency" >&"${GUARD[1]}"
+read -r _ <&"${GUARD[0]}"
+read -r state <&"${GUARD[0]}"
+[[ "$state" = locked ]]
+pg_dump --no-owner --no-privileges --format=custom --file="$work/database.dump" extrana_square_dev
+if [[ -d "$photos" ]]; then cp -a -- "$photos/." "$work/photos/"; fi
+printf 'COMMIT;\n\\q\n' >&"${GUARD[1]}"
+wait "$guard_pid"
+pg_restore --list "$work/database.dump" >/dev/null
+(
+  cd "$work"
+  find database.dump photos -type f -print0 | sort -z | xargs -0 sha256sum > checksums
+  sha256sum --quiet -c checksums
+)
+date -u +%FT%TZ > "$work/verified"
+mv -T "$work" "$base/$stamp"
+trap - EXIT
+printf 'Saved %s\n' "$base/$stamp"
+if [[ "$stamp" == daily-* ]]; then
+  # Rotate only complete daily snapshots produced by this script. Keep manual copies.
+  for old in "$base"/daily-????-??-??; do
+    if [[ -f "$old/verified" && -f "$old/checksums" && -f "$old/database.dump" && ! -L "$old" &&
+          "${old##*/}" < "daily-$(TZ=Asia/Kuala_Lumpur date -d '6 days ago' +%F)" ]]; then
+      rm -rf -- "$old"
+    fi
+  done
+fi

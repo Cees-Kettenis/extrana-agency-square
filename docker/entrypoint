@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+if [ "$1" = start ]; then
+  /app/bin/square eval 'Square.Release.migrate()'
+fi
+exec /app/bin/square "$@"

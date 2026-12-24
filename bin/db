@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+db="$PWD/tmp/pg"
+sock="$PWD/tmp/pgsock"
+case "${1:-start}" in
+  start)
+    mkdir -p "$sock"
+    chmod 700 "$sock"
+    if [ ! -e "$db/PG_VERSION" ]; then
+      initdb --username=postgres -D "$db" --auth-local=trust --auth-host=reject
+    fi
+    pg_ctl -D "$db" status >/dev/null || pg_ctl -D "$db" -o "-c listen_addresses='' -k '$sock' -p 55438" -l "$PWD/tmp/pg.log" start
+    ;;
+  stop) pg_ctl -D "$db" stop ;;
+  *) echo "Usage: bin/db [start|stop]" >&2; exit 2 ;;
+esac

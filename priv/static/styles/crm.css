@@ -1,0 +1,63 @@
+.crm,.crm .stack,.crm .panel,.crm .stack>*{min-width:0}
+.crm .stack{align-content:start}
+.crm .page-head h1+.row,.crm .panel h2+.row,.crm .panel form{margin-top:12px}
+.crm .panel h2{font-size:18px}
+.crm small{display:block;color:var(--muted);font-weight:440;line-height:1.45;margin-top:4px}
+.crm .crm-list{padding:0}
+.crm-line{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.35fr;align-items:center;gap:12px;padding:18px 22px;color:var(--ink);font-weight:460}
+.crm-line+.crm-line,.crm-entry+.crm-entry{border-top:1px solid var(--line)}
+.crm-line:hover{background:var(--hover);text-decoration:none}
+.crm-line strong{color:var(--accent)}
+.crm-line>.badge{justify-self:start}
+.crm .badge+.badge{margin:2px}
+.crm-tabs{display:flex;gap:5px;flex-wrap:wrap}
+.crm-tabs a,.crm summary{font-size:13px;font-weight:570;color:var(--muted);cursor:pointer}
+.crm-tabs a{padding:7px 12px;border-radius:8px}
+.crm-tabs a:hover,.crm-tabs a.selected{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.crm-detail{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);align-items:start;gap:16px}
+.crm-fields,.crm-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:12px}
+.crm-facts{margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(110px,100%),1fr))}
+.crm-facts dt{color:var(--muted);font-size:12px;margin-bottom:3px}
+.crm-facts dd{font-weight:570}
+.crm blockquote,#customer-message{background:var(--bg);padding:12px 14px;border-left:3px solid var(--primary);margin:14px 0 0;border-radius:0 8px 8px 0;white-space:pre-line}
+.crm-history{list-style:none;margin:14px 0 0;padding:0}
+.crm-history li{border-left:1px solid var(--line);padding:0 0 18px 16px;position:relative;margin-left:4px}
+.crm-history li:last-child{border:0;padding-bottom:0}
+.crm-history li::before{content:"";background:var(--neutral);width:8px;height:8px;position:absolute;left:-4px;top:6px;border-radius:50%}
+.crm-history li:first-child::before{background:var(--accent)}
+.crm-history p,.crm-entry p{margin:4px 0;white-space:pre-line}
+.crm-entry{padding:14px 0}
+.crm-entry:last-child{padding-bottom:0}
+.crm-roles{padding:0;display:flex;flex-wrap:wrap;gap:14px;border:none;margin:0}
+.crm-roles legend,.crm details[open] summary{margin-bottom:8px}
+@media(max-width:1030px){.crm-detail{grid-template-columns:1fr}.crm-line{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.crm-line{padding:15px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.crm-line .badge{white-space:normal}.crm-fields{grid-template-columns:1fr}.crm-tabs a{padding:6px 9px}}
+.crm-fields>.fieldset+.fieldset,.crm-roles>.fieldset+.fieldset{margin-top:0}
+.crm-line>div{min-width:0}
+.crm-history li>strong{font-size:13px}
+.crm .crm-line>.badge{white-space:normal}
+.crm .crm-list .empty:not(:only-child){display:none}
+#match-empty:not(:only-child){display:none}
+.crm-match-header{display:grid;gap:16px;grid-template-columns:auto 1fr auto;align-items:center}
+.crm-match-header img{border-radius:8px;object-fit:cover}
+.crm-match-header p,.crm #share-preview .fieldset,#unavailable-shortlist .actions{margin-top:8px}
+.crm-match-reasons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:15px;border-top:1px solid var(--line);padding-top:12px;font-size:13px}
+.crm-match-reasons dt{font-size:12px;margin-bottom:3px}
+.crm-match-reasons .result-match strong{color:var(--accent)}
+.crm-match-reasons .result-miss strong{color:var(--danger)}
+.crm-match-reasons .result-neutral strong{color:var(--muted)}
+@media(max-width:900px){.crm-match-reasons{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.crm-match-header{grid-template-columns:auto 1fr;gap:12px}.crm-match-header img{width:74px;height:72px}.crm-match-header button{grid-column:1/-1}.crm-match-reasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#customer-message blockquote{white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 0;border:0;padding:0}
+#customer-message figcaption{font-size:13px;color:var(--muted);font-weight:600}
+.crm .enquiry-reply{margin-top:14px}
+.crm .row>small{margin-top:0}
+.crm #internal-heading{display:flex;gap:9px;align-items:center}
+.crm .hero-lock-closed{width:14px;height:11px;border:1.7px solid currentColor;border-radius:3px;position:relative;margin-top:4px}
+.crm .hero-lock-closed::before{content:"";position:absolute;bottom:100%;left:1px;right:1px;height:7px;border:1.7px solid currentColor;border-bottom:0;border-radius:8px 8px 0 0}
+.crm .hero-arrow-uturn-left::before{content:"↩";font-size:18px;line-height:1}
+.crm-fields > .fieldset + .fieldset { margin-top:0 }
+/* The stage already determines which closing fields are relevant. */
+#enquiry-update:not(:has(#enquiry_status :is([value=won],[value=lost]):checked)) .fieldset:has(#enquiry_reason),
+#enquiry-update:not(:has(#enquiry_status [value=won]:checked)) .fieldset:has(#enquiry_agreed_value),
+#enquiry-update:has(#enquiry_status :is([value=won],[value=lost]):checked) .crm-fields:has(#enquiry_next_action) { display:none }

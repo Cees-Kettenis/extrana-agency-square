@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang={locale()}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <.live_title default="Square" suffix=" · Agency Square" phx-no-format>{assigns[:page_title]}</.live_title>
+    <script phx-track-static src={~p"/styles/theme.js"}>
+    </script>
+    <link phx-track-static rel="stylesheet" href={~p"/styles/app.css"} />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/images/square-192.png" />
+    <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="/images/mark.svg" type="image/svg+xml" />
+    <link
+      :for={
+        style <-
+          ~w(inventory crm rentals viewings communications accounts collections appointments discovery stock maintenance portals passport commissions insights tools assistant brand workspace theme)
+      }
+      phx-track-static
+      rel="stylesheet"
+      href={"/styles/#{style}.css"}
+    />
+    <script defer phx-track-static type="text/javascript" src={~p"/assets/js/app.js"}>
+    </script>
+  </head>
+  <body
+    data-copied={t("Copied")}
+    data-select-copy={t("Selected · Copy manually")}
+    data-language-warning={t("Changing language reloads this page. Discard unsaved edits?")}
+  >
+    {@inner_content}
+  </body>
+</html>

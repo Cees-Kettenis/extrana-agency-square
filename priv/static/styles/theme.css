@@ -1,0 +1,145 @@
+/* The native select remains the keyboard and touch target at every size. */
+#theme-picker {
+  position: relative;
+  flex: none;
+  color: var(--ink);
+  width: 116px;
+}
+#theme {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 540;
+  min-height: 38px;
+  border-color: var(--line);
+  padding: 7px 6px 7px 34px;
+  display: block;
+}
+#theme:hover { border-color: var(--accent) }
+.theme-icon {
+  position: absolute;
+  display: none;
+  top: 50%;
+  left: 11px;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: var(--muted);
+  pointer-events: none;
+}
+[data-appearance=system] .theme-icon.hero-computer-desktop {
+  display: block;
+  border: 1.6px solid;
+  border-radius: 3px;
+  height: 12px;
+  margin-top: -1px;
+}
+.theme-icon.hero-computer-desktop::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 100%;
+  width: 8px;
+  height: 4px;
+  border-bottom: 1.6px solid;
+  background: linear-gradient(currentColor,currentColor) center / 2px 100% no-repeat;
+}
+[data-appearance=light] .theme-icon.hero-sun {
+  display: block;
+  border-radius: 50%;
+  background: radial-gradient(circle, transparent 3px,currentColor 3.5px 4.5px,transparent 5px),
+    repeating-conic-gradient(from -6deg,currentColor 0 12deg,transparent 12deg 45deg);
+  mask: radial-gradient(circle,black 4.5px,transparent 5px 5.5px,black 6px);
+}
+[data-appearance=dark] .theme-icon.hero-moon {
+  display: block;
+  border-radius: 50%;
+  background: currentColor;
+  mask: radial-gradient(circle at 77% 25%, transparent 6px, black 6.5px);
+}
+.sq-masthead #theme-picker { margin-left: auto }
+#global-search { min-width: 0 }
+.identity strong { display: block; max-width: 18ch; overflow: hidden; text-overflow: ellipsis }
+@media (max-width: 1140px) {
+  #theme-picker { width: 40px }
+  #theme { padding: 0; font-size: 16px; appearance: none; color: transparent; height: 40px }
+  #theme option { color: var(--ink); background: var(--paper) }
+  .theme-icon { left: 12px }
+}
+@media (max-width: 480px) {
+  .sq-masthead { gap: 8px; flex-wrap: wrap }
+  .sq-workspace { font-size: 12px }
+  .sq-wordmark { font-size: 21px }
+}
+@media (max-width: 360px) {
+  .sq-masthead { padding-block: 8px }
+  .sq-wordmark { font-size: 18px }
+  .sq-workspace span { display: none }
+  .visit-site svg { display: none }
+}
+@media print { #theme-picker { display: none } }
+
+/* Print always uses the light palette. */
+@media screen {
+  /* Color Hex 77108. The mid-grey defines field edges, with a lighter text tone. */
+  :root[data-theme=dark] {
+    color-scheme: dark;
+    --bg: #1b1b1b;
+    --paper: #292929;
+    --ink: #ffffff;
+    --primary: #ffa31a;
+    --highlight: var(--primary);
+    --neutral: #808080;
+    --accent: var(--primary);
+    --on-primary: #1b1b1b;
+    --primary-hover: #ffb84e;
+    --muted: #c2c2c2;
+    --line: #464646;
+    --shadow: 0 1px 3px #00000038;
+    --accent-soft: #43341e;
+    --danger: #ffac98;
+    --inset: #212121;
+    --raised: #363636;
+    --hover: #363636;
+  }
+  [data-theme=dark] ::selection { background: var(--primary); color: var(--on-primary) }
+  [data-theme=dark] :is(.rail,.topbar,.panel,.metric,kbd,.task-menu,.skip-link,.sq-stock,.sq-features li,.sq-enquiry) {
+    background: var(--paper);
+  }
+  [data-theme=dark] :is(.metric-label,.rail nav a:not(.active),.nav-group) { color: var(--muted) }
+  [data-theme=dark] :is(input,select,textarea), [data-theme=dark] #global-search input {
+    background: var(--inset);
+  }
+  [data-theme=dark] :where(button,.button,.btn) { border-color: #626262 }
+  [data-theme=dark] :is(.primary,.btn-primary:not(.btn-soft)):hover { background: var(--primary-hover) }
+  [data-theme=dark] :is(input,textarea)::placeholder { color: #b0b0b0 }
+  [data-theme=dark] button.danger { border-color: #854d41 }
+  [data-theme=dark] :is(.work-header,th,.rent-heading,.sq-cover,.sq-gallery) { background: var(--inset) }
+  [data-theme=dark] :is(.queue-count,.sq-stock-row .badge:not(.success),.msg-bubble,.rent-example) {
+    background: var(--raised);
+  }
+  [data-theme=dark] :is(.role-option:disabled,.statement tfoot th,.avatar,.vw-today) { background: var(--accent-soft) }
+  [data-theme=dark] :is(button,.btn,.button,.work-item,tbody tr,.sq-stock-row,.crm-line,.rent-line,.rail nav a):hover {
+    background: var(--hover);
+  }
+  [data-theme=dark] .overdue { --tone: #ffac98; --tint: #492d29 }
+  [data-theme=dark] .due { --tone: #ffd289; --tint: #44351e }
+  [data-theme=dark] .unanswered { --tone: #aacbff; --tint: #213757 }
+  [data-theme=dark] .viewing { --tone: #d5bbff; --tint: #392e51 }
+  [data-theme=dark] .follow_up { --tone: var(--accent); --tint: var(--accent-soft) }
+  [data-theme=dark] .collection { --tone: #ffb3ca; --tint: #4a2a39 }
+  [data-theme=dark] .avatar.av-2 { color: #aacbff; background: #213757 }
+  [data-theme=dark] .avatar.av-3 { color: #f6b9db; background: #4a2a39 }
+  [data-theme=dark] .sq-portfolio { --linen: var(--bg) }
+  [data-theme=dark] .viewings .vw-today h3 b { color: var(--paper) }
+  [data-theme=dark] .viewings .vw-entry { background: var(--accent-soft); color: var(--ink) }
+  [data-theme=dark] :is(.viewings .vw-proposed,.viewings .vw-rescheduled,.msg-workspace [data-status=scheduled]) {
+    background: #44351e; color: #ffd289;
+  }
+  [data-theme=dark] :is(.badge.danger,.viewings .vw-cancelled,.viewings .vw-no_show,.msg-workspace [data-status=failed]) {
+    background: #492d29; color: var(--danger);
+  }
+  [data-theme=dark] :is(.viewings .vw-completed,.msg-workspace [data-status=skipped],.msg-workspace [data-status=cancelled]) {
+    background: var(--raised); color: var(--muted);
+  }
+}

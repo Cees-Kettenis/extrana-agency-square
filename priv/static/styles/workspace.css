@@ -1,0 +1,52 @@
+@media(min-width:851px) {
+  .rail .brand{min-height:64px}
+  .rail .nav-group{margin:14px 12px 5px}
+  .rail .nav-group:first-child{margin-top:4px}
+  #navigation a{padding:8px 12px;margin-bottom:1px}
+}
+#navigation .mention-count{font-size:12px;background:var(--primary);color:var(--on-primary);border-radius:1rem;padding:0 7px;margin-left:auto}
+#navigation .nav-icon{flex:none;width:19px;height:19px;background:currentColor;mask:var(--nav-mask) center / contain no-repeat}
+#global-search .search-submit{position:absolute;left:1px;top:1px;display:flex;align-items:center;justify-content:center;padding:0;width:34px;min-height:36px;background:none;border:0;color:var(--muted);box-shadow:none}
+#global-search .search-submit svg{position:static}
+#suggestions b{color:var(--accent);font-size:13px}
+@media(max-width:850px){
+  #navigation .nav-icon{height:16px;width:16px}
+  #navigation.expanded{max-height:calc(100dvh - 68px);overflow:auto}
+}
+@media(max-width:385px){#navigation.expanded a{gap:5px}}
+#navigation .hero-bell{--nav-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 16l2-3V9a6 6 0 1 1 12 0v4l2 3z M10 20a3 3 0 0 0 4 0' fill='none' stroke='black' stroke-width='1.75' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+#navigation .hero-pencil{--nav-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 16L17 3l4 4-13 13H4z M14 6l4 4' fill='none' stroke='black' stroke-width='1.75' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+#navigation .hero-building{--nav-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 21V3h10v18 M14 10h6v11 M2 21h20 M8 7h2 M8 11h2 M8 15h2' fill='none' stroke='black' stroke-width='1.75' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+#navigation .hero-banknotes{--nav-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 5h20v13H2z M12 8a3.5 3.5 0 1 1-.01 0 M6 11.5h.1 M18 11.5h.1' fill='none' stroke='black' stroke-width='1.75' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+#navigation .hero-storefront{--nav-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 10l2-7h14l2 7a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0 M5 13v8h14v-8 M10 21v-5h4v5' fill='none' stroke='black' stroke-width='1.75' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+#navigation .hero-wrench{--nav-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 4a5 5 0 0 0-4 7L3 18l3 3 7-7a6 6 0 0 0 7-5l-4 2-4-4z' fill='none' stroke='black' stroke-width='1.75' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+.receipt-next{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;justify-content:center}
+[hidden]{display:none!important}
+
+.preferences { display:flex; align-items:center; flex:none; gap:8px }
+#language-picker { flex:none; position:relative; width:140px; }
+#language-picker span { display:none }
+#language { width:100%; min-height:38px; cursor:pointer; padding:7px 4px 7px 10px; font-size:13px; font-weight:540; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:8px }
+#language:hover { border-color:var(--accent) }
+.sq-masthead:has(#saved-homes) .preferences { grid-area:1/2; justify-self:end }
+@media(max-width:1260px) {
+  #language-picker { width:46px }
+  #language-picker span { display:block; pointer-events:none; position:absolute; inset:0; text-align:center; line-height:40px; font-weight:600; font-size:13px; color:var(--ink) }
+  #language { font-size:16px; height:40px; padding:0; appearance:none; color:transparent }
+  #language option {color:var(--ink);background:var(--paper)}
+}
+@media(max-width:580px){
+  .preferences {gap:5px}
+  .topbar {gap:7px;padding-inline:10px}
+  .topbar .visit-site {font-size:0; gap:0; min-width:28px; justify-content:center; min-height:38px}
+  .topbar .visit-site svg {display:block; width:18px}
+  .auth-page .auth-brand{min-width:0;line-height:1.2}
+  #navigation.expanded a {white-space:normal}
+  .metric-label {white-space:normal; overflow-wrap:anywhere}
+  .metric {min-width:0}
+}
+@media print {.preferences,#language-picker {display:none!important}}
+@media(max-width:510px){
+  :lang(ms) #today-filters input[type=date]{flex-basis:100%}
+  :lang(ms) #filter_q::placeholder{font-size:13px}
+}

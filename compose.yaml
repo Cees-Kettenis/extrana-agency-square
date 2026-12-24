@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgres:18.7-trixie
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: square
+      POSTGRES_USER: square
+      POSTGRES_PASSWORD: ${SQUARE_DB_PASSWORD:?Run ./start.sh to create .env}
+    volumes:
+      - postgres:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", 'PGPASSWORD="$$POSTGRES_PASSWORD" psql -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB" -Atqc "SELECT 1"']
+      interval: 3s
+      timeout: 3s
+      retries: 25
+      start_period: 5s
+
+  app:
+    image: ${SQUARE_IMAGE:-ghcr.io/cees-kettenis/extrana-agency-square:latest}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    init: true
+    environment:
+      DATABASE_URL: ecto://square:${SQUARE_DB_PASSWORD:?Run ./start.sh to create .env}@db:5432/square
+      SECRET_KEY_BASE: ${SQUARE_SECRET_KEY_BASE:?Run ./start.sh to create .env}
+      SQUARE_HTTP_HOST: ${SQUARE_BIND:-127.0.0.1}
+      SQUARE_PORT: ${SQUARE_PORT:-4000}
+      PHX_HOST: ${PHX_HOST:-}
+      RELEASE_DISTRIBUTION: none
+    ports:
+      - "${SQUARE_BIND:-127.0.0.1}:${SQUARE_PORT:-4000}:4000"
+    volumes:
+      - media:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS --max-time 4 http://127.0.0.1:4000/healthz | grep -qx ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+volumes:
+  postgres:
+  media:

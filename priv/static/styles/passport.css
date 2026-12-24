@@ -1,0 +1,22 @@
+.pass-comparison, .pass-fields {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.pass-fields { grid-template-columns: repeat(auto-fit, minmax(min(16rem,100%), 1fr)); }
+.pass-page input[type=file], .pass-page .stack, .pass-comparison > div { min-width: 0; max-width: 100%; }
+.pass-page, .pass-comparison, .pass-doc { overflow-wrap: anywhere; }
+.pass-comparison figure { margin: 0; }
+.pass-comparison img { width: 100%; aspect-ratio: 4/3; object-fit: contain; border-radius: .75rem; display: block; }
+.pass-access summary, #handover summary { cursor: pointer; }
+.pass-access summary { font-size: .85rem; }
+.pass-access form, #handover > div { margin-top: .75rem; }
+.pass-page small, .pass-comparison small { display: block; }
+@media (max-width: 560px) {
+  .pass-comparison { gap: .5rem; }
+  .pass-access select, .pass-access button { max-width: 100%; min-width: 0; white-space: normal; }
+}
+.pass-icon { display: inline-block; vertical-align: middle; }
+.pass-icon.hero-chevron-right { width: .5rem; height: .5rem; border-top: 2px solid; border-right: 2px solid; transform: rotate(45deg); }
+.pass-icon.hero-arrow-down-tray::before { content: "↓"; border-bottom: 1px solid; margin-right: .2rem; }

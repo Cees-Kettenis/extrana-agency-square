@@ -1,0 +1,40 @@
+.portal-page{width:min(100% - 32px,960px);margin:clamp(16px,4vw,36px) auto 56px}
+.portal-page header{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.portal-page header .row{flex:1}
+.portal-page .portal-logo{max-width:116px;max-height:40px;object-fit:contain}
+.portal-page .panel{background:var(--paper)}
+.portal-page footer{text-align:center;font-size:13px}
+.portal-page .portal-totals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:16px;background:var(--bg);border-radius:10px}
+.portal-totals dt,.portal-page td small,.portal-charges small{display:block;font-size:13px;color:var(--muted)}
+.portal-totals dd{font-size:clamp(17px,2vw,21px);font-weight:640;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.portal-highlight dd{color:var(--accent)}
+.portal-homes article,.portal-charges article{padding:12px 0;border-top:1px solid var(--line)}
+.portal-charges h3{margin-bottom:8px}
+.portal-homes article:last-child,.portal-charges article:last-child{padding-bottom:0}
+.portal-page :is(th,td):not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#portal-period{align-items:flex-end}
+#portal-period .fieldset{flex:1 1 148px;min-width:0}
+#portal-period .fieldset input{width:100%;max-width:100%;min-width:0}
+.portal-page #repairs:empty,.portal-page #jump-to-files,.portal-page #start-report,.portal-page #jump-to-repairs{display:none}
+.portal-page:has(#portal-passport) #jump-to-files,.portal-page:has(#report-problem) #start-report,.portal-page:has(#portal-repairs article) #jump-to-repairs{display:inline-flex}
+.portal-page #report_issue{scroll-margin-top:22vh}
+.portal-access{max-width:760px}
+.portal-access h1{margin-top:12px}
+.portal-access h2{margin-bottom:6px}
+@media(max-width:660px){
+ .portal-page .portal-totals{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .portal-page .actions button{min-height:42px}
+ #portal-period .fieldset{flex:1 1 130px}
+ #portal-period button{width:100%}
+ #portal-statement .table-wrap{font-size:13px}
+ #portal-statement :is(td,th){padding:10px 8px}
+ #portal-statement :is(td,th):first-child{min-width:120px}
+}
+@media print{
+ .portal-page{width:100%;margin:0;display:block;color:#111}
+ .portal-page :is(.no-print,#theme-picker,.portal-homes){display:none}
+ .portal-page .panel{border:0;box-shadow:none;padding:0;margin-top:24px}
+ .portal-page .portal-totals{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .portal-page .table-wrap{overflow:visible}
+ .portal-page tr{break-inside:avoid}
+}

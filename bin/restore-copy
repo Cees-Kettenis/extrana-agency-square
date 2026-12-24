@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Check a trusted snapshot in a NEW local database with its own copy of the media.
+set -euo pipefail
+umask 077
+cd "$(dirname "$0")/.."
+export PGHOST="$PWD/tmp/pgsock" PGPORT=55438 PGUSER=postgres
+if [[ $# != 1 || ! -f "$1/verified" ]]; then echo 'Usage: bin/restore-copy SNAPSHOT_DIRECTORY' >&2; exit 2; fi
+snapshot="$(realpath "$1")"
+(cd "$snapshot" && sha256sum --quiet -c checksums)
+target="square_recovery_$(date -u +%Y%m%d%H%M%S)"
+createdb "$target"
+pg_restore --exit-on-error --single-transaction --no-owner --no-privileges --dbname="$target" "$snapshot/database.dump"
+mkdir -m 700 "$PWD/tmp/$target"
+cp -a -- "$snapshot/photos" "$PWD/tmp/$target/"
+printf 'Restored a separate copy to database %s and %s/tmp/%s/photos\n' "$target" "$PWD" "$target"
