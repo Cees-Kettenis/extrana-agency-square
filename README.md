@@ -12,9 +12,9 @@ cd extrana-agency-square
 ./start.sh
 ```
 
-Open [Agency Square](http://127.0.0.1:4000/login) to create the first manager. Run `./start.sh` again to update. Each run pulls the latest tested image from GitHub Container Registry, waits for PostgreSQL and recreates the app. The app applies pending migrations before it accepts connections. Your accounts, data and uploads stay in place.
+Open [Agency Square](http://127.0.0.1:4000/login) to create the first manager. Run `./start.sh` again to check for updates. If the image and settings are unchanged, the app keeps running or resumes where it stopped. New releases apply pending migrations before accepting connections.
 
-Keep `.env` and the Docker volumes. See [Docker setup](docs/docker.md) for LAN access, backups, updates and publishing.
+Run `./stop.sh` to stop Agency Square and PostgreSQL. It keeps your database, uploads and `.env`. Run `./start.sh` to start again. See [Docker setup](docs/docker.md) for LAN access, backups, updates and publishing.
 
 ## Start locally without Docker
 

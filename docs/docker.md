@@ -18,21 +18,27 @@ On first use the launcher creates a private `.env`. Keep it with the installatio
 - **Trusted LAN**. Set `SQUARE_BIND=192.168.1.20` in `.env`, replacing the example with this computer's private IPv4 address. Rerun `./start.sh` and use the address it prints. Anyone with access can claim the first manager until setup finishes. Complete setup locally first if you want to reserve that role. HTTP is unencrypted.
 - **HTTPS**. Complete local setup first. Keep the local bind and set `PHX_HOST=agency.example.com` in `.env` using your real domain. Rerun `./start.sh`. Terminate TLS with a trusted reverse proxy on the same host, preserve Host, overwrite X-Forwarded-Proto with https and forward WebSocket upgrades. This mode disables browser setup. Do not expose PostgreSQL or the HTTP backend to the internet.
 
+## Stop and start again
+
+Run `./stop.sh` to stop Agency Square and PostgreSQL. This keeps the containers, database, uploads and `.env` in place. You can run it again safely.
+
+Run `./start.sh` to check for updates and start again. To resume the same containers without checking the registry, run `docker compose start`.
+
 ## Update the app
 
-Run `./start.sh` in the installation directory. Each run pulls the latest published image, waits for PostgreSQL and replaces the app container, even when the image is unchanged. Expect a brief interruption while the app restarts. The launcher prints the sign-in URL once the app and database are ready. If the pull fails, the current containers keep running.
+Run `./start.sh` in the installation directory. The launcher compares the registry digest with the local image and skips the pull when they match. If Docker Buildx cannot check the digest, Docker checks for updates through a normal pull. A failed pull leaves running containers alone.
 
-- **Existing installs** need the new launcher once. Run `git pull --ff-only` in a clone or replace the two installer files. Keep your existing `.env`. The old automatic `agency-square:local` fallback no longer prevents updates.
+Once PostgreSQL is ready, Compose leaves an unchanged app running or starts its stopped container. A new image or a change to the app configuration, such as a new port, causes a brief interruption while Compose replaces the app container. The launcher prints the sign-in URL when the app is ready.
+
+- **Existing installs** need the scripts once. Run `git pull --ff-only` in a clone or copy `start.sh`, `stop.sh` and `compose.yaml` into the installation directory. Keep your existing `.env`. The old automatic `agency-square:local` fallback no longer prevents updates.
 - **Pinned versions** use `SQUARE_IMAGE=ghcr.io/cees-kettenis/extrana-agency-square:sha-<full-commit>` in `.env`. The launcher pulls that tag until you remove the line. Check database compatibility before reverting to an older release.
-- **Local builds** use `./start.sh --build` from a source checkout. This applies to one run. Use `./start.sh --no-pull` to recreate the app from an already downloaded image. Both modes still need the PostgreSQL image.
+- **Local builds** use `./start.sh --build` from a source checkout. This applies to one run. Use `./start.sh --no-pull` to use the locally cached app image without checking the registry. Both modes still need the PostgreSQL image.
 
 ## Maintain the installation
 
 ```sh
 docker compose ps
 docker compose logs --tail 80 app db
-docker compose down
-./start.sh
 ```
 
 Use the same directory for subsequent runs. Compose derives volume names from the project name. Avoid `down -v`, which deletes data. Protect `.env` and backups. Changing the password in that file alone cannot reset an existing database. Avoid sharing the output of `docker compose config` because it includes secrets.
@@ -56,7 +62,7 @@ Check that each command succeeded. Keep an encrypted copy off the host.
 
 [GitHub Actions](https://github.com/Cees-Kettenis/extrana-agency-square/actions/workflows/container.yml) checks formatting, compilation, translation catalogs and the Elixir test suite with PostgreSQL on pushes and pull requests. Pull requests stop there.
 
-After the checks pass on a push, GitHub builds the release and starts it twice on a temporary runner. It verifies migrations, readiness, app replacement and upload persistence. It publishes that image as `sha-<full-commit>` to GHCR. Only the current head of `main` updates `latest`. Manual workflow runs follow the same publishing rules. No workflow connects to an installation or restarts a customer's app.
+After the checks pass on a push, GitHub builds the release and tests it on a temporary runner. It checks migrations, readiness, uninterrupted repeat starts and data persistence after a stop and restart. It publishes that image as `sha-<full-commit>` to GHCR. Only the current head of `main` updates `latest`. Manual workflow runs follow the same publishing rules. No workflow connects to an installation or restarts a customer's app.
 
 Run the same test job locally with Docker.
 
@@ -65,4 +71,4 @@ docker build --target test -t square-test:ci .
 docker run --rm square-test:ci
 ```
 
-GitHub Actions uses its built-in token. The public image needs no login. For a minimal install, put `compose.yaml` and `start.sh` in the same directory and run `sh start.sh`.
+GitHub Actions uses its built-in token. The public image needs no login. For a minimal install, put `compose.yaml`, `start.sh` and `stop.sh` in the same directory. Use `sh start.sh` and `sh stop.sh` if the downloaded scripts lack execute permissions.

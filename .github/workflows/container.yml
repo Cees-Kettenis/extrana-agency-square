@@ -39,15 +39,24 @@ jobs:
           docker build --provenance=false --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             -t "$image:sha-$GITHUB_SHA" .
-      - name: Check migrations, readiness and app replacement
+      - name: Check startup, repeat runs, shutdown and data persistence
         run: |
           ./start.sh --no-pull
           db=$(docker compose ps -q db)
           app=$(docker compose ps -q app)
+          started=$(docker inspect -f '{{.State.StartedAt}}' "$app")
+          ./start.sh --no-pull
+          test "$app" = "$(docker compose ps -q app)"
+          test "$started" = "$(docker inspect -f '{{.State.StartedAt}}' "$app")"
           docker compose exec -T app touch /data/photos/ci-check
+          docker compose exec -T db psql -U square -c 'CREATE TABLE ci_restart AS SELECT 42 AS value'
+          ./stop.sh
+          test "$(docker inspect -f '{{.State.Status}}' "$app")" = exited
+          test "$(docker inspect -f '{{.State.Status}}' "$db")" = exited
           ./start.sh --no-pull
           test "$db" = "$(docker compose ps -q db)"
-          test "$app" != "$(docker compose ps -q app)"
+          test "$app" = "$(docker compose ps -q app)"
+          test "$(docker compose exec -T db psql -U square -Atqc 'SELECT value FROM ci_restart')" = 42
           docker compose exec -T app test -f /data/photos/ci-check
           curl -fsS http://127.0.0.1:4000/setup | grep -q 'id="create-agency"'
       - name: Publish tested image
